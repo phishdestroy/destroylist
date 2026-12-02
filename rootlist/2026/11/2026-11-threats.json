@@ -2,42 +2,42 @@
   "meta": {
     "month": "2026-11",
     "name": "November 2026",
-    "generated": "2026-12-01T05:28:39.886842+00:00",
-    "total": 11991,
+    "generated": "2026-12-02T05:25:58.606282+00:00",
+    "total": 11816,
     "report": "README.md",
     "prev_report": "../../2026/10/",
     "next_report": "../../2026/12/",
     "ongoing": false
   },
   "stats": {
-    "live": 6070,
-    "dead": 4923,
-    "unknown": 998,
-    "enriched": 10059,
-    "kill_rate": 44.8,
-    "vt_flagged": 11526,
+    "live": 5870,
+    "dead": 4859,
+    "unknown": 1087,
+    "enriched": 9973,
+    "kill_rate": 45.3,
+    "vt_flagged": 11353,
     "vt_rate": 96.1,
-    "gsb_flagged": 737,
-    "avg_response_h": 288.6,
-    "median_response_h": 102
+    "gsb_flagged": 749,
+    "avg_response_h": 287.1,
+    "median_response_h": 105
   },
   "top": {
     "registrars": [
       {
         "name": "Dynadot Inc",
-        "count": 1746
+        "count": 1736
       },
       {
         "name": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
-        "count": 1039
+        "count": 1038
       },
       {
         "name": "Spaceship, Inc.",
-        "count": 562
+        "count": 563
       },
       {
         "name": "NameCheap, Inc.",
-        "count": 346
+        "count": 345
       },
       {
         "name": "GoDaddy.com, LLC",
@@ -67,11 +67,11 @@
     "tlds": [
       {
         "tld": "com",
-        "count": 4176
+        "count": 4173
       },
       {
         "tld": "shop",
-        "count": 1791
+        "count": 1619
       },
       {
         "tld": "app",
@@ -109,11 +109,11 @@
     "countries": [
       {
         "country": "",
-        "count": 10041
+        "count": 9863
       },
       {
         "country": "US",
-        "count": 1079
+        "count": 1084
       },
       {
         "country": "CN",
@@ -199,63 +199,63 @@
     "vt_vendors": [
       {
         "vendor": "alphaMountain.ai",
-        "detections": 10121
+        "detections": 9955
       },
       {
         "vendor": "Gridinsoft",
-        "detections": 9928
+        "detections": 9761
       },
       {
         "vendor": "Forcepoint ThreatSeeker",
-        "detections": 8514
+        "detections": 8469
       },
       {
         "vendor": "Fortinet",
-        "detections": 7874
+        "detections": 7850
       },
       {
         "vendor": "SOCRadar",
-        "detections": 7721
+        "detections": 7710
       },
       {
         "vendor": "G-Data",
-        "detections": 7438
+        "detections": 7340
       },
       {
         "vendor": "BitDefender",
-        "detections": 7013
+        "detections": 6943
       },
       {
         "vendor": "VIPRE",
-        "detections": 6888
+        "detections": 6867
       },
       {
         "vendor": "ESET",
-        "detections": 6547
+        "detections": 6481
       },
       {
         "vendor": "Lionic",
-        "detections": 6166
+        "detections": 6142
       },
       {
         "vendor": "Sophos",
-        "detections": 6072
+        "detections": 6056
       },
       {
         "vendor": "Webroot",
-        "detections": 5720
+        "detections": 5635
       },
       {
         "vendor": "Kaspersky",
-        "detections": 4646
+        "detections": 4638
       },
       {
         "vendor": "CyRadar",
-        "detections": 4344
+        "detections": 4295
       },
       {
         "vendor": "Seclookup",
-        "detections": 3808
+        "detections": 3807
       }
     ]
   },
@@ -263,14 +263,14 @@
     "2026-11-01": 961,
     "2026-11-02": 326,
     "2026-11-03": 126,
-    "2026-11-04": 716,
+    "2026-11-04": 715,
     "2026-11-05": 150,
-    "2026-11-06": 175,
-    "2026-11-07": 351,
+    "2026-11-06": 173,
+    "2026-11-07": 350,
     "2026-11-08": 409,
     "2026-11-09": 309,
     "2026-11-10": 278,
-    "2026-11-11": 387,
+    "2026-11-11": 386,
     "2026-11-12": 496,
     "2026-11-13": 28,
     "2026-11-14": 489,
@@ -282,14 +282,14 @@
     "2026-11-20": 215,
     "2026-11-21": 266,
     "2026-11-22": 209,
-    "2026-11-23": 386,
+    "2026-11-23": 380,
     "2026-11-24": 270,
     "2026-11-25": 305,
-    "2026-11-26": 465,
-    "2026-11-27": 244,
-    "2026-11-28": 198,
-    "2026-11-29": 556,
-    "2026-11-30": 416
+    "2026-11-26": 452,
+    "2026-11-27": 241,
+    "2026-11-28": 197,
+    "2026-11-29": 542,
+    "2026-11-30": 283
   },
   "threats": [
     {
@@ -62932,38 +62932,6 @@
       "creation_date": "2026-09-16 11:06:44"
     },
     {
-      "domain": "smyk-childrenclothing.shop",
-      "detected_at": "2026-11-04 20:17:44",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "104.21.85.161",
-      "nameservers": "tess.ns.cloudflare.com walt.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 15,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "DNS8",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Seclookup",
-        "SOCRadar",
-        "Sophos",
-        "VIPRE"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-09-20 06:10:12"
-    },
-    {
       "domain": "webzxkfa.com",
       "detected_at": "2026-11-04 20:03:47",
       "registrar": "CV. Rumahweb Indonesia",
@@ -73128,28 +73096,6 @@
       "creation_date": "2026-07-12 08:40:22"
     },
     {
-      "domain": "tronoxa.com",
-      "detected_at": "2026-11-06 19:50:07",
-      "registrar": "NameCheap, Inc.",
-      "registrar_country": "",
-      "tld": "com",
-      "ip_address": "187.77.96.158",
-      "nameservers": "dns1.registrar-servers.com dns2.registrar-servers.com",
-      "status": "enriched",
-      "target_brand": "TRON",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-07-15 08:00:52"
-    },
-    {
       "domain": "tron-services.xyz",
       "detected_at": "2026-11-06 19:48:48",
       "registrar": "Cloudflare, Inc.",
@@ -74008,31 +73954,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-03-26 14:26:59"
-    },
-    {
-      "domain": "bravebookzone.shop",
-      "detected_at": "2026-11-05 07:29:25",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "80.71.144.122",
-      "nameservers": "harlan.ns.cloudflare.com holly.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "SOCRadar",
-        "URLQuery"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "braumracingco.shop",
@@ -82475,40 +82396,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": ""
-    },
-    {
-      "domain": "tableware-sale.shop",
-      "detected_at": "2026-11-07 14:28:33",
-      "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "104.18.3.225",
-      "nameservers": "manvc.mercury.orderbox-dns.com manvc.earth.orderbox-dns.com manvc.venus.orderbox-dns.com manvc.mars.orderbox-dns.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 17,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "DNS8",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Seclookup",
-        "SOCRadar",
-        "Sophos",
-        "VIPRE"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-10-13 18:25:14"
     },
     {
       "domain": "tamuvacationclub.com",
@@ -118812,38 +118699,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2019-07-25 08:18:04"
-    },
-    {
-      "domain": "homla-sale.shop",
-      "detected_at": "2026-11-11 08:59:52",
-      "registrar": "ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "34.8.165.143",
-      "nameservers": "ns1.ec-dns.com ns2.ec-dns.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 15,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "DNS8",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Google Safe Browsing",
-        "Gridinsoft",
-        "Lionic",
-        "PREBYTES",
-        "SOCRadar",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": true,
-      "creation_date": "2026-09-14 09:50:53"
     },
     {
       "domain": "homla-sale.com",
@@ -221741,7 +221596,7 @@
         "VIPRE",
         "Webroot"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-03 10:52:39"
     },
     {
@@ -223737,7 +223592,7 @@
     {
       "domain": "urotrin.shop",
       "detected_at": "2026-11-18 02:43:03",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Spaceship, Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "185.62.56.63",
@@ -225979,7 +225834,7 @@
         "Netcraft",
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-08-19 20:46:26"
     },
     {
@@ -235183,7 +235038,7 @@
     {
       "domain": "brooklynstudio.shop",
       "detected_at": "2026-11-18 04:56:38",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.125",
@@ -235201,7 +235056,7 @@
         "SOCRadar"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-06-04 20:14:01"
     },
     {
       "domain": "brsgear.shop",
@@ -239345,7 +239200,7 @@
         "VIPRE",
         "Webroot"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -240397,7 +240252,7 @@
     {
       "domain": "briggsrileyluggage.shop",
       "detected_at": "2026-11-18 10:28:13",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "62.233.61.10",
@@ -240664,7 +240519,7 @@
         "URLQuery",
         "Webroot"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -240771,7 +240626,7 @@
       "tld": "gmbh",
       "ip_address": "188.114.97.3",
       "nameservers": "archer.ns.cloudflare.com mckenzie.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 3,
@@ -245316,7 +245171,7 @@
         "Gridinsoft",
         "VIPRE"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-15 20:59:41"
     },
     {
@@ -248344,7 +248199,7 @@
       "tld": "com",
       "ip_address": "142.250.154.132",
       "nameservers": "ns1.google.com ns2.google.com ns3.google.com ns4.google.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 3,
@@ -265258,29 +265113,6 @@
       "creation_date": "2026-03-18 00:27:43"
     },
     {
-      "domain": "buyabohamama.shop",
-      "detected_at": "2026-11-23 02:29:28",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "62.233.61.66",
-      "nameservers": "dane.ns.cloudflare.com stevie.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyaferiy.shop",
       "detected_at": "2026-11-23 02:29:33",
       "registrar": "Dynadot Inc.",
@@ -266147,35 +265979,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buyaqueous.shop",
-      "detected_at": "2026-11-23 02:36:31",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.156",
-      "nameservers": "lilith.ns.cloudflare.com marvin.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyapvapeshop.shop",
       "detected_at": "2026-11-23 02:36:31",
       "registrar": "Dynadot Inc.",
@@ -266274,7 +266077,7 @@
     {
       "domain": "buyarkel.shop",
       "detected_at": "2026-11-23 02:38:09",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "195.96.131.106",
@@ -266292,7 +266095,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-04-16 06:24:15"
     },
     {
       "domain": "buyarrowheadtacticalapparel.shop",
@@ -267180,32 +266983,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buyagendabookshop.shop",
-      "detected_at": "2026-11-23 03:47:00",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.246",
-      "nameservers": "frida.ns.cloudflare.com simon.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-17 08:35:37"
     },
     {
       "domain": "buyacademymuseumstore.shop",
@@ -268288,7 +268065,7 @@
         "SOCRadar",
         "VIPRE"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-21 11:55:29"
     },
     {
@@ -268368,26 +268145,6 @@
       "creation_date": "2026-04-27 00:00:00"
     },
     {
-      "domain": "buy7thavenue.shop",
-      "detected_at": "2026-11-23 09:48:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.178",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyadmiralsports.shop",
       "detected_at": "2026-11-23 09:48:14",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -268434,34 +268191,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-04-27 00:00:00"
-    },
-    {
-      "domain": "buyamericancandy.shop",
-      "detected_at": "2026-11-23 09:52:30",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.2",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
     },
     {
       "domain": "buyamphora.shop",
@@ -268998,27 +268727,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-19 05:56:34"
-    },
-    {
-      "domain": "paprika-summer-sale.shop",
-      "detected_at": "2026-11-23 16:39:21",
-      "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "104.18.2.225",
-      "nameservers": "manvc.earth.orderbox-dns.com manvc.mars.orderbox-dns.com manvc.mercury.orderbox-dns.com manvc.venus.orderbox-dns.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "desenmascara.me"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-11-19 12:23:31"
     },
     {
       "domain": "mail-zh-whatsapp.com",
@@ -270268,7 +269976,7 @@
       "tld": "com",
       "ip_address": "64.29.17.65",
       "nameservers": "ns1.vercel-dns.com ns2.vercel-dns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Cakewallet",
       "drainer_type": "",
       "vt_detections": 6,
@@ -270413,7 +270121,7 @@
       "tld": "ink",
       "ip_address": "185.229.117.238",
       "nameservers": "a.dnspod.com b.dnspod.com c.dnspod.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -270614,7 +270322,7 @@
       "tld": "st",
       "ip_address": "185.229.117.238",
       "nameservers": "a.dnspod.com b.dnspod.com c.dnspod.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -272055,7 +271763,7 @@
       "tld": "io",
       "ip_address": "172.64.147.209",
       "nameservers": "dahlia.ns.cloudflare.com hugh.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Metamask",
       "drainer_type": "",
       "vt_detections": 7,
@@ -272731,7 +272439,7 @@
       "tld": "com",
       "ip_address": "188.114.96.3",
       "nameservers": "dawn.ns.cloudflare.com kellen.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "steam",
       "drainer_type": "",
       "vt_detections": 9,
@@ -272875,7 +272583,7 @@
       "tld": "dev",
       "ip_address": "172.66.44.90",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Polymarket",
       "drainer_type": "",
       "vt_detections": 13,
@@ -277168,7 +276876,7 @@
       "tld": "com",
       "ip_address": "198.251.83.106",
       "nameservers": "ns25.my-control-panel.com ns26.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -277190,7 +276898,7 @@
       "tld": "com",
       "ip_address": "23.153.104.2",
       "nameservers": "ns1.my-control-panel.com ns2.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 13,
@@ -277237,7 +276945,7 @@
     {
       "domain": "buyarosport.shop",
       "detected_at": "2026-11-24 09:59:49",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "46.245.239.147",
@@ -277258,7 +276966,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-11 14:02:35"
     },
     {
       "domain": "buyartizanjoyeria.shop",
@@ -278202,7 +277910,7 @@
       "tld": "dev",
       "ip_address": "188.114.97.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Moonpay",
       "drainer_type": "",
       "vt_detections": 2,
@@ -278249,7 +277957,7 @@
       "tld": "dev",
       "ip_address": "188.114.96.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Facebook",
       "drainer_type": "",
       "vt_detections": 18,
@@ -278747,7 +278455,7 @@
       "tld": "online",
       "ip_address": "172.67.152.128",
       "nameservers": "ashton.ns.cloudflare.com mariah.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -278785,7 +278493,7 @@
       "tld": "com",
       "ip_address": "172.67.222.35",
       "nameservers": "martin.ns.cloudflare.com sunny.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -278970,9 +278678,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 5,
       "vt_vendors": [
-        "ChainPatrol"
+        "ChainPatrol",
+        "alphaMountain.ai",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -280104,7 +279816,7 @@
       "tld": "com",
       "ip_address": "216.198.79.1",
       "nameservers": "ns1.vercel-dns.com ns2.vercel-dns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Zara",
       "drainer_type": "",
       "vt_detections": 3,
@@ -283663,7 +283375,7 @@
         "VIPRE",
         "Webroot"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -286980,7 +286692,7 @@
       "tld": "cloud",
       "ip_address": "172.67.163.82",
       "nameservers": "carl.ns.cloudflare.com jewel.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 7,
@@ -288948,31 +288660,6 @@
       "creation_date": "2026-04-27 00:00:00"
     },
     {
-      "domain": "buybeautyandperfumeintl.shop",
-      "detected_at": "2026-11-26 01:08:17",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.87",
-      "nameservers": "ajay.ns.cloudflare.com natasha.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-22 15:37:23"
-    },
-    {
       "domain": "buybeautiquefragrances.shop",
       "detected_at": "2026-11-26 01:08:17",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -290260,28 +289947,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buycalebhammer.shop",
-      "detected_at": "2026-11-26 01:15:46",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.157",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-07 02:02:35"
-    },
-    {
       "domain": "buycaparolicons.shop",
       "detected_at": "2026-11-26 01:17:12",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -290731,85 +290396,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buycaseycasey.shop",
-      "detected_at": "2026-11-26 01:19:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.235",
-      "nameservers": "braelyn.ns.cloudflare.com colin.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buycashews.shop",
-      "detected_at": "2026-11-26 01:19:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.114",
-      "nameservers": "fish.ns.cloudflare.com zeus.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "PhishFort",
-        "SOCRadar",
-        "URLQuery"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buycastaner.shop",
-      "detected_at": "2026-11-26 01:19:07",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.171",
-      "nameservers": "chloe.ns.cloudflare.com phil.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-08 11:41:31"
-    },
-    {
       "domain": "buyavonuk.shop",
       "detected_at": "2026-11-26 01:20:19",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -290859,29 +290445,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": ""
-    },
-    {
-      "domain": "buybarbiephar.shop",
-      "detected_at": "2026-11-26 01:22:12",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.236",
-      "nameservers": "pablo.ns.cloudflare.com shubhi.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-27 19:30:41"
     },
     {
       "domain": "buybeanfarm.shop",
@@ -291198,32 +290761,6 @@
         "G-Data",
         "Gridinsoft",
         "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buybobmarley.shop",
-      "detected_at": "2026-11-26 01:28:34",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.219",
-      "nameservers": "eleanor.ns.cloudflare.com mike.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
         "Webroot"
       ],
       "gsb_flagged": false,
@@ -291617,28 +291154,6 @@
       "creation_date": "2026-04-16 05:59:22"
     },
     {
-      "domain": "buybighatstore.shop",
-      "detected_at": "2026-11-26 02:26:25",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.251",
-      "nameservers": "addilyn.ns.cloudflare.com alan.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyblacklava.shop",
       "detected_at": "2026-11-26 02:27:57",
       "registrar": "Dynadot Inc.",
@@ -291916,38 +291431,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-28 07:34:27"
-    },
-    {
-      "domain": "buybutlerschocolates.shop",
-      "detected_at": "2026-11-26 02:32:51",
-      "registrar": "DYNADOT LLC",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "188.244.119.53",
-      "nameservers": "pablo.ns.cloudflare.com shubhi.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 15,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-17 17:36:34"
     },
     {
       "domain": "buycatalystcase.shop",
@@ -292344,52 +291827,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-08-16 15:36:19"
-    },
-    {
-      "domain": "buycatalonia.shop",
-      "detected_at": "2026-11-26 02:48:44",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.11",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft",
-        "SOCRadar",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-24 00:00:00"
-    },
-    {
-      "domain": "buycheapfurniturewarehouse.shop",
-      "detected_at": "2026-11-26 02:50:08",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.245",
-      "nameservers": "rosalyn.ns.cloudflare.com venkat.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-28 00:18:05"
     },
     {
       "domain": "lexovaultfuture.com",
@@ -293343,27 +292780,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buychargingangels.shop",
-      "detected_at": "2026-11-26 03:52:46",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "37.72.142.130",
-      "nameservers": "amos.ns.cloudflare.com millie.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-29 13:52:23"
-    },
-    {
       "domain": "boc.banncdncent.com",
       "detected_at": "2026-11-26 04:01:48",
       "registrar": "NAMECHEAP INC",
@@ -293728,7 +293144,7 @@
         "Gridinsoft",
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -294039,7 +293455,7 @@
         "LevelBlue",
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-19 13:38:02"
     },
     {
@@ -295431,31 +294847,6 @@
       "creation_date": "2026-09-28 05:17:49"
     },
     {
-      "domain": "gripvpn.com",
-      "detected_at": "2026-11-26 08:43:56",
-      "registrar": "Ascio Technologies, Inc. Danmark - Filial af Ascio technologies, Inc. USA",
-      "registrar_country": "SE",
-      "tld": "com",
-      "ip_address": "190.2.141.44",
-      "nameservers": "gene.ns.cloudflare.com zeus.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "Chong Lua Dao",
-        "CRDF",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Lionic",
-        "SOCRadar",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-01-02 11:18:24"
-    },
-    {
       "domain": "gconnectfinance.com",
       "detected_at": "2026-11-26 08:43:58",
       "registrar": "GoDaddy.com, LLC",
@@ -295621,8 +295012,9 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 3,
       "vt_vendors": [
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "LevelBlue"
       ],
@@ -297450,7 +296842,7 @@
         "Gridinsoft",
         "desenmascara.me"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2025-09-22 10:44:58"
     },
     {
@@ -300513,35 +299905,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buydoubledranch.shop",
-      "detected_at": "2026-11-27 01:56:28",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.144",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-10 00:00:00"
-    },
-    {
       "domain": "buydramacall.shop",
       "detected_at": "2026-11-27 01:56:31",
       "registrar": "Dynadot Inc.",
@@ -300697,29 +300060,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-28 03:30:36"
-    },
-    {
-      "domain": "buydreamlanduk.shop",
-      "detected_at": "2026-11-27 01:56:53",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.81",
-      "nameservers": "bonnie.ns.cloudflare.com sid.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "buydrivse.shop",
@@ -302083,30 +301423,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buycronosluxury.shop",
-      "detected_at": "2026-11-27 09:05:32",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.203",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-27 00:00:00"
-    },
-    {
       "domain": "buycreekstonefarms.shop",
       "detected_at": "2026-11-27 09:06:04",
       "registrar": "Dynadot Inc.",
@@ -302866,7 +302182,7 @@
       "tld": "io",
       "ip_address": "104.21.12.129",
       "nameservers": "kira.ns.cloudflare.com rajeev.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 10,
@@ -303383,8 +302699,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 4,
       "vt_vendors": [
+        "alphaMountain.ai",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "SOCRadar"
       ],
@@ -304859,7 +304177,7 @@
       "tld": "com",
       "ip_address": "199.79.62.221",
       "nameservers": "ns1.bh-55.webhostbox.net ns2.bh-55.webhostbox.net",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 3,
@@ -305028,27 +304346,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2025-05-20 13:27:26"
-    },
-    {
-      "domain": "officialwholemelt.shop",
-      "detected_at": "2026-11-28 03:53:37",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "84.32.84.134",
-      "nameservers": "lunar.dns-parking.com solar.dns-parking.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "SOCRadar"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-03-02 00:00:00"
     },
     {
       "domain": "wholemeltextractofficialshop.com",
@@ -306387,9 +305684,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 4,
       "vt_vendors": [
-        "Gridinsoft"
+        "alphaMountain.ai",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-06-30 10:00:39"
@@ -307700,9 +307000,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 4,
       "vt_vendors": [
-        "Gridinsoft"
+        "alphaMountain.ai",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-08-01 19:04:53"
@@ -308281,9 +307584,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 5,
       "vt_vendors": [
-        "Gridinsoft"
+        "alphaMountain.ai",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Seclookup",
+        "VIPRE"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-27 14:21:31"
@@ -308497,8 +307804,11 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 2,
+      "vt_vendors": [
+        "Forcepoint ThreatSeeker",
+        "VIPRE"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -309745,7 +309055,7 @@
     {
       "domain": "buyevisu.shop",
       "detected_at": "2026-11-29 02:54:32",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.248",
@@ -309772,7 +309082,7 @@
         "VIPRE"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-28 08:50:10"
     },
     {
       "domain": "buyezydog.shop",
@@ -309874,27 +309184,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-22 13:47:38"
-    },
-    {
-      "domain": "buyfairplayprojects.shop",
-      "detected_at": "2026-11-29 02:55:14",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.186",
-      "nameservers": "nadia.ns.cloudflare.com odin.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "buyesl.shop",
@@ -310319,7 +309608,7 @@
     {
       "domain": "buyfredericsgermany.shop",
       "detected_at": "2026-11-29 03:01:29",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "162.222.90.241",
@@ -310335,7 +309624,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-20 04:23:43"
     },
     {
       "domain": "buygamesworldsa.shop",
@@ -310888,33 +310177,6 @@
       "creation_date": "2026-04-21 00:00:00"
     },
     {
-      "domain": "buygoodlucktacoma.shop",
-      "detected_at": "2026-11-29 03:05:33",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.187",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Google Safe Browsing",
-        "Gridinsoft",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": true,
-      "creation_date": "2026-04-10 00:00:00"
-    },
-    {
       "domain": "buygreenlumber.shop",
       "detected_at": "2026-11-29 03:06:57",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -311185,7 +310447,7 @@
     {
       "domain": "buyesr.shop",
       "detected_at": "2026-11-29 03:10:46",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Spaceship, Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.164",
@@ -311204,7 +310466,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-06-05 09:51:34"
     },
     {
       "domain": "buyexposurelights.shop",
@@ -311275,31 +310537,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-28 00:00:00"
-    },
-    {
-      "domain": "buyexultplanet.shop",
-      "detected_at": "2026-11-29 03:12:23",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.198",
-      "nameservers": "emily.ns.cloudflare.com remy.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-20 00:50:50"
     },
     {
       "domain": "buyexclusivefurniture.shop",
@@ -312006,7 +311243,7 @@
     {
       "domain": "buyframinghamwines.shop",
       "detected_at": "2026-11-29 04:17:47",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "146.19.203.208",
@@ -312023,7 +311260,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-04 12:26:50"
     },
     {
       "domain": "buygwbookstorelondon.shop",
@@ -312213,22 +311450,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buyguestinresidence.shop",
-      "detected_at": "2026-11-29 04:18:15",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.229",
-      "nameservers": "addilyn.ns.cloudflare.com alan.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buygameshaventcg.shop",
       "detected_at": "2026-11-29 04:19:40",
       "registrar": "Dynadot Inc.",
@@ -312278,27 +311499,6 @@
       "creation_date": "2026-04-21 00:00:00"
     },
     {
-      "domain": "buygalleriafurniture.shop",
-      "detected_at": "2026-11-29 04:19:43",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.232",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-24 00:00:00"
-    },
-    {
       "domain": "buyhandpoke.shop",
       "detected_at": "2026-11-29 04:19:44",
       "registrar": "Dynadot Inc.",
@@ -312345,7 +311545,7 @@
     {
       "domain": "buyhabitatpets.shop",
       "detected_at": "2026-11-29 04:19:54",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.86",
@@ -312365,7 +311565,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-06-05 11:43:01"
     },
     {
       "domain": "buygraphiquedefrance.shop",
@@ -312753,7 +311953,7 @@
     {
       "domain": "buyhellesbijoux.shop",
       "detected_at": "2026-11-29 05:57:29",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "46.245.239.76",
@@ -312771,7 +311971,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-21 05:07:20"
     },
     {
       "domain": "buyheritageguitars.shop",
@@ -313193,7 +312393,7 @@
     {
       "domain": "buyhomeoutletdirect.shop",
       "detected_at": "2026-11-29 06:00:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "162.222.90.229",
@@ -313214,7 +312414,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-11 03:18:51"
     },
     {
       "domain": "buyhoneypotfurniture.shop",
@@ -313456,26 +312656,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-04-15 00:00:00"
-    },
-    {
-      "domain": "buyikamper.shop",
-      "detected_at": "2026-11-29 06:01:05",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.85",
-      "nameservers": "aaron.ns.cloudflare.com kia.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "buyinkjets.shop",
@@ -313845,7 +313025,7 @@
     {
       "domain": "buyjavacoffee.shop",
       "detected_at": "2026-11-29 06:05:03",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.107",
@@ -313863,7 +313043,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-06-04 17:35:59"
     },
     {
       "domain": "buyjaminleather.shop",
@@ -314402,7 +313582,7 @@
     {
       "domain": "buykesseboehmer.shop",
       "detected_at": "2026-11-29 06:09:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "193.9.48.148",
@@ -314417,7 +313597,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-07-14 01:34:28"
     },
     {
       "domain": "buykigurumi.shop",
@@ -314440,32 +313620,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-28 00:19:03"
-    },
-    {
-      "domain": "buykeune.shop",
-      "detected_at": "2026-11-29 06:09:21",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.206",
-      "nameservers": "adel.ns.cloudflare.com jonah.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "buykidslandusa.shop",
@@ -315268,7 +314422,7 @@
     {
       "domain": "buykemimoto.shop",
       "detected_at": "2026-11-29 06:24:22",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "46.245.239.137",
@@ -315294,36 +314448,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyjsaux.shop",
-      "detected_at": "2026-11-29 06:24:43",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.247",
-      "nameservers": "andy.ns.cloudflare.com haley.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-06-05 14:11:31"
+      "creation_date": "2026-05-11 11:35:01"
     },
     {
       "domain": "buyhollyland.shop",
@@ -315444,32 +314569,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-17 05:35:51"
-    },
-    {
-      "domain": "buyinvisibobble.shop",
-      "detected_at": "2026-11-29 07:20:13",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.207",
-      "nameservers": "chloe.ns.cloudflare.com felipe.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-24 23:34:11"
     },
     {
       "domain": "buykizer.shop",
@@ -316915,26 +316014,6 @@
       "creation_date": "2026-05-27 14:42:52"
     },
     {
-      "domain": "buylaroccakitchen.shop",
-      "detected_at": "2026-11-29 08:50:13",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.167",
-      "nameservers": "john.ns.cloudflare.com thea.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-09 12:09:08"
-    },
-    {
       "domain": "buylayercakeshop.shop",
       "detected_at": "2026-11-29 08:50:17",
       "registrar": "Dynadot Inc.",
@@ -316986,7 +316065,7 @@
     {
       "domain": "buyevopowersports.shop",
       "detected_at": "2026-11-29 10:12:23",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.180",
@@ -317006,7 +316085,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-17 18:41:42"
     },
     {
       "domain": "buyfeathersusa.shop",
@@ -317527,27 +316606,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buylinenwash.shop",
-      "detected_at": "2026-11-29 14:54:06",
-      "registrar": "Spaceship, Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.244",
-      "nameservers": "henrik.ns.cloudflare.com marissa.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-08 19:26:57"
-    },
-    {
       "domain": "buylittletrouble.shop",
       "detected_at": "2026-11-29 14:54:10",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -317775,28 +316833,6 @@
       "creation_date": "2026-04-14 22:58:33"
     },
     {
-      "domain": "buylovedolls.shop",
-      "detected_at": "2026-11-29 17:46:08",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.120",
-      "nameservers": "kellen.ns.cloudflare.com mina.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyloscompadres.shop",
       "detected_at": "2026-11-29 17:46:09",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -317876,7 +316912,7 @@
     {
       "domain": "buylonestargrillz.shop",
       "detected_at": "2026-11-29 17:46:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.92",
@@ -317895,7 +316931,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-22 15:08:14"
     },
     {
       "domain": "buyluisacerano.shop",
@@ -317947,7 +316983,7 @@
     {
       "domain": "buylundberg.shop",
       "detected_at": "2026-11-29 17:46:19",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "62.106.90.245",
@@ -317961,7 +316997,7 @@
         "Gridinsoft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-06-03 13:54:06"
     },
     {
       "domain": "buyluxushomeandgarden.shop",
@@ -318505,7 +317541,7 @@
     {
       "domain": "buymatersandco.shop",
       "detected_at": "2026-11-29 17:51:00",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "46.245.239.120",
@@ -318521,7 +317557,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-21 18:23:12"
     },
     {
       "domain": "buymathewsonsclassiccars.shop",
@@ -319367,7 +318403,7 @@
     {
       "domain": "buyluxelighter.shop",
       "detected_at": "2026-11-29 18:02:26",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.152",
@@ -319387,7 +318423,7 @@
         "Webroot"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-12 18:07:26"
     },
     {
       "domain": "buyluxurytimenyc.shop",
@@ -319868,7 +318904,7 @@
     {
       "domain": "buymedichecks.shop",
       "detected_at": "2026-11-29 18:18:43",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.229",
@@ -319885,7 +318921,7 @@
         "LevelBlue"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-22 16:06:01"
     },
     {
       "domain": "buymeedenart.shop",
@@ -319979,32 +319015,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-27 01:08:38"
-    },
-    {
-      "domain": "buylulifama.shop",
-      "detected_at": "2026-11-29 19:03:45",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.211",
-      "nameservers": "becky.ns.cloudflare.com elias.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-17 13:41:11"
     },
     {
       "domain": "buymacebrand.shop",
@@ -320439,27 +319449,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-03 09:54:50"
-    },
-    {
-      "domain": "buymoshimoshiparis.shop",
-      "detected_at": "2026-11-29 20:24:04",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.180",
-      "nameservers": "boyd.ns.cloudflare.com treasure.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-16 16:55:22"
     },
     {
       "domain": "eng-desktop-apps.wixsite.com",
@@ -322119,7 +321108,7 @@
     {
       "domain": "buymilliesavage.shop",
       "detected_at": "2026-11-30 01:16:14",
-      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar": "Dynadot Inc.",
       "registrar_country": "",
       "tld": "shop",
       "ip_address": "23.252.79.238",
@@ -322135,7 +321124,7 @@
         "Netcraft"
       ],
       "gsb_flagged": false,
-      "creation_date": ""
+      "creation_date": "2026-05-27 14:52:13"
     },
     {
       "domain": "buymorfeo.shop",
@@ -322654,7 +321643,7 @@
         "Ermes",
         "Fortinet"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-26 15:55:22"
     },
     {
@@ -322695,24 +321684,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-25 18:28:36"
-    },
-    {
-      "domain": "t3mapay.com",
-      "detected_at": "2026-11-30 07:55:48",
-      "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
-      "registrar_country": "KZ",
-      "tld": "com",
-      "ip_address": "188.114.97.3",
-      "nameservers": "coby.ns.cloudflare.com simone.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 1,
-      "vt_vendors": [
-        "Fortinet"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-11-25 19:49:33"
     },
     {
       "domain": "testfekox.xyz",
@@ -322770,7 +321741,7 @@
         "Seclookup",
         "Sophos"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-11-26 21:43:53"
     },
     {
@@ -323545,54 +322516,6 @@
       "creation_date": "2026-11-28 01:53:57"
     },
     {
-      "domain": "buyemtopmexico.shop",
-      "detected_at": "2026-11-30 10:17:42",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.137",
-      "nameservers": "brett.ns.cloudflare.com pam.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyfinesse.shop",
-      "detected_at": "2026-11-30 10:17:52",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.196",
-      "nameservers": "brady.ns.cloudflare.com khloe.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "googlewebsitescanner.com",
       "detected_at": "2026-11-30 10:21:15",
       "registrar": "GoDaddy.com, LLC",
@@ -323634,32 +322557,6 @@
       "creation_date": "2026-11-25 07:42:41"
     },
     {
-      "domain": "buygivingtreehome.shop",
-      "detected_at": "2026-11-30 10:26:19",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.161",
-      "nameservers": "earl.ns.cloudflare.com harmony.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "nenaproshu.blog",
       "detected_at": "2026-11-30 10:29:14",
       "registrar": "Spaceship, Inc.",
@@ -323679,26 +322576,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-28 06:48:15"
-    },
-    {
-      "domain": "buygroningenstore.shop",
-      "detected_at": "2026-11-30 10:29:35",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.38",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "aeumqv.che889.com",
@@ -323726,7 +322603,7 @@
         "VIPRE",
         "Webroot"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-01-20 14:03:11"
     },
     {
@@ -324191,7 +323068,7 @@
       "tld": "pro",
       "ip_address": "104.17.177.238",
       "nameservers": "augustus.ns.cloudflare.com laura.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 16,
@@ -324389,7 +323266,7 @@
       "tld": "com",
       "ip_address": "74.115.51.9",
       "nameservers": "ns-123.awsdns-15.com ns-1500.awsdns-59.org ns-1797.awsdns-32.co.uk ns-646.awsdns-16.net",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 8,
@@ -324558,31 +323435,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-01-06 05:05:36"
-    },
-    {
-      "domain": "buyirisusa.shop",
-      "detected_at": "2026-11-30 13:25:49",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.226",
-      "nameservers": "rosalyn.ns.cloudflare.com venkat.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-17 12:53:38"
     },
     {
       "domain": "31blokzincir.com",
@@ -324958,7 +323810,7 @@
     {
       "domain": "5-step-admin-dpmdziyicf3p.edgeone.dev",
       "detected_at": "2026-11-30 14:09:37",
-      "registrar": "Tencent Cloud",
+      "registrar": "",
       "registrar_country": "",
       "tld": "dev",
       "ip_address": "43.174.246.17",
@@ -324969,12 +323821,12 @@
       "vt_detections": 0,
       "vt_vendors": [],
       "gsb_flagged": false,
-      "creation_date": "2025-06-09 00:00:00"
+      "creation_date": ""
     },
     {
       "domain": "5-step-around-dpelyeluzho4.edgeone.dev",
       "detected_at": "2026-11-30 14:09:37",
-      "registrar": "Tencent Cloud",
+      "registrar": "",
       "registrar_country": "",
       "tld": "dev",
       "ip_address": "43.174.247.17",
@@ -324985,7 +323837,7 @@
       "vt_detections": 0,
       "vt_vendors": [],
       "gsb_flagged": false,
-      "creation_date": "2025-06-09 00:00:00"
+      "creation_date": ""
     },
     {
       "domain": "500dollarblueprint.com",
@@ -325098,7 +323950,7 @@
       "ip_address": "74.115.51.9",
       "nameservers": "ns-123.awsdns-15.com ns-1500.awsdns-59.org ns-1797.awsdns-32.co.uk ns-646.awsdns-16.net",
       "status": "enriched",
-      "target_brand": "",
+      "target_brand": "Wirtualnapolska",
       "drainer_type": "",
       "vt_detections": 18,
       "vt_vendors": [
@@ -325154,72 +324006,6 @@
         "Sophos",
         "VIPRE",
         "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buykylinaustralia.shop",
-      "detected_at": "2026-11-30 14:40:48",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.176",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-14 00:00:00"
-    },
-    {
-      "domain": "buylabelrose.shop",
-      "detected_at": "2026-11-30 14:42:22",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.223",
-      "nameservers": "brady.ns.cloudflare.com khloe.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buylevelupgames.shop",
-      "detected_at": "2026-11-30 14:53:43",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.160",
-      "nameservers": "corey.ns.cloudflare.com etta.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -325383,7 +324169,7 @@
         "Gridinsoft",
         "LevelBlue"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -325829,7 +324615,7 @@
       "tld": "com",
       "ip_address": "148.72.2.227",
       "nameservers": "ns49.domaincontrol.com ns50.domaincontrol.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -325841,7 +324627,7 @@
       "domain": "hmnplus.top",
       "detected_at": "2026-11-30 18:33:39",
       "registrar": "NameSilo,LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "top",
       "ip_address": "188.114.96.3",
       "nameservers": "ariella.ns.cloudflare.com hans.ns.cloudflare.com",
@@ -325857,11 +324643,11 @@
       "domain": "erginfo.top",
       "detected_at": "2026-11-30 18:33:51",
       "registrar": "NameSilo,LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "top",
       "ip_address": "188.114.97.3",
       "nameservers": "chan.ns.cloudflare.com quentin.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -325889,7 +324675,7 @@
       "domain": "lmsplus.top",
       "detected_at": "2026-11-30 18:36:50",
       "registrar": "NameSilo,LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "top",
       "ip_address": "188.114.96.3",
       "nameservers": "cecelia.ns.cloudflare.com mark.ns.cloudflare.com",
@@ -325941,7 +324727,7 @@
       "tld": "top",
       "ip_address": "188.114.96.3",
       "nameservers": "cecelia.ns.cloudflare.com mark.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -325953,7 +324739,7 @@
       "domain": "pqrplus.top",
       "detected_at": "2026-11-30 18:44:39",
       "registrar": "NameSilo,LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "top",
       "ip_address": "104.21.33.186",
       "nameservers": "anderson.ns.cloudflare.com uma.ns.cloudflare.com",
@@ -326509,7 +325295,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "abdullah.ns.cloudflare.com edna.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 15,
@@ -326599,7 +325385,7 @@
         "Sophos",
         "VIPRE"
       ],
-      "gsb_flagged": true,
+      "gsb_flagged": false,
       "creation_date": "2026-09-30 06:01:37"
     },
     {
@@ -327355,7 +326141,7 @@
       "tld": "dev",
       "ip_address": "188.114.96.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327453,7 +326239,7 @@
       "tld": "dev",
       "ip_address": "172.66.45.12",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327501,7 +326287,7 @@
       "tld": "dev",
       "ip_address": "172.66.47.165",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327682,7 +326468,7 @@
       "tld": "dev",
       "ip_address": "172.66.47.128",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327810,7 +326596,7 @@
       "tld": "dev",
       "ip_address": "188.114.96.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327847,7 +326633,7 @@
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -327858,7 +326644,7 @@
       "tld": "online",
       "ip_address": "193.160.32.188",
       "nameservers": "dns1.registrar-servers.com dns2.registrar-servers.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327890,7 +326676,7 @@
       "tld": "dev",
       "ip_address": "172.66.44.204",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 0,
@@ -327938,1027 +326724,6 @@
       "creation_date": "2026-11-27 15:21:06"
     },
     {
-      "domain": "buymromax.shop",
-      "detected_at": "2026-11-30 22:30:58",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.51",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-24 00:00:00"
-    },
-    {
-      "domain": "buymuso.shop",
-      "detected_at": "2026-11-30 22:31:04",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.14",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-24 00:00:00"
-    },
-    {
-      "domain": "buymulac.shop",
-      "detected_at": "2026-11-30 22:31:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.250",
-      "nameservers": "evan.ns.cloudflare.com paloma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymtnshop.shop",
-      "detected_at": "2026-11-30 22:31:08",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.94",
-      "nameservers": "kellen.ns.cloudflare.com mina.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymutant.shop",
-      "detected_at": "2026-11-30 22:31:09",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.190",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymrchocolate.shop",
-      "detected_at": "2026-11-30 22:31:09",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.117",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymycoastalace.shop",
-      "detected_at": "2026-11-30 22:31:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.235",
-      "nameservers": "macy.ns.cloudflare.com ned.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymuse.shop",
-      "detected_at": "2026-11-30 22:31:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.147",
-      "nameservers": "gracie.ns.cloudflare.com hassan.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynailboo.shop",
-      "detected_at": "2026-11-30 22:32:55",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "185.252.210.48",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynabelanoorhome.shop",
-      "detected_at": "2026-11-30 22:32:59",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.6",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buymysteryshirtinabox.shop",
-      "detected_at": "2026-11-30 22:33:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.181",
-      "nameservers": "corey.ns.cloudflare.com etta.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynablacosmetics.shop",
-      "detected_at": "2026-11-30 22:33:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.228",
-      "nameservers": "brady.ns.cloudflare.com khloe.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Fortinet",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymytacticalpromos.shop",
-      "detected_at": "2026-11-30 22:33:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.153",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymygolfspy.shop",
-      "detected_at": "2026-11-30 22:33:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.18",
-      "nameservers": "olof.ns.cloudflare.com zelda.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymydreamcake.shop",
-      "detected_at": "2026-11-30 22:33:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.223",
-      "nameservers": "evan.ns.cloudflare.com paloma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymysticboarding.shop",
-      "detected_at": "2026-11-30 22:33:27",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.254",
-      "nameservers": "evan.ns.cloudflare.com paloma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaturalisticproducts.shop",
-      "detected_at": "2026-11-30 22:34:58",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.224",
-      "nameservers": "evan.ns.cloudflare.com paloma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynarwal.shop",
-      "detected_at": "2026-11-30 22:34:59",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.237",
-      "nameservers": "macy.ns.cloudflare.com ned.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-22 09:52:29"
-    },
-    {
-      "domain": "buynakednutrition.shop",
-      "detected_at": "2026-11-30 22:34:59",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.146",
-      "nameservers": "angela.ns.cloudflare.com jihoon.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Lionic",
-        "Sophos"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaseemperfume.shop",
-      "detected_at": "2026-11-30 22:34:59",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.147",
-      "nameservers": "jamie.ns.cloudflare.com leif.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "VIPRE"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaturalskincarestore.shop",
-      "detected_at": "2026-11-30 22:35:00",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.208",
-      "nameservers": "glen.ns.cloudflare.com kelly.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynamushop.shop",
-      "detected_at": "2026-11-30 22:35:02",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.119",
-      "nameservers": "hasslo.ns.cloudflare.com mckinley.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaturehike.shop",
-      "detected_at": "2026-11-30 22:35:03",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.199.189",
-      "nameservers": "gabe.ns.cloudflare.com hazel.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 13,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynayomi.shop",
-      "detected_at": "2026-11-30 22:35:05",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.229",
-      "nameservers": "armfazh.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynakpro.shop",
-      "detected_at": "2026-11-30 22:35:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.18",
-      "nameservers": "brett.ns.cloudflare.com sara.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynavimow.shop",
-      "detected_at": "2026-11-30 22:35:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.218",
-      "nameservers": "brianna.ns.cloudflare.com jim.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynewatersofteners.shop",
-      "detected_at": "2026-11-30 22:37:09",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.253",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buynickelback.shop",
-      "detected_at": "2026-11-30 22:37:10",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.125",
-      "nameservers": "chelsea.ns.cloudflare.com west.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-21 20:33:04"
-    },
-    {
-      "domain": "buynextorch.shop",
-      "detected_at": "2026-11-30 22:37:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "80.71.144.60",
-      "nameservers": "darl.ns.cloudflare.com laura.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyneeded.shop",
-      "detected_at": "2026-11-30 22:37:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.19",
-      "nameservers": "dean.ns.cloudflare.com elsa.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynextleveldesignstudio.shop",
-      "detected_at": "2026-11-30 22:37:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.230",
-      "nameservers": "addilyn.ns.cloudflare.com alan.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynenesparis.shop",
-      "detected_at": "2026-11-30 22:37:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.244",
-      "nameservers": "joaquin.ns.cloudflare.com suzanne.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynextool.shop",
-      "detected_at": "2026-11-30 22:37:54",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.199.189",
-      "nameservers": "adele.ns.cloudflare.com peyton.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynfrealmusic.shop",
-      "detected_at": "2026-11-30 22:38:40",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.18",
-      "nameservers": "olof.ns.cloudflare.com zelda.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynightvisionexperts.shop",
-      "detected_at": "2026-11-30 22:40:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "62.106.90.114",
-      "nameservers": "demi.ns.cloudflare.com fattouche.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-06-13 00:00:00"
-    },
-    {
-      "domain": "buynisamerica.shop",
-      "detected_at": "2026-11-30 22:40:10",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.196",
-      "nameservers": "arya.ns.cloudflare.com byron.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynofaithstudios.shop",
-      "detected_at": "2026-11-30 22:40:14",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.197",
-      "nameservers": "ariadne.ns.cloudflare.com maciej.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-16 22:06:57"
-    },
-    {
-      "domain": "buynoemie.shop",
-      "detected_at": "2026-11-30 22:40:15",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.82",
-      "nameservers": "jacqueline.ns.cloudflare.com yahir.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynightride.shop",
-      "detected_at": "2026-11-30 22:40:17",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.249",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buynormod.shop",
-      "detected_at": "2026-11-30 22:40:22",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.224",
-      "nameservers": "adel.ns.cloudflare.com jonah.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynightlifeelectronics.shop",
-      "detected_at": "2026-11-30 22:40:23",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.48",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buynolacajun.shop",
-      "detected_at": "2026-11-30 22:40:26",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "176.126.101.56",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 14,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyniu.shop",
-      "detected_at": "2026-11-30 22:45:36",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "194.26.231.221",
-      "nameservers": "luciane.ns.cloudflare.com seth.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "spcx74e.com",
       "detected_at": "2026-11-30 22:46:44",
       "registrar": "Internet Domain Service BS Corp",
@@ -328973,46 +326738,6 @@
       "vt_vendors": [],
       "gsb_flagged": false,
       "creation_date": "2026-11-30 07:56:50"
-    },
-    {
-      "domain": "buymycontractorexam.shop",
-      "detected_at": "2026-11-30 22:48:14",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.244",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-16 00:00:00"
-    },
-    {
-      "domain": "buynothingprojector.shop",
-      "detected_at": "2026-11-30 22:48:20",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.147",
-      "nameservers": "carter.ns.cloudflare.com fish.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "spcx74e-fxempire.com",
@@ -329031,661 +326756,6 @@
       "creation_date": "2026-11-30 08:03:08"
     },
     {
-      "domain": "buynoyz.shop",
-      "detected_at": "2026-11-30 22:49:34",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.20",
-      "nameservers": "dom.ns.cloudflare.com linda.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Sophos"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymysticperfume.shop",
-      "detected_at": "2026-11-30 22:49:59",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.28",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynovaclothing.shop",
-      "detected_at": "2026-11-30 22:50:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.244",
-      "nameservers": "chloe.ns.cloudflare.com felipe.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-24 00:00:00"
-    },
-    {
-      "domain": "buynableather.shop",
-      "detected_at": "2026-11-30 22:50:08",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.166",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-17 02:27:22"
-    },
-    {
-      "domain": "buynutritionwarehouse.shop",
-      "detected_at": "2026-11-30 22:50:09",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.18",
-      "nameservers": "brett.ns.cloudflare.com sara.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaipo.shop",
-      "detected_at": "2026-11-30 22:50:10",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.53",
-      "nameservers": "dax.ns.cloudflare.com magnolia.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "Lionic",
-        "SafeToOpen",
-        "Sophos",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynyfter.shop",
-      "detected_at": "2026-11-30 22:50:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.85",
-      "nameservers": "carter.ns.cloudflare.com imani.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynailsbestbuy.shop",
-      "detected_at": "2026-11-30 22:50:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.142",
-      "nameservers": "carter.ns.cloudflare.com fish.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynvx.shop",
-      "detected_at": "2026-11-30 22:50:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.235",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-21 00:00:00"
-    },
-    {
-      "domain": "buynumitea.shop",
-      "detected_at": "2026-11-30 22:50:15",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.226",
-      "nameservers": "glen.ns.cloudflare.com indie.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynyshowplace.shop",
-      "detected_at": "2026-11-30 22:50:23",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.221",
-      "nameservers": "bonnie.ns.cloudflare.com valentin.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoakfurniturestore.shop",
-      "detected_at": "2026-11-30 22:50:24",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "185.252.210.40",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyodysseusandpenelope.shop",
-      "detected_at": "2026-11-30 22:51:27",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.117",
-      "nameservers": "bonnie.ns.cloudflare.com sid.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoffyatree.shop",
-      "detected_at": "2026-11-30 22:51:47",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.217",
-      "nameservers": "lars.ns.cloudflare.com sonia.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynanoerinnerungsschmuck.shop",
-      "detected_at": "2026-11-30 22:51:50",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.203",
-      "nameservers": "ivan.ns.cloudflare.com vera.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaturalslim.shop",
-      "detected_at": "2026-11-30 22:51:54",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.70",
-      "nameservers": "ashton.ns.cloudflare.com lina.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoctobersveryown.shop",
-      "detected_at": "2026-11-30 22:51:58",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.167",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyolcaygulsen.shop",
-      "detected_at": "2026-11-30 22:51:58",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.119",
-      "nameservers": "colin.ns.cloudflare.com uma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynaturobest.shop",
-      "detected_at": "2026-11-30 22:51:59",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.175",
-      "nameservers": "cash.ns.cloudflare.com jacqueline.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-09 00:00:00"
-    },
-    {
-      "domain": "buyoden.shop",
-      "detected_at": "2026-11-30 22:51:59",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.73",
-      "nameservers": "carter.ns.cloudflare.com imani.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-23 08:49:58"
-    },
-    {
-      "domain": "buyoldmanism.shop",
-      "detected_at": "2026-11-30 22:52:00",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.210",
-      "nameservers": "glen.ns.cloudflare.com indie.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyohmycream.shop",
-      "detected_at": "2026-11-30 22:52:00",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.100",
-      "nameservers": "melnicoff.ns.cloudflare.com ximena.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoldmoney.shop",
-      "detected_at": "2026-11-30 22:52:02",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.111",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 14,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyofficialexclusive.shop",
-      "detected_at": "2026-11-30 22:52:07",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.178",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2025-01-22 00:00:00"
-    },
-    {
-      "domain": "buyolightbenelux.shop",
-      "detected_at": "2026-11-30 22:52:09",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.11",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-14 00:00:00"
-    },
-    {
-      "domain": "buyomi.shop",
-      "detected_at": "2026-11-30 22:52:26",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.131.106",
-      "nameservers": "amos.ns.cloudflare.com millie.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynetworkswitch.shop",
-      "detected_at": "2026-11-30 22:53:52",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.154",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyortcclothingco.shop",
-      "detected_at": "2026-11-30 22:53:56",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.92",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Lionic",
-        "Sophos"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
       "domain": "buyoneminers.shop",
       "detected_at": "2026-11-30 22:53:56",
       "registrar": "REGISTRAR_NOT_FOUND",
@@ -329701,376 +326771,6 @@
         "alphaMountain.ai",
         "CRDF",
         "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyooono.shop",
-      "detected_at": "2026-11-30 22:54:01",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "5.255.61.149",
-      "nameservers": "ns1.dyna-ns.net ns2.dyna-ns.net",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyorilondon.shop",
-      "detected_at": "2026-11-30 22:54:01",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.204",
-      "nameservers": "kia.ns.cloudflare.com otto.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 13,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoraclebodyjewelry.shop",
-      "detected_at": "2026-11-30 22:54:02",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.227",
-      "nameservers": "brett.ns.cloudflare.com jamie.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 13,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Kaspersky",
-        "LevelBlue",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoros.shop",
-      "detected_at": "2026-11-30 22:54:05",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.153",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-16 00:00:00"
-    },
-    {
-      "domain": "buyorbitkey.shop",
-      "detected_at": "2026-11-30 22:54:09",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.169",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-15 07:17:16"
-    },
-    {
-      "domain": "buyneewer.shop",
-      "detected_at": "2026-11-30 22:54:11",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.15",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-18 00:00:00"
-    },
-    {
-      "domain": "buyoutletstore.shop",
-      "detected_at": "2026-11-30 22:55:45",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.238",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoxfordcontractmanufacturing.shop",
-      "detected_at": "2026-11-30 22:55:49",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.250",
-      "nameservers": "blakely.ns.cloudflare.com hayes.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyparachutehome.shop",
-      "detected_at": "2026-11-30 22:55:52",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.210",
-      "nameservers": "dante.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 7,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Google Safe Browsing",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynimara.shop",
-      "detected_at": "2026-11-30 22:55:53",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.51",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoutlawsamsterdam.shop",
-      "detected_at": "2026-11-30 22:55:55",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.220",
-      "nameservers": "ara.ns.cloudflare.com nash.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 8,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyparamountshop.shop",
-      "detected_at": "2026-11-30 22:55:57",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.245",
-      "nameservers": "bart.ns.cloudflare.com dara.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-27 03:31:05"
-    },
-    {
-      "domain": "buypanzerglass.shop",
-      "detected_at": "2026-11-30 22:56:02",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.178",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 13,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoutsidersstore.shop",
-      "detected_at": "2026-11-30 22:56:08",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.217",
-      "nameservers": "dante.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-06-03 16:00:41"
-    },
-    {
-      "domain": "buyoxfordpennant.shop",
-      "detected_at": "2026-11-30 22:56:16",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.69",
-      "nameservers": "aragorn.ns.cloudflare.com susan.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
         "Gridinsoft",
         "LevelBlue",
         "Netcraft"
@@ -330110,166 +326810,6 @@
       "creation_date": ""
     },
     {
-      "domain": "buypatricksproducts.shop",
-      "detected_at": "2026-11-30 22:57:47",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.201",
-      "nameservers": "demi.ns.cloudflare.com marek.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buypassionplanner.shop",
-      "detected_at": "2026-11-30 22:57:47",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.105",
-      "nameservers": "aaron.ns.cloudflare.com kia.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buypaulmitchell.shop",
-      "detected_at": "2026-11-30 22:57:50",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "195.96.130.231",
-      "nameservers": "leland.ns.cloudflare.com nora.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 9,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyninewest.shop",
-      "detected_at": "2026-11-30 22:57:50",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.202",
-      "nameservers": "gabe.ns.cloudflare.com ollie.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 12,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynjsexport.shop",
-      "detected_at": "2026-11-30 22:57:52",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.246",
-      "nameservers": "anton.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buypawfecthouse.shop",
-      "detected_at": "2026-11-30 22:57:53",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "62.233.61.26",
-      "nameservers": "oaklyn.ns.cloudflare.com salvador.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyperco.shop",
-      "detected_at": "2026-11-30 22:57:55",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.50",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-22 00:00:00"
-    },
-    {
       "domain": "qualitylick.net",
       "detected_at": "2026-11-30 23:00:53",
       "registrar": "CNOBIN INFORMATION TECHNOLOGY LIMITED",
@@ -330286,367 +326826,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-30 16:02:21"
-    },
-    {
-      "domain": "buynrlmerch.shop",
-      "detected_at": "2026-11-30 23:06:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "62.233.61.10",
-      "nameservers": "ashley.ns.cloudflare.com dan.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynovexpert.shop",
-      "detected_at": "2026-11-30 23:06:14",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.137",
-      "nameservers": "brianna.ns.cloudflare.com drake.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyomegaamsterdam.shop",
-      "detected_at": "2026-11-30 23:07:53",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.29",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buyoclean.shop",
-      "detected_at": "2026-11-30 23:09:19",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "46.245.239.181",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyomegawalk.shop",
-      "detected_at": "2026-11-30 23:09:26",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.211",
-      "nameservers": "anton.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoriginalcoffee.shop",
-      "detected_at": "2026-11-30 23:12:51",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.212",
-      "nameservers": "anton.ns.cloudflare.com zainab.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyorthomattress.shop",
-      "detected_at": "2026-11-30 23:12:57",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.156",
-      "nameservers": "boyd.ns.cloudflare.com treasure.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 13,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "Lionic",
-        "Netcraft",
-        "Sophos",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buypapparazo.shop",
-      "detected_at": "2026-11-30 23:13:01",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "62.233.61.26",
-      "nameservers": "oaklyn.ns.cloudflare.com salvador.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyoutdoordecor.shop",
-      "detected_at": "2026-11-30 23:13:12",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "31.222.234.249",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-24 00:00:00"
-    },
-    {
-      "domain": "buyoutdooramerica.shop",
-      "detected_at": "2026-11-30 23:13:17",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.169",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-13 00:00:00"
-    },
-    {
-      "domain": "buypatisseriemasmoudi.shop",
-      "detected_at": "2026-11-30 23:16:23",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.52",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buypaulmccartney.shop",
-      "detected_at": "2026-11-30 23:16:25",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.212",
-      "nameservers": "ivan.ns.cloudflare.com vera.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyomerta.shop",
-      "detected_at": "2026-11-30 23:16:31",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "212.52.28.52",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyonehundredprocenthardcore.shop",
-      "detected_at": "2026-11-30 23:18:20",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.156",
-      "nameservers": "dana.ns.cloudflare.com vin.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "Chong Lua Dao",
-        "CyRadar",
-        "ESET",
-        "Forcepoint ThreatSeeker",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-05-16 22:53:46"
-    },
-    {
-      "domain": "buyoriginsworldfoods.shop",
-      "detected_at": "2026-11-30 23:19:51",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.214",
-      "nameservers": "becky.ns.cloudflare.com elias.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "BitDefender",
-        "CRDF",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyosakimassagechair.shop",
-      "detected_at": "2026-11-30 23:19:57",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.186",
-      "nameservers": "john.ns.cloudflare.com thea.ns.cloudflare.com",
-      "status": "checking",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     },
     {
       "domain": "coursera-assessments.s3.amazonaws.com",
@@ -330960,7 +327139,7 @@
       "domain": "quantrexarvion.click",
       "detected_at": "2026-11-30 23:31:39",
       "registrar": "DYNADOT LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "click",
       "ip_address": "185.62.57.28",
       "nameservers": "aida.ns.cloudflare.com sergi.ns.cloudflare.com",
@@ -330996,7 +327175,7 @@
       "tld": "com",
       "ip_address": "190.123.45.227",
       "nameservers": "ns1.h4tjyg.com ns2.h4tjyg.com ns3.h4tjyg.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 11,
@@ -331049,7 +327228,7 @@
       "tld": "com",
       "ip_address": "185.62.57.14",
       "nameservers": "cora.ns.cloudflare.com ken.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 16,
@@ -331107,293 +327286,6 @@
       ],
       "gsb_flagged": false,
       "creation_date": "2026-07-06 08:57:27"
-    },
-    {
-      "domain": "buymovo.shop",
-      "detected_at": "2026-11-30 23:49:33",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.33",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 3,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymultipower.shop",
-      "detected_at": "2026-11-30 23:49:34",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.185",
-      "nameservers": "chloe.ns.cloudflare.com phil.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft",
-        "LevelBlue",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buymplusoutdoor.shop",
-      "detected_at": "2026-11-30 23:49:35",
-      "registrar": "Dynadot Inc.",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.50",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CyRadar",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-17 00:00:00"
-    },
-    {
-      "domain": "buynaturallife.shop",
-      "detected_at": "2026-11-30 23:53:16",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.242",
-      "nameservers": "emerson.ns.cloudflare.com irma.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 11,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "Fortinet",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft",
-        "VIPRE",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyneocell.shop",
-      "detected_at": "2026-11-30 23:56:01",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.224",
-      "nameservers": "rosalyn.ns.cloudflare.com venkat.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "G-Data",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyneedlepointjoint.shop",
-      "detected_at": "2026-11-30 23:56:06",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.36",
-      "nameservers": "bradley.ns.cloudflare.com lana.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "ESET",
-        "Gridinsoft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": "2026-04-22 00:00:00"
-    },
-    {
-      "domain": "buynewmartina.shop",
-      "detected_at": "2026-11-30 23:56:08",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "162.222.90.201",
-      "nameservers": "cullen.ns.cloudflare.com desi.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 6,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buyneopointskarla.shop",
-      "detected_at": "2026-11-30 23:56:16",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.215",
-      "nameservers": "andy.ns.cloudflare.com haley.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynestbedding.shop",
-      "detected_at": "2026-11-30 23:56:16",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.208",
-      "nameservers": "chloe.ns.cloudflare.com felipe.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 4,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynormans.shop",
-      "detected_at": "2026-11-30 23:59:03",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "146.19.203.213",
-      "nameservers": "gabriella.ns.cloudflare.com ken.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 2,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Gridinsoft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynimopc.shop",
-      "detected_at": "2026-11-30 23:59:05",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "193.9.48.68",
-      "nameservers": "doug.ns.cloudflare.com val.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "Bfore.Ai PreCrime",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynocta.shop",
-      "detected_at": "2026-11-30 23:59:07",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.137",
-      "nameservers": "cash.ns.cloudflare.com jacqueline.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 10,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "BitDefender",
-        "CyRadar",
-        "ESET",
-        "G-Data",
-        "Gridinsoft",
-        "LevelBlue",
-        "Lionic",
-        "Netcraft",
-        "Webroot"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
-    },
-    {
-      "domain": "buynifty.shop",
-      "detected_at": "2026-11-30 23:59:19",
-      "registrar": "REGISTRAR_NOT_FOUND",
-      "registrar_country": "",
-      "tld": "shop",
-      "ip_address": "23.252.79.210",
-      "nameservers": "gabe.ns.cloudflare.com ollie.ns.cloudflare.com",
-      "status": "enriched",
-      "target_brand": "",
-      "drainer_type": "",
-      "vt_detections": 5,
-      "vt_vendors": [
-        "alphaMountain.ai",
-        "CRDF",
-        "Gridinsoft",
-        "LevelBlue",
-        "Netcraft"
-      ],
-      "gsb_flagged": false,
-      "creation_date": ""
     }
   ]
 }
