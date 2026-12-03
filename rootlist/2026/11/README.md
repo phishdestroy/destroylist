@@ -1,6 +1,6 @@
 <!--
   PhishDestroy Threat Intelligence Report — November 2026
-  11,816 phishing & scam domains detected · Kill rate: 45.3%
+  11,808 phishing & scam domains detected · Kill rate: 41.2%
   Keywords: phishing report, threat intelligence, 2026-11, destroylist, scam domains, crypto drainer,
   phishing detection, domain blocklist, threat feed, VirusTotal, registrar abuse, brand impersonation,
   cryptocurrency phishing, wallet drainer, monthly security report, cybersecurity analytics
@@ -19,15 +19,15 @@
 <br>
 
 <a href="https://github.com/phishdestroy/destroylist">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%2011%2C816%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2045.3%25%20Kill%20Rate%3B%F0%9F%93%8A%20November%202026%20Report" alt="November 2026 Threat Intelligence Report" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%2011%2C808%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2041.2%25%20Kill%20Rate%3B%F0%9F%93%8A%20November%202026%20Report" alt="November 2026 Threat Intelligence Report" />
 </a>
 
 <br><br>
 
-![domains](https://img.shields.io/badge/domains-11%2C816-FF0000?style=for-the-badge)
+![domains](https://img.shields.io/badge/domains-11%2C808-FF0000?style=for-the-badge)
 ![vs prev month](https://img.shields.io/badge/vs%20prev%20month---40%25-FF0000?style=for-the-badge)
-![kill rate](https://img.shields.io/badge/kill%20rate-45.3%25-000000?style=for-the-badge)
-![VT coverage](https://img.shields.io/badge/VT%20coverage-96.1%25-FF0000?style=for-the-badge)
+![kill rate](https://img.shields.io/badge/kill%20rate-41.2%25-000000?style=for-the-badge)
+![VT coverage](https://img.shields.io/badge/VT%20coverage-96.5%25-FF0000?style=for-the-badge)
 
 <br><br>
 
@@ -48,11 +48,11 @@
 
 | ![detected](https://img.shields.io/badge/detected--FF0000?style=flat-square) | ![live](https://img.shields.io/badge/live--CC0000?style=flat-square) | ![dead](https://img.shields.io/badge/dead--000000?style=flat-square) | ![enriched](https://img.shields.io/badge/enriched--333333?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **11,816** | **5,870** | **4,859** | **9,973** |
+| **11,808** | **5,747** | **4,026** | **9,984** |
 
 | ![VirusTotal](https://img.shields.io/badge/VirusTotal--FF0000?style=flat-square) | ![Google SB](https://img.shields.io/badge/Google%20SB--000000?style=flat-square) | ![Avg Response](https://img.shields.io/badge/Avg%20Response--FF0000?style=flat-square) | ![Median](https://img.shields.io/badge/Median--000000?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **11,353** (96.1%) | **749** | **287.1h** | **105h** |
+| **11,391** (96.5%) | **752** | **288.3h** | **106h** |
 
 </div>
 
@@ -90,14 +90,14 @@
 | `2026-11-20` | **215** | `███░░░░░░░░░░░░░░░░░` |
 | `2026-11-21` | **266** | `████░░░░░░░░░░░░░░░░` |
 | `2026-11-22` | **209** | `███░░░░░░░░░░░░░░░░░` |
-| `2026-11-23` | **380** | `█████░░░░░░░░░░░░░░░` |
+| `2026-11-23` | **374** | `█████░░░░░░░░░░░░░░░` |
 | `2026-11-24` | **270** | `████░░░░░░░░░░░░░░░░` |
-| `2026-11-25` | **305** | `████░░░░░░░░░░░░░░░░` |
+| `2026-11-25` | **304** | `████░░░░░░░░░░░░░░░░` |
 | `2026-11-26` | **452** | `██████░░░░░░░░░░░░░░` |
 | `2026-11-27` | **241** | `███░░░░░░░░░░░░░░░░░` |
 | `2026-11-28` | **197** | `███░░░░░░░░░░░░░░░░░` |
 | `2026-11-29` | **542** | `███████░░░░░░░░░░░░░` |
-| `2026-11-30` | **283** | `████░░░░░░░░░░░░░░░░` |
+| `2026-11-30` | **282** | `████░░░░░░░░░░░░░░░░` |
 
 </details>
 
@@ -107,14 +107,14 @@
 
 ### Executive Summary
 
-November 2026 detected **11,816** phishing and scam domains across 30 active days , a **-40%** change from October 2026's 19,567. The kill rate stands at **45.3%**, with 4,859 domains no longer serving content and 5,870 still live. VirusTotal flagged **96.1%** of the month's domains and Google Safe Browsing flagged 749. The leading registrar was Dynadot Inc with 1,736 domains (14.7%). Ledger was the most impersonated brand (419 domains).
+November 2026 detected **11,808** phishing and scam domains across 30 active days , a **-40%** change from October 2026's 19,567. The kill rate stands at **41.2%**, with 4,026 domains no longer serving content and 5,747 still live. VirusTotal flagged **96.5%** of the month's domains and Google Safe Browsing flagged 752. The leading registrar was Dynadot Inc with 1,763 domains (14.9%). Ledger was the most impersonated brand (419 domains).
 
 ### Key Trends
 
-- **Volume** — 11,816 domains vs 19,567 in October 2026 (-40%).
-- **VirusTotal coverage** — 96.1% vs 97.4% the previous month.
-- **Registrars** — Dynadot Inc ranked #1 with 1,736 domains. New in the top 10: NameCheap, Inc., GKG.Net, Inc., MainReg Inc..
-- **Domain zones** — `.com` led with 4,173 domains (35.3%), followed by `.shop`, `.app`, `.dev`.
+- **Volume** — 11,808 domains vs 19,567 in October 2026 (-40%).
+- **VirusTotal coverage** — 96.5% vs 97.4% the previous month.
+- **Registrars** — Dynadot Inc ranked #1 with 1,763 domains. New in the top 10: NameCheap, Inc., GKG.Net, Inc., MainReg Inc..
+- **Domain zones** — `.com` led with 4,172 domains (35.3%), followed by `.shop`, `.app`, `.dev`.
 - **Brands** — top targets were Ledger, Whatsapp, Facebook. New in the top 10: Whatsapp, Microsoft, Netflix.
 
 ### Activity Patterns
@@ -125,17 +125,17 @@ Crypto drainer kits identified this month: wallet_drainer (1).
 
 ### Registrar Accountability
 
-Dynadot Inc (1,736, 14.7%), NICENIC INTERNATIONAL GROUP CO., LIMITED (1,038, 8.8%), Spaceship, Inc. (563, 4.8%) were the three registrars with the most phishing domains this month.
+Dynadot Inc (1,763, 14.9%), NICENIC INTERNATIONAL GROUP CO., LIMITED (1,038, 8.8%), Spaceship, Inc. (557, 4.7%) were the three registrars with the most phishing domains this month.
 
-Top 3 registrars account for **3,337 domains** (28.2% of threats).
+Top 3 registrars account for **3,358 domains** (28.4% of threats).
 
 ### Detection Landscape
 
-alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSeeker (8,469, 71.7%), Fortinet (7,850, 66.4%) were the most active VirusTotal engines. Overall, 11,353 of 11,816 domains (96.1%) had at least one VirusTotal detection.
+alphaMountain.ai (10,045, 85.1%), Gridinsoft (9,784, 82.9%), Forcepoint ThreatSeeker (8,807, 74.6%), Fortinet (7,913, 67.0%) were the most active VirusTotal engines. Overall, 11,391 of 11,808 domains (96.5%) had at least one VirusTotal detection.
 
 ### Recommendations
 
-- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 96.1% of this month's domains are already flagged.
+- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 96.5% of this month's domains are already flagged.
 - **For SOC Analysts** — Prioritise domains registered with Dynadot Inc in the `.com` zone, the highest-volume combination this month.
 - **For Registrars** — Dynadot Inc and NICENIC INTERNATIONAL GROUP CO., LIMITED hold the largest share of reported domains; faster abuse handling would have the biggest impact.
 - **For Brand Owners** — Ledger, Whatsapp, Facebook should monitor for look-alike registrations.
@@ -147,9 +147,9 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 
 | # | Registrar | Domains | Share | Trend |
 |:--:|:---|------:|:---|:---:|
-| **1** | Dynadot Inc | **1,736** | `██░░░░░░░░░░░░░` 14.7% | 🔻 |
+| **1** | Dynadot Inc | **1,763** | `██░░░░░░░░░░░░░` 14.9% | 🔻 |
 | **2** | NICENIC INTERNATIONAL GROUP CO., LIMITED | **1,038** | `█░░░░░░░░░░░░░░` 8.8% | 🔻 |
-| **3** | Spaceship, Inc. | **563** | `█░░░░░░░░░░░░░░` 4.8% | 🔻 |
+| **3** | Spaceship, Inc. | **557** | `█░░░░░░░░░░░░░░` 4.7% | 🔻 |
 | **4** | NameCheap, Inc. | **345** | `░░░░░░░░░░░░░░░` 2.9% | 🆕 |
 | **5** | GoDaddy.com, LLC | **218** | `░░░░░░░░░░░░░░░` 1.8% | 🔻 |
 | **6** | NameSilo, LLC | **217** | `░░░░░░░░░░░░░░░` 1.8% | 🔻 |
@@ -158,7 +158,7 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 | **9** | Dominet (HK) Limited | **156** | `░░░░░░░░░░░░░░░` 1.3% | 🆕 |
 | **10** | NAMECHEAP INC | **154** | `░░░░░░░░░░░░░░░` 1.3% | 🆕 |
 
-> ⚠️ Top 3 registrars = **3,337** domains (28.2% of all threats)
+> ⚠️ Top 3 registrars = **3,358** domains (28.4% of all threats)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -166,7 +166,7 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 
 | # | TLD | Domains | Share | vs Prev |
 |:--:|:---|------:|------:|:---:|
-| **1** | `.com` | **4,173** | 35.3% | 🔻 |
+| **1** | `.com` | **4,172** | 35.3% | 🔻 |
 | **2** | `.shop` | **1,619** | 13.7% | 🔻 |
 | **3** | `.app` | **1,068** | 9.0% | 🔻 |
 | **4** | `.dev` | **853** | 7.2% | 🔻 |
@@ -183,8 +183,8 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 
 | # | Country | Domains | Share |
 |:--:|:---|------:|------:|
-| **1** | Unknown | **9,863** | 83.5% |
-| **2** | US | **1,084** | 9.2% |
+| **1** | Unknown | **9,862** | 83.5% |
+| **2** | US | **1,078** | 9.1% |
 | **3** | CN | **98** | 0.8% |
 | **4** | HK | **83** | 0.7% |
 | **5** | FR | **75** | 0.6% |
@@ -202,7 +202,7 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 |:--:|:---|------:|------:|
 | **1** | Ledger | **419** | 3.5% |
 | **2** | Whatsapp | **203** | 1.7% |
-| **3** | Facebook | **124** | 1.0% |
+| **3** | Facebook | **124** | 1.1% |
 | **4** | Google | **117** | 1.0% |
 | **5** | Microsoft | **93** | 0.8% |
 | **6** | MetaMask | **93** | 0.8% |
@@ -225,23 +225,23 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 
 | # | Engine | Detections | Coverage |
 |:--:|:---|------:|------:|
-| **1** | alphaMountain.ai | **9,955** | 84.3% |
-| **2** | Gridinsoft | **9,761** | 82.6% |
-| **3** | Forcepoint ThreatSeeker | **8,469** | 71.7% |
-| **4** | Fortinet | **7,850** | 66.4% |
-| **5** | SOCRadar | **7,710** | 65.3% |
-| **6** | G-Data | **7,340** | 62.1% |
-| **7** | BitDefender | **6,943** | 58.8% |
-| **8** | VIPRE | **6,867** | 58.1% |
-| **9** | ESET | **6,481** | 54.8% |
-| **10** | Lionic | **6,142** | 52.0% |
-| **11** | Sophos | **6,056** | 51.3% |
-| **12** | Webroot | **5,635** | 47.7% |
-| **13** | Kaspersky | **4,638** | 39.3% |
-| **14** | CyRadar | **4,295** | 36.3% |
-| **15** | Seclookup | **3,807** | 32.2% |
+| **1** | alphaMountain.ai | **10,045** | 85.1% |
+| **2** | Gridinsoft | **9,784** | 82.9% |
+| **3** | Forcepoint ThreatSeeker | **8,807** | 74.6% |
+| **4** | Fortinet | **7,913** | 67.0% |
+| **5** | SOCRadar | **7,828** | 66.3% |
+| **6** | G-Data | **7,415** | 62.8% |
+| **7** | BitDefender | **7,032** | 59.6% |
+| **8** | VIPRE | **6,916** | 58.6% |
+| **9** | ESET | **6,529** | 55.3% |
+| **10** | Lionic | **6,190** | 52.4% |
+| **11** | Sophos | **6,075** | 51.4% |
+| **12** | Webroot | **5,652** | 47.9% |
+| **13** | Kaspersky | **4,656** | 39.4% |
+| **14** | CyRadar | **4,316** | 36.6% |
+| **15** | Seclookup | **3,846** | 32.6% |
 
-> ![VT flagged](https://img.shields.io/badge/VT%20flagged-11%2C353%20%2F%2011%2C816-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-749-000000?style=flat-square)
+> ![VT flagged](https://img.shields.io/badge/VT%20flagged-11%2C391%20%2F%2011%2C808-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-752-000000?style=flat-square)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -250,7 +250,7 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 | Format | File | Description |
 |:-------|:-----|:------------|
 | 📋 Report | [`README.md`](.) | This report |
-| 🗃️ Threats | [`2026-11-threats.json`](2026-11-threats.json) | **11,816** threats with registrars, IPs, VT vendors |
+| 🗃️ Threats | [`2026-11-threats.json`](2026-11-threats.json) | **11,808** threats with registrars, IPs, VT vendors |
 | 📈 Chart | [`2026-11-activity.svg`](2026-11-activity.svg) | Daily detection activity graph |
 
 > 💡 **API access**: Query any domain at [`api.destroy.tools/v1/check`](https://api.destroy.tools/v1/check?domain=example.com) — free, no API key
@@ -283,8 +283,8 @@ alphaMountain.ai (9,955, 84.3%), Gridinsoft (9,761, 82.6%), Forcepoint ThreatSee
 | [August 2026](../../2026/08/) | **19,782** |
 | [September 2026](../../2026/09/) | **16,250** |
 | [October 2026](../../2026/10/) | **19,567** |
-| 📍 **November 2026** | **11,816** |
-| [December 2026](../../2026/12/) | **684** |
+| 📍 **November 2026** | **11,808** |
+| [December 2026](../../2026/12/) | **1,230** |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
