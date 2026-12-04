@@ -1,7 +1,17 @@
 {
   "OpenPhish": {
-    "hash": "10eeeae4a9a24a3e54c87c420657aeb75c98fad158285caa427199fbe7db98d3",
+    "hash": "8b7c45feb048e8e6922cd12012e0ca4acc8b74adc0c5be5344e72620682d47c0",
     "count": 300,
+    "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "29db217ac256f5d5fa0970b70bbbafb185e0c56f082c31b93a71f7c9f3cd48bb",
+    "count": 120523,
+    "consecutive_failures": 0
+  },
+  "SPMedia_DetectedURLs": {
+    "hash": "f59f64c2d2ad8827c3f41b3c595ef787d3ebdc9b1a29ec62ddbc4dbe4f07709f",
+    "count": 1532,
     "consecutive_failures": 0
   },
   "Polkadot": {
@@ -9,24 +19,9 @@
     "count": 53971,
     "consecutive_failures": 0
   },
-  "SPMedia_DetectedURLs": {
-    "hash": "766d64c02e61c5c543a2185fabf4d4ca6b68f929528306b9faac3f26fff6f2ea",
-    "count": 1531,
-    "consecutive_failures": 0
-  },
-  "Enkrypt_Blacklist": {
-    "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
-    "count": 243814,
-    "consecutive_failures": 1
-  },
   "Codeesura": {
     "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
     "count": 53970,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "e5be23e29fcf866895428791f36dce74cf2cc32f035fd4f66a238313b807ec6a",
-    "count": 120615,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Nikolai": {
@@ -35,8 +30,8 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "f9eaf0f1861841f6c707da4164b29e65f3cca5e30bb69d6cbb3b467dd364f4fa",
-    "count": 743,
+    "hash": "d3206f39f6e3971437cca3354be9adf3ad5a497f103a311254ab1f7a0a2e2df1",
+    "count": 739,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -50,14 +45,19 @@
     "consecutive_failures": 0
   },
   "SEAL": {
-    "hash": "6c272436ed1f9887310c75b5dd66249ee339d81bc69e0fee258eeaad623c8040",
-    "count": 117434,
+    "hash": "46db3200d17fa75642377c328b96b835099046a61d835823fc86eec2808df67b",
+    "count": 117561,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
-    "hash": "56f322825eb7deafe864485f1f6fe8c39aa143a46a2360e2a0055bb165505902",
-    "count": 363853,
+    "hash": "c11f5810a081afb48ddcc6637f186ced3f8fd39e2143be70933853dfa00c301a",
+    "count": 363914,
     "consecutive_failures": 0
   },
-  "total_count": 1201510
+  "Enkrypt_Blacklist": {
+    "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
+    "count": 243814,
+    "consecutive_failures": 0
+  },
+  "total_count": 1202730
 }
