@@ -1,6 +1,6 @@
 {
   "OpenPhish": {
-    "hash": "893eb2922f0437955e37c26f417bade8a89d168e796c7dd1099a23fd6f095d3b",
+    "hash": "bd8fa731ec07fe3eeef6ebce472236286e0f881b5eb4adcab4ab3f152be3be31",
     "count": 300,
     "consecutive_failures": 0
   },
@@ -10,23 +10,18 @@
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
-    "hash": "f59f64c2d2ad8827c3f41b3c595ef787d3ebdc9b1a29ec62ddbc4dbe4f07709f",
-    "count": 1532,
+    "hash": "52634cc9f8d50b3a2ddeffdcfcb91a8ace0e33b9095357616759045f48e2a560",
+    "count": 1533,
     "consecutive_failures": 0
   },
   "Enkrypt_Blacklist": {
     "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
     "count": 243814,
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "Codeesura": {
     "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
     "count": 53970,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "b76503ec286df9a35099501d25cc572bd54493d417f2eb3e0bf4af036ea59d74",
-    "count": 120458,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Nikolai": {
@@ -35,8 +30,13 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "af7b9713ff954be4494e262dc2020ad5788c163dc5f722c22bdf2efddb2f2ff5",
-    "count": 754,
+    "hash": "f71356bb92578cefb3a82d1994a145eb541b3e459661273cb86514da443d4d9c",
+    "count": 772,
+    "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "8dd5da9bfbc06734f238ed66a5d1998dadfeb3726cfa2bd589c2c5b168e6dfae",
+    "count": 120386,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -50,8 +50,8 @@
     "consecutive_failures": 0
   },
   "SEAL": {
-    "hash": "0f0152e6f4ca40d59367b193d6f2e9d408099b29b84d965e2781ce38f45b17dc",
-    "count": 117627,
+    "hash": "ea5bb51be8e3e538add885bdbba668f63f57cededed4d7132490245f514665d3",
+    "count": 117564,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
@@ -59,5 +59,5 @@
     "count": 363914,
     "consecutive_failures": 0
   },
-  "total_count": 1203415
+  "total_count": 1203956
 }
