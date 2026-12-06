@@ -1,12 +1,17 @@
 {
   "OpenPhish": {
-    "hash": "219a8852b593602d02bb03d5455aadcf603ff1a53dcfb2386a14d3f388e09378",
+    "hash": "4222656fbb70564c27015901e39aa6a49e79df455b0e4891935823ee082c4316",
     "count": 300,
     "consecutive_failures": 0
   },
   "Polkadot": {
     "hash": "e6dab0ecf95948282d710ead422876cf27a5b4bb46e3e2656ee20eb8cfe4c739",
     "count": 53971,
+    "consecutive_failures": 0
+  },
+  "Codeesura": {
+    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
+    "count": 53970,
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
@@ -17,12 +22,7 @@
   "Enkrypt_Blacklist": {
     "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
     "count": 243814,
-    "consecutive_failures": 1
-  },
-  "Codeesura": {
-    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
-    "count": 53970,
-    "consecutive_failures": 0
+    "consecutive_failures": 2
   },
   "DiscordPhishing_Nikolai": {
     "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
@@ -30,8 +30,8 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "022c2ecfc2a67fcc3057c15c6c93605fef37a757113b2521fcbc3390ab290c7d",
-    "count": 781,
+    "hash": "d762a1af455630dedb40252120cf550b313f53c402bd71722c7b230ee3dff457",
+    "count": 797,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -44,20 +44,20 @@
     "count": 107769,
     "consecutive_failures": 0
   },
-  "MetaMask": {
-    "hash": "96647f37bcd22adb0579162c33c83f823a2f4b98d3d343f30224ce10dac154c1",
-    "count": 120764,
-    "consecutive_failures": 0
-  },
-  "SEAL": {
-    "hash": "30756d08fcd89ede0ae2618bb06fe6d21f71171f29ac99eea67f3ca044699eed",
-    "count": 117737,
-    "consecutive_failures": 0
-  },
   "ScamSniffer": {
     "hash": "93767c578627d30982dedc2bf419783be940d5490c5dd973fb9d42a03fb36ecd",
     "count": 363983,
     "consecutive_failures": 0
   },
-  "total_count": 1205226
+  "MetaMask": {
+    "hash": "701ab68a3cc7b55faa7dd5e61a735ed14d2669a9e82c0d46087c48e9b4a3bbb3",
+    "count": 120646,
+    "consecutive_failures": 0
+  },
+  "SEAL": {
+    "hash": "6b2b85d49e85a5db1e801d312fc4556097c0fd3dc7593760cb32f7f9a13cc73a",
+    "count": 117659,
+    "consecutive_failures": 0
+  },
+  "total_count": 1205499
 }
