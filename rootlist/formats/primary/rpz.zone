@@ -1,7 +1,7 @@
-; Destroylist - Primary | RPZ zone | 238,275 domains | 2026-12-06 16:35 UTC
+; Destroylist - Primary | RPZ zone | 238,275 domains | 2026-12-06 18:02 UTC
 ; https://github.com/phishdestroy/destroylist
 $TTL 300
-@ SOA localhost. root.localhost. 1796574914 86400 7200 2592000 300
+@ SOA localhost. root.localhost. 1796580140 86400 7200 2592000 300
   NS  localhost.
 
 0-0sc.com CNAME .
@@ -173528,6 +173528,8 @@ follow-bridge.wixstudio.com CNAME .
 *.follow-bridge.wixstudio.com CNAME .
 follow-desktop.wixstudio.com CNAME .
 *.follow-desktop.wixstudio.com CNAME .
+follow-fp.online CNAME .
+*.follow-fp.online CNAME .
 follow-myparcel.com CNAME .
 *.follow-myparcel.com CNAME .
 follow-up-ledger-site.pages.dev CNAME .
@@ -236252,8 +236254,6 @@ ksauruvisit.one CNAME .
 *.ksauruvisit.one CNAME .
 ksbathmat.com CNAME .
 *.ksbathmat.com CNAME .
-ksbot.org CNAME .
-*.ksbot.org CNAME .
 ksfinanceltd.live CNAME .
 *.ksfinanceltd.live CNAME .
 ksghnfcpaa.cgil.pt CNAME .
