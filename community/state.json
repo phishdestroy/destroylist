@@ -1,12 +1,12 @@
 {
   "OpenPhish": {
-    "hash": "6220961d4be67411fdae1b8099b42c3f89297967ed60e90fb78c5917f0da03c1",
+    "hash": "bfdb68ce6fd70f36053b646505305049a1992c3ec794a915d12160dab45cd982",
     "count": 300,
     "consecutive_failures": 0
   },
-  "Polkadot": {
-    "hash": "e6dab0ecf95948282d710ead422876cf27a5b4bb46e3e2656ee20eb8cfe4c739",
-    "count": 53971,
+  "MetaMask": {
+    "hash": "9cf2ddfbb4c003e28e5f4ee2349522619ce99d04259f04b69f62fda44f0d9a55",
+    "count": 120923,
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
@@ -17,16 +17,11 @@
   "Enkrypt_Blacklist": {
     "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
     "count": 243814,
-    "consecutive_failures": 8
+    "consecutive_failures": 9
   },
-  "MetaMask": {
-    "hash": "b5d4e23f7a18d07942729e2fc94f6131d3e87bbb238be652f79438d542a36fef",
-    "count": 121110,
-    "consecutive_failures": 0
-  },
-  "DiscordPhishing_Nikolai": {
-    "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
-    "count": 21901,
+  "Polkadot": {
+    "hash": "e6dab0ecf95948282d710ead422876cf27a5b4bb46e3e2656ee20eb8cfe4c739",
+    "count": 53971,
     "consecutive_failures": 0
   },
   "Codeesura": {
@@ -35,13 +30,18 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "d429055011b612ed29516c7be28fc402ae078740c9f66709ed089fd4fc682da2",
-    "count": 795,
+    "hash": "1312afe2051cbae6953b9cc16764594d0d37d73f07f14ad6a839eaff970a8821",
+    "count": 779,
     "consecutive_failures": 0
   },
-  "CryptoFirewall": {
-    "hash": "dbcf7de79226c864eca7a5881dc2ead8c10b1d0dff9b84c88bf872284f3a8bcd",
-    "count": 107769,
+  "DiscordPhishing_Nikolai": {
+    "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
+    "count": 21901,
+    "consecutive_failures": 0
+  },
+  "SEAL": {
+    "hash": "2f559cbee62c46a5e1f66587eeb10445ebc9d63ecaca0db374a3b1ee60f135d5",
+    "count": 117838,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -49,15 +49,15 @@
     "count": 37073,
     "consecutive_failures": 0
   },
-  "SEAL": {
-    "hash": "f484c5223af42cd8b2e8943b8dd113b3e97a2db406161643ef435b5c2f0ed0ce",
-    "count": 118056,
+  "CryptoFirewall": {
+    "hash": "dbcf7de79226c864eca7a5881dc2ead8c10b1d0dff9b84c88bf872284f3a8bcd",
+    "count": 107769,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
-    "hash": "474a10665aebe3278e98cd849ef4712974f870a2b9a9f7c115c66a62894f468a",
-    "count": 364142,
+    "hash": "201513b7f82e3cbc0ddbda37e032bab750c02c70e1f7000eb00c321c526b52af",
+    "count": 364246,
     "consecutive_failures": 0
   },
-  "total_count": 1207923
+  "total_count": 1208376
 }
