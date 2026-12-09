@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "vantage": "scan-hub: 3 Linode hosts, direct DNS and HTTP, browser user agent",
+  "scanned": 616766,
+  "coverage": 1.0,
+  "primary": {
+    "listed": 238257,
+    "live_here": 51267
+  },
+  "community": {
+    "listed": 528787,
+    "live_here": 125198
+  },
+  "states": {
+    "BLOCKED": 143051,
+    "NXDOMAIN": 135529,
+    "LIVE": 125456,
+    "EMPTY": 92572,
+    "NO_DNS": 49154,
+    "HTTP_ERROR": 48899,
+    "SERVER_ERROR": 9868,
+    "PARKED": 6426,
+    "ORIGIN_DOWN": 4471,
+    "SUSPENDED": 1325,
+    "CF_WARNING": 15
+  },
+  "agreement": {
+    "live_both": 86860,
+    "live_only_here": 38596,
+    "live_only_there": 41024,
+    "dead_both": 206897
+  },
+  "takedowns": {
+    "CF_WARNING": 15,
+    "PARKED": 6426,
+    "SUSPENDED": 1325
+  },
+  "died": 0,
+  "revived": 0
+}
