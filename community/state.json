@@ -1,7 +1,12 @@
 {
   "OpenPhish": {
-    "hash": "5eccb4bb3d79d2bf5fa5efad5776ec6c8c548ea99cd45401f22029cef55d1b69",
-    "count": 300,
+    "hash": "d93662161863ba81316a55a26aa81016802c5b586c0ba9ff2129b0f1c2fc7486",
+    "count": 299,
+    "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "44190cb88e82f291262699e8f91d49a99a27987cac0043943f1db212a1e3b455",
+    "count": 125324,
     "consecutive_failures": 0
   },
   "Polkadot": {
@@ -10,19 +15,14 @@
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
-    "hash": "b6665ed7a2e28fe220bab1b341913d10daf30d76d9b61e147993a2b8f61dc0b0",
-    "count": 1539,
+    "hash": "d60cbc9ca332d0079b598fb7439c3d7d0cd88ffec1937dc95ac5cf18dd51b1e6",
+    "count": 1542,
     "consecutive_failures": 0
   },
   "Enkrypt_Blacklist": {
     "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
     "count": 243814,
-    "consecutive_failures": 13
-  },
-  "MetaMask": {
-    "hash": "1a379ec9ea3a7963f61d059f8d196b52d11310e28059f97dd7bb044e8752d5be",
-    "count": 125107,
-    "consecutive_failures": 0
+    "consecutive_failures": 14
   },
   "Codeesura": {
     "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
@@ -35,8 +35,8 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "d2d14f42807908797adbfad603d63f5f2849c679993e425cc544aaf1abc6f785",
-    "count": 789,
+    "hash": "6300406602eea3c4c85c09faf5294db1ab16f895b3f8846bd939b8af5a59c540",
+    "count": 796,
     "consecutive_failures": 0
   },
   "CryptoFirewall": {
@@ -50,14 +50,14 @@
     "consecutive_failures": 0
   },
   "SEAL": {
-    "hash": "495706d2d2123fc384529e15d3ef057fa52871e10f107ee822e785b3ef313b71",
-    "count": 120717,
+    "hash": "1c93c30cadb40d3e8038441fb3fafd2c2d0a1887c536d12dcf3c73c65aaadd41",
+    "count": 120841,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
-    "hash": "5856ef7744057c11be0b7b97e809fed8b3d8c0cbb1e8b403ee5d4980cbf86da5",
-    "count": 364479,
+    "hash": "81950fb41c57ccd03b34b9afcb07bbeb6bdae3079ab99eb389a6be6bfe6797c5",
+    "count": 364604,
     "consecutive_failures": 0
   },
-  "total_count": 1214572
+  "total_count": 1215230
 }
