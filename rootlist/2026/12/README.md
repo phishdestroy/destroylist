@@ -1,6 +1,6 @@
 <!--
   PhishDestroy Threat Intelligence Report — December 2026
-  3,898 phishing & scam domains detected · Kill rate: 36.5%
+  4,188 phishing & scam domains detected · Kill rate: 32.5%
   Keywords: phishing report, threat intelligence, 2026-12, destroylist, scam domains, crypto drainer,
   phishing detection, domain blocklist, threat feed, VirusTotal, registrar abuse, brand impersonation,
   cryptocurrency phishing, wallet drainer, monthly security report, cybersecurity analytics
@@ -19,15 +19,15 @@
 <br>
 
 <a href="https://github.com/phishdestroy/destroylist">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%203%2C898%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2036.5%25%20Kill%20Rate%3B%F0%9F%93%8A%20December%202026%20Report" alt="December 2026 Threat Intelligence Report" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%204%2C188%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2032.5%25%20Kill%20Rate%3B%F0%9F%93%8A%20December%202026%20Report" alt="December 2026 Threat Intelligence Report" />
 </a>
 
 <br><br>
 
-![domains](https://img.shields.io/badge/domains-3%2C898-FF0000?style=for-the-badge)
-![vs prev month](https://img.shields.io/badge/daily%20avg%20vs%20prev---1%25-FF0000?style=for-the-badge)
-![kill rate](https://img.shields.io/badge/kill%20rate-36.5%25-000000?style=for-the-badge)
-![VT coverage](https://img.shields.io/badge/VT%20coverage-95.7%25-FF0000?style=for-the-badge)
+![domains](https://img.shields.io/badge/domains-4%2C188-FF0000?style=for-the-badge)
+![vs prev month](https://img.shields.io/badge/daily%20avg%20vs%20prev---3%25-FF0000?style=for-the-badge)
+![kill rate](https://img.shields.io/badge/kill%20rate-32.5%25-000000?style=for-the-badge)
+![VT coverage](https://img.shields.io/badge/VT%20coverage-95.1%25-FF0000?style=for-the-badge)
 
 <br><br>
 
@@ -48,11 +48,11 @@
 
 | ![detected](https://img.shields.io/badge/detected--FF0000?style=flat-square) | ![live](https://img.shields.io/badge/live--CC0000?style=flat-square) | ![dead](https://img.shields.io/badge/dead--000000?style=flat-square) | ![enriched](https://img.shields.io/badge/enriched--333333?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **3,898** | **2,401** | **1,381** | **1,888** |
+| **4,188** | **2,655** | **1,280** | **2,285** |
 
 | ![VirusTotal](https://img.shields.io/badge/VirusTotal--FF0000?style=flat-square) | ![Google SB](https://img.shields.io/badge/Google%20SB--000000?style=flat-square) | ![Avg Response](https://img.shields.io/badge/Avg%20Response--FF0000?style=flat-square) | ![Median](https://img.shields.io/badge/Median--000000?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **3,731** (95.7%) | **208** | **26.8h** | **10h** |
+| **3,984** (95.1%) | **228** | **33.4h** | **9h** |
 
 </div>
 
@@ -60,7 +60,7 @@
 <img src="2026-12-activity.svg" alt="Daily Threat Detections — December 2026" width="850" />
 </div>
 
-> Peak: **2026-12-03** (533) &nbsp;·&nbsp; Low: **2026-12-10** (86) &nbsp;·&nbsp; Active days: **10** *(month ongoing)*
+> Peak: **2026-12-03** (533) &nbsp;·&nbsp; Low: **2026-12-11** (20) &nbsp;·&nbsp; Active days: **11** *(month ongoing)*
 
 <details>
 <summary>📊 <b>Daily breakdown</b></summary>
@@ -76,8 +76,9 @@
 | `2026-12-06` | **398** | `███████████████░░░░░` |
 | `2026-12-07` | **299** | `███████████░░░░░░░░░` |
 | `2026-12-08` | **265** | `██████████░░░░░░░░░░` |
-| `2026-12-09` | **448** | `█████████████████░░░` |
-| `2026-12-10` | **86** | `███░░░░░░░░░░░░░░░░░` |
+| `2026-12-09` | **447** | `█████████████████░░░` |
+| `2026-12-10` | **357** | `█████████████░░░░░░░` |
+| `2026-12-11` | **20** | `█░░░░░░░░░░░░░░░░░░░` |
 
 </details>
 
@@ -87,36 +88,36 @@
 
 ### Executive Summary
 
-December 2026 has detected **3,898** phishing and scam domains across 10 active days *(month ongoing as of 2026-12-10)*; at 390 domains per day that is a **-1%** change in daily volume from November 2026 (394 per day). The kill rate stands at **36.5%**, with 1,381 domains no longer serving content and 2,401 still live. VirusTotal flagged **95.7%** of the month's domains and Google Safe Browsing flagged 208. The leading registrar was Dynadot Inc with 452 domains (11.6%). Coinbase was the most impersonated brand (45 domains).
+December 2026 has detected **4,188** phishing and scam domains across 11 active days *(month ongoing as of 2026-12-11)*; at 381 domains per day that is a **-3%** change in daily volume from November 2026 (394 per day). The kill rate stands at **32.5%**, with 1,280 domains no longer serving content and 2,655 still live. VirusTotal flagged **95.1%** of the month's domains and Google Safe Browsing flagged 228. The leading registrar was Dynadot Inc with 478 domains (11.4%). Coinbase was the most impersonated brand (48 domains).
 
 ### Key Trends
 
-- **Volume** — 3,898 domains in 10 days so far; daily volume -1% vs November 2026.
-- **VirusTotal coverage** — 95.7% vs 96.5% the previous month.
-- **Registrars** — Dynadot Inc ranked #1 with 452 domains. New in the top 10: NETIM SAS, Hosting Concepts B.V. d/b/a Registrar.eu, Key-Systems GmbH.
-- **Domain zones** — `.com` led with 1,684 domains (43.2%), followed by `.app`, `.shop`, `.digital`.
-- **Brands** — top targets were Coinbase, Ledger, Google. New in the top 10: Coinbase, Investmentscam, X.com.
+- **Volume** — 4,188 domains in 11 days so far; daily volume -3% vs November 2026.
+- **VirusTotal coverage** — 95.1% vs 96.5% the previous month.
+- **Registrars** — Dynadot Inc ranked #1 with 478 domains. New in the top 10: NETIM SAS, Hosting Concepts B.V. d/b/a Registrar.eu, Key-Systems GmbH.
+- **Domain zones** — `.com` led with 1,830 domains (43.7%), followed by `.app`, `.shop`, `.digital`.
+- **Brands** — top targets were Coinbase, Google, X.com. New in the top 10: Coinbase, X.com, Investmentscam.
 
 ### Activity Patterns
 
-Detections peaked on **2026-12-03** with 533 domains; the lowest day was 2026-12-10 (86). The daily average was 390 domains.
+Detections peaked on **2026-12-03** with 533 domains; the lowest day was 2026-12-11 (20). The daily average was 381 domains. Days below 10% of the peak: 1.
 
 ### Registrar Accountability
 
-Dynadot Inc (452, 11.6%), Spaceship, Inc. (381, 9.8%), NICENIC INTERNATIONAL GROUP CO., LIMITED (288, 7.4%) were the three registrars with the most phishing domains this month.
+Dynadot Inc (478, 11.4%), Spaceship, Inc. (405, 9.7%), NICENIC INTERNATIONAL GROUP CO., LIMITED (390, 9.3%) were the three registrars with the most phishing domains this month.
 
-Top 3 registrars account for **1,121 domains** (28.8% of threats).
+Top 3 registrars account for **1,273 domains** (30.4% of threats).
 
 ### Detection Landscape
 
-alphaMountain.ai (3,007, 77.1%), Forcepoint ThreatSeeker (2,728, 70.0%), Gridinsoft (2,531, 64.9%), SOCRadar (2,480, 63.6%) were the most active VirusTotal engines. Overall, 3,731 of 3,898 domains (95.7%) had at least one VirusTotal detection.
+alphaMountain.ai (3,047, 72.8%), Forcepoint ThreatSeeker (2,759, 65.9%), Gridinsoft (2,560, 61.1%), SOCRadar (2,507, 59.9%) were the most active VirusTotal engines. Overall, 3,984 of 4,188 domains (95.1%) had at least one VirusTotal detection.
 
 ### Recommendations
 
-- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 95.7% of this month's domains are already flagged.
+- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 95.1% of this month's domains are already flagged.
 - **For SOC Analysts** — Prioritise domains registered with Dynadot Inc in the `.com` zone, the highest-volume combination this month.
 - **For Registrars** — Dynadot Inc and Spaceship, Inc. hold the largest share of reported domains; faster abuse handling would have the biggest impact.
-- **For Brand Owners** — Coinbase, Ledger, Google should monitor for look-alike registrations.
+- **For Brand Owners** — Coinbase, Google, X.com should monitor for look-alike registrations.
 - **For End Users** — Check unfamiliar crypto and login links at [api.destroy.tools](https://api.destroy.tools/v1/check?domain=example.com) before connecting a wallet.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
@@ -125,18 +126,18 @@ alphaMountain.ai (3,007, 77.1%), Forcepoint ThreatSeeker (2,728, 70.0%), Gridins
 
 | # | Registrar | Domains | Share | Trend |
 |:--:|:---|------:|:---|:---:|
-| **1** | Dynadot Inc | **452** | `██░░░░░░░░░░░░░` 11.6% | 🔻 |
-| **2** | Spaceship, Inc. | **381** | `█░░░░░░░░░░░░░░` 9.8% | 🔻 |
-| **3** | NICENIC INTERNATIONAL GROUP CO., LIMITED | **288** | `█░░░░░░░░░░░░░░` 7.4% | 🔻 |
-| **4** | MainReg Inc. | **221** | `█░░░░░░░░░░░░░░` 5.7% | 🔺 |
-| **5** | NameCheap, Inc. | **162** | `█░░░░░░░░░░░░░░` 4.2% | 🔻 |
-| **6** | NETIM SAS | **148** | `█░░░░░░░░░░░░░░` 3.8% | 🆕 |
-| **7** | Hosting Concepts B.V. d/b/a Registrar.eu | **140** | `█░░░░░░░░░░░░░░` 3.6% | 🆕 |
-| **8** | Key-Systems GmbH | **125** | `░░░░░░░░░░░░░░░` 3.2% | 🆕 |
-| **9** | NameSilo, LLC | **88** | `░░░░░░░░░░░░░░░` 2.3% | 🔻 |
-| **10** | GoDaddy.com, LLC | **76** | `░░░░░░░░░░░░░░░` 1.9% | 🔻 |
+| **1** | Dynadot Inc | **478** | `██░░░░░░░░░░░░░` 11.4% | 🔻 |
+| **2** | Spaceship, Inc. | **405** | `█░░░░░░░░░░░░░░` 9.7% | 🔻 |
+| **3** | NICENIC INTERNATIONAL GROUP CO., LIMITED | **390** | `█░░░░░░░░░░░░░░` 9.3% | 🔻 |
+| **4** | MainReg Inc. | **229** | `█░░░░░░░░░░░░░░` 5.5% | 🔺 |
+| **5** | NameCheap, Inc. | **170** | `█░░░░░░░░░░░░░░` 4.1% | 🔻 |
+| **6** | NETIM SAS | **154** | `█░░░░░░░░░░░░░░` 3.7% | 🆕 |
+| **7** | Hosting Concepts B.V. d/b/a Registrar.eu | **142** | `█░░░░░░░░░░░░░░` 3.4% | 🆕 |
+| **8** | Key-Systems GmbH | **128** | `░░░░░░░░░░░░░░░` 3.1% | 🆕 |
+| **9** | NameSilo, LLC | **103** | `░░░░░░░░░░░░░░░` 2.5% | 🔻 |
+| **10** | GoDaddy.com, LLC | **80** | `░░░░░░░░░░░░░░░` 1.9% | 🔻 |
 
-> ⚠️ Top 3 registrars = **1,121** domains (28.8% of all threats)
+> ⚠️ Top 3 registrars = **1,273** domains (30.4% of all threats)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -144,16 +145,16 @@ alphaMountain.ai (3,007, 77.1%), Forcepoint ThreatSeeker (2,728, 70.0%), Gridins
 
 | # | TLD | Domains | Share | vs Prev |
 |:--:|:---|------:|------:|:---:|
-| **1** | `.com` | **1,684** | 43.2% | 🔻 |
-| **2** | `.app` | **379** | 9.7% | 🔻 |
-| **3** | `.shop` | **281** | 7.2% | 🔻 |
-| **4** | `.digital` | **206** | 5.3% | 🔻 |
-| **5** | `.dev` | **148** | 3.8% | 🔻 |
-| **6** | `.pro` | **111** | 2.8% | 🆕 |
-| **7** | `.click` | **91** | 2.3% | 🔻 |
-| **8** | `.net` | **86** | 2.2% | 🔻 |
-| **9** | `.io` | **80** | 2.1% | 🔻 |
-| **10** | `.top` | **76** | 1.9% | 🆕 |
+| **1** | `.com` | **1,830** | 43.7% | 🔻 |
+| **2** | `.app` | **405** | 9.7% | 🔻 |
+| **3** | `.shop` | **295** | 7.0% | 🔻 |
+| **4** | `.digital` | **220** | 5.3% | 🔺 |
+| **5** | `.dev` | **154** | 3.7% | 🔻 |
+| **6** | `.pro` | **119** | 2.8% | 🆕 |
+| **7** | `.click` | **100** | 2.4% | 🔻 |
+| **8** | `.net` | **94** | 2.2% | 🔻 |
+| **9** | `.top` | **81** | 1.9% | 🆕 |
+| **10** | `.io` | **80** | 1.9% | 🔻 |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -161,16 +162,16 @@ alphaMountain.ai (3,007, 77.1%), Forcepoint ThreatSeeker (2,728, 70.0%), Gridins
 
 | # | Country | Domains | Share |
 |:--:|:---|------:|------:|
-| **1** | Unknown | **2,866** | 73.5% |
-| **2** | US | **492** | 12.6% |
-| **3** | NL | **160** | 4.1% |
-| **4** | CN | **36** | 0.9% |
-| **5** | CH | **27** | 0.7% |
-| **6** | GB | **25** | 0.6% |
-| **7** | HK | **21** | 0.5% |
-| **8** | AU | **20** | 0.5% |
-| **9** | FR | **14** | 0.4% |
-| **10** | LT | **14** | 0.4% |
+| **1** | Unknown | **3,003** | 71.7% |
+| **2** | US | **539** | 12.9% |
+| **3** | NL | **164** | 3.9% |
+| **4** | RS | **56** | 1.3% |
+| **5** | CN | **41** | 1.0% |
+| **6** | HK | **34** | 0.8% |
+| **7** | CH | **30** | 0.7% |
+| **8** | GB | **26** | 0.6% |
+| **9** | AU | **20** | 0.5% |
+| **10** | FR | **16** | 0.4% |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -178,16 +179,16 @@ alphaMountain.ai (3,007, 77.1%), Forcepoint ThreatSeeker (2,728, 70.0%), Gridins
 
 | # | Brand | Domains | Share |
 |:--:|:---|------:|------:|
-| **1** | Coinbase | **45** | 1.2% |
-| **2** | Ledger | **38** | 1.0% |
-| **3** | Google | **35** | 0.9% |
-| **4** | Investmentscam | **18** | 0.5% |
-| **5** | X.com | **18** | 0.5% |
-| **6** | Facebook | **14** | 0.4% |
-| **7** | Microsoft | **14** | 0.4% |
-| **8** | Netflix | **14** | 0.4% |
-| **9** | OKX | **14** | 0.4% |
-| **10** | Binance | **12** | 0.3% |
+| **1** | Coinbase | **48** | 1.1% |
+| **2** | Google | **40** | 1.0% |
+| **3** | X.com | **40** | 1.0% |
+| **4** | Ledger | **38** | 0.9% |
+| **5** | Investmentscam | **19** | 0.5% |
+| **6** | Steam | **16** | 0.4% |
+| **7** | Facebook | **14** | 0.3% |
+| **8** | Microsoft | **14** | 0.3% |
+| **9** | Bitcoin | **14** | 0.3% |
+| **10** | Netflix | **14** | 0.3% |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -201,23 +202,23 @@ No drainer kits were identified this month.
 
 | # | Engine | Detections | Coverage |
 |:--:|:---|------:|------:|
-| **1** | alphaMountain.ai | **3,007** | 77.1% |
-| **2** | Forcepoint ThreatSeeker | **2,728** | 70.0% |
-| **3** | Gridinsoft | **2,531** | 64.9% |
-| **4** | SOCRadar | **2,480** | 63.6% |
-| **5** | G-Data | **2,396** | 61.5% |
-| **6** | Sophos | **2,346** | 60.2% |
-| **7** | Fortinet | **2,311** | 59.3% |
-| **8** | BitDefender | **2,136** | 54.8% |
-| **9** | VIPRE | **2,106** | 54.0% |
-| **10** | Lionic | **2,011** | 51.6% |
-| **11** | ESET | **1,892** | 48.5% |
-| **12** | Kaspersky | **1,879** | 48.2% |
-| **13** | Seclookup | **1,772** | 45.5% |
-| **14** | DNS8 | **1,636** | 42.0% |
-| **15** | CyRadar | **1,360** | 34.9% |
+| **1** | alphaMountain.ai | **3,047** | 72.8% |
+| **2** | Forcepoint ThreatSeeker | **2,759** | 65.9% |
+| **3** | Gridinsoft | **2,560** | 61.1% |
+| **4** | SOCRadar | **2,507** | 59.9% |
+| **5** | G-Data | **2,426** | 57.9% |
+| **6** | Sophos | **2,378** | 56.8% |
+| **7** | Fortinet | **2,355** | 56.2% |
+| **8** | BitDefender | **2,166** | 51.7% |
+| **9** | VIPRE | **2,128** | 50.8% |
+| **10** | Lionic | **2,041** | 48.7% |
+| **11** | Kaspersky | **1,917** | 45.8% |
+| **12** | ESET | **1,916** | 45.7% |
+| **13** | Seclookup | **1,794** | 42.8% |
+| **14** | DNS8 | **1,650** | 39.4% |
+| **15** | CyRadar | **1,379** | 32.9% |
 
-> ![VT flagged](https://img.shields.io/badge/VT%20flagged-3%2C731%20%2F%203%2C898-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-208-000000?style=flat-square)
+> ![VT flagged](https://img.shields.io/badge/VT%20flagged-3%2C984%20%2F%204%2C188-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-228-000000?style=flat-square)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -226,7 +227,7 @@ No drainer kits were identified this month.
 | Format | File | Description |
 |:-------|:-----|:------------|
 | 📋 Report | [`README.md`](.) | This report |
-| 🗃️ Threats | [`2026-12-threats.json`](2026-12-threats.json) | **3,898** threats with registrars, IPs, VT vendors |
+| 🗃️ Threats | [`2026-12-threats.json`](2026-12-threats.json) | **4,188** threats with registrars, IPs, VT vendors |
 | 📈 Chart | [`2026-12-activity.svg`](2026-12-activity.svg) | Daily detection activity graph |
 
 > 💡 **API access**: Query any domain at [`api.destroy.tools/v1/check`](https://api.destroy.tools/v1/check?domain=example.com) — free, no API key
@@ -260,7 +261,7 @@ No drainer kits were identified this month.
 | [September 2026](../../2026/09/) | **16,250** |
 | [October 2026](../../2026/10/) | **19,567** |
 | [November 2026](../../2026/11/) | **11,808** |
-| 📍 **December 2026** | **3,898** *(ongoing)* |
+| 📍 **December 2026** | **4,188** *(ongoing)* |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
