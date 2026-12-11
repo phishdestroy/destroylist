@@ -38,6 +38,9 @@ jobs:
       # robots.txt and sitemap.xml live in scripts/meta/ but are served from the site root
       - name: Publish metadata files at the site root
         run: sudo find scripts/meta -maxdepth 1 -type f ! -name README.md -exec cp {} _site/ \;
+      # The site lives in scripts/ so the repository root stays uncluttered; the root URL forwards there
+      - name: Forward the site root to the platform page
+        run: sudo cp .github/pages/root-index.html _site/index.html
       - uses: actions/upload-pages-artifact@v5
 
   deploy:

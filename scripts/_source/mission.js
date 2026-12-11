@@ -67,3 +67,49 @@
   document.addEventListener('visibilitychange',sync);
   resize();scene.classList.add('canvas-ready');sync();
 })();
+(()=>{
+  // Hero lookup: one public API call. A failed request is never shown as a clean result.
+  const form=document.getElementById('domain-check');
+  if(!form||!window.fetch)return;
+  const input=document.getElementById('domain-check-input');
+  const out=document.getElementById('domain-check-result');
+  const button=form.querySelector('button');
+  const appeal='https://phishdestroy.io/appeals/';
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  const host=value=>{
+    let v=value.trim().replace(/^[a-z][a-z0-9+.-]*:\/\//i,'');
+    v=v.replace(/^[^/@]*@/,'').split(/[/?#\\]/)[0];
+    try{v=new URL('http://'+v).hostname;}catch(e){return null;}
+    v=v.replace(/\.$/,'').toLowerCase();
+    return /^(?=.{4,253}$)([a-z0-9-]{1,63}\.)+[a-z0-9-]{2,63}$/.test(v)?v:null;
+  };
+  const day=s=>s?String(s).slice(0,10):'';
+  const show=(state,html)=>{out.dataset.state=state;out.innerHTML=html;out.hidden=false;};
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();
+    const domain=host(input.value);
+    if(!domain){show('error','<b>That does not look like a domain.</b><small>Enter a name such as example.com, or paste a full link.</small>');return;}
+    input.value=domain;
+    button.disabled=true;show('busy','Checking '+esc(domain)+'\u2026');
+    const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);
+    try{
+      const response=await fetch('https://api.destroy.tools/v1/check?domain='+encodeURIComponent(domain),{signal:controller.signal,credentials:'omit',headers:{'Accept':'application/json'}});
+      if(response.status===429){const wait=response.headers.get('Retry-After');throw new Error('Too many checks. Try again'+(wait?' in '+wait+' s':' shortly')+'.');}
+      const data=await response.json().catch(()=>null);
+      if(!response.ok||!data||data.error||typeof data.threat!=='boolean')throw new Error(data&&data.error?data.error:'The API returned no verdict.');
+      const name=esc(data.matched_domain||data.domain||domain);
+      if(data.threat){
+        const where=data.lists&&data.lists.primary?'the curated Primary list':'the Community list';
+        const facts=[data.severity&&('severity '+esc(data.severity)),data.listed_since&&('listed since '+esc(day(data.listed_since))),data.liveness&&('currently '+esc(data.liveness))].filter(Boolean).join(' \u00b7 ');
+        show('listed','<b>'+name+' is listed</b> in '+where+'.'+(facts?'<small>'+facts+'</small>':'')+'<small>Think this is wrong? <a href="'+appeal+'" target="_blank" rel="noopener noreferrer">Request a review \u2197</a></small>');
+      }else if(data.whitelisted){
+        show('allow','<b>'+name+' is on the allowlist.</b><small>Reviewed and cleared as legitimate.</small>');
+      }else{
+        show('clear','<b>'+name+' is not listed.</b><small>Not being listed does not make a site safe. Seen something phishing? <a href="#community-tools" data-tool-route="report">Report it</a></small>');
+      }
+    }catch(error){
+      const text=error&&error.name==='AbortError'?'The check timed out.':(error&&error.message)||'The check failed.';
+      show('error','<b>No verdict.</b> '+esc(text)+'<small>A failed check is not a clean result. <a href="https://api.destroy.tools/v1/check?domain='+encodeURIComponent(domain)+'" target="_blank" rel="noopener noreferrer">Open the API response \u2197</a></small>');
+    }finally{clearTimeout(timer);button.disabled=false;}
+  });
+})();

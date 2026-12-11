@@ -18,6 +18,7 @@ def render(community_wall,metamask_logo):
 <h1 id="page-title">One shared goal.<br>A world without<br><span>phishing.</span></h1>
 <p class="hero-lead">Different projects. Shared knowledge.<br>Protection that goes further.</p>
 <p class="hero-description">Behind every indicator is work worth sharing. We bring research and community intelligence together so others can investigate threats, build detection and protect people.</p>
+<form class="domain-check" id="domain-check" action="https://api.destroy.tools/v1/check" method="get" role="search" aria-labelledby="domain-check-title"><label id="domain-check-title" for="domain-check-input">Is a domain listed?</label><div class="domain-check-row"><input id="domain-check-input" name="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="example.com or a full link" required maxlength="2048"><button type="submit">Check</button></div><p class="domain-check-result" id="domain-check-result" role="status" aria-live="polite" hidden></p></form>
 <div class="actions"><a class="button primary" href="#downloads">Put the intelligence to work <span>↗</span></a><a class="mission-story-link" href="#shared-defense">Follow the signal <span>↓</span></a></div>
 <div class="hero-note"><span>A public resource</span><span>Free to access</span><span>No paid delistings</span></div></div>
 <div class="globe-scene" id="globe-scene" role="img" aria-label="An illustrated global network: community signals become shared intelligence for research, detection and protection.">
