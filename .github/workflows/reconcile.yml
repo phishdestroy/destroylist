@@ -1,0 +1,72 @@
+name: Reconcile Primary
+on:
+  push:
+    paths:
+      - "rootlist/20*/*/*.json"
+      - "scripts/reconcile_scans.py"
+      - ".github/workflows/reconcile.yml"
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    - cron: "47 * * * *"
+
+jobs:
+  reconcile:
+    if: "!contains(github.event.head_commit.message || '', '[skip ci]')"
+    concurrency:
+      group: repo-updates
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Add new scans to the primary list
+        id: reconcile
+        run: |
+          set -euo pipefail
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          python -m unittest discover -s scripts/tests -p test_reconcile_scans.py
+
+          for i in {1..5}; do
+            git fetch --depth 1 origin main
+            git reset --hard origin/main
+            : > "$RUNNER_TEMP/reconcile.out"
+            GITHUB_OUTPUT="$RUNNER_TEMP/reconcile.out" python scripts/reconcile_scans.py
+            added=$(sed -n 's/^added=//p' "$RUNNER_TEMP/reconcile.out")
+
+            git add list.json rootlist/reconcile_state.json
+            if git diff --staged --quiet; then
+              echo "added=0" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git commit -m "Reconcile primary: +${added} -0"
+            if git push origin HEAD:main; then
+              echo "added=${added}" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep $(( RANDOM % 10 + i * 3 ))
+          done
+          exit 1
+
+      - name: Rebuild feeds and counters
+        if: steps.reconcile.outputs.added != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run on_list_update.yml --ref main
