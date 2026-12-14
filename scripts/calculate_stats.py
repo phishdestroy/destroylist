@@ -97,7 +97,41 @@ def get_domains_added_since(file_path: str, since_date: str) -> Optional[int]:
             f"({len(old):,} vs {len(current):,} current)", "warn")
         return None
 
-    return len(current - old)
+    added = current - old
+    if file_path == LIST_FILE:
+        # A late reconcile of older scans is not a new detection: count each
+        # scanned domain in the UTC day it was scanned.
+        first_scans = first_scan_days()
+        start = since_date[:10]
+        added = {d for d in added if first_scans.get(d, start) >= start}
+    return len(added)
+
+
+_FIRST_SCAN_DAYS: Optional[dict] = None
+
+
+def first_scan_days(months: int = 2) -> dict:
+    """Map each domain in the recent rootlist/YYYY/MM/YYYY-MM-DD.json scans to its first scan day."""
+    global _FIRST_SCAN_DAYS
+    if _FIRST_SCAN_DAYS is not None:
+        return _FIRST_SCAN_DAYS
+    days = {}
+    month = datetime.now(timezone.utc).replace(day=1)
+    for _ in range(months):
+        folder = PROJECT_ROOT / "rootlist" / month.strftime("%Y") / month.strftime("%m")
+        for path in sorted(folder.glob(month.strftime("%Y-%m") + "-[0-9][0-9].json")):
+            try:
+                scans = json.loads(path.read_text(encoding="utf-8")).get("scans", [])
+            except (OSError, ValueError) as e:
+                log(f"{path.name}: unreadable scan file: {e}", "warn")
+                continue
+            for scan in scans:
+                domain = str(scan.get("domain") or "").lower().strip()
+                if domain and path.stem < days.get(domain, "9999"):
+                    days[domain] = path.stem
+        month = (month - timedelta(days=1)).replace(day=1)
+    _FIRST_SCAN_DAYS = days
+    return days
 
 
 # ── Snapshot-based baseline (fallback when git history is shallow) ────────────
