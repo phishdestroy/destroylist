@@ -78,8 +78,7 @@ def get_domains_added_since(file_path: str, since_date: str) -> Optional[int]:
 
     commits = run_git(["git", "log", f"--since={since_date}", "--reverse", "--format=%H", "--", file_path]).strip().split("\n")
     if not commits or not commits[0]:
-        log(f"No commits for {file_path} since {since_date}; using snapshot fallback", "warn")
-        return None
+        return 0
 
     parent = run_git(["git", "rev-parse", f"{commits[0]}^"]).strip()
     if not parent:

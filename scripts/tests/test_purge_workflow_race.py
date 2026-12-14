@@ -97,7 +97,7 @@ class PurgeWorkflowRaceTests(unittest.TestCase):
         for name, writer, group in (
             ("purge.yml", "purge", "repo-purge"),
             ("on_list_update.yml", "process", "repo-updates"),
-            ("rootlist.yml", "update", "repo-updates"),
+            ("rootlist.yml", "update", "scheduled-update"),
         ):
             with self.subTest(workflow=name):
                 text = (ROOT / ".github" / "workflows" / name).read_text(
