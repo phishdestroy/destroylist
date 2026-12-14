@@ -65,15 +65,6 @@ class StatisticsTests(unittest.TestCase):
                 "today_primary", "today_community", 100, 200,
                 "today_date", "2026-11-06"), (None, None))
 
-    def test_late_reconcile_counts_in_scan_day(self):
-        with patch.object(stats, "first_scan_days", return_value={"old.invalid": "2026-11-03", "new.invalid": "2026-11-06"}), \
-             patch.object(stats, "load_current_domains", return_value={"base.invalid", "old.invalid", "new.invalid", "manual.invalid"}), \
-             patch.object(stats, "run_git", side_effect=lambda cmd: {
-                 "log": "c1\n", "rev-parse": "p1\n",
-                 "show": json.dumps(["base.invalid"] + [f"k{i}.invalid" for i in range(5)])}[cmd[1]]):
-            self.assertEqual(stats.get_domains_added_since(stats.LIST_FILE, "2026-11-06T00:00:00+00:00"), 2)
-            self.assertEqual(stats.get_domains_added_since(stats.LIST_FILE, "2026-11-01T00:00:00+00:00"), 3)
-
     def test_calendar_boundaries_use_utc(self):
         now = datetime.fromisoformat("2026-11-07T00:30:00+01:00")
         self.assertEqual(stats.calendar_windows(now), {

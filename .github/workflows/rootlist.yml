@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: repo-updates
+  group: scheduled-update
   cancel-in-progress: false
 
 jobs:
@@ -44,12 +44,12 @@ jobs:
             fi
             git reset --hard origin/main
 
-            STAMP=$(head -n1 rootlist/formats/primary/domains.txt 2>/dev/null \
-                    | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2} UTC' || true)
-            LAST=0
-            if [ -n "$STAMP" ]; then
-              LAST=$(date -u -d "${STAMP% UTC}" +%s 2>/dev/null || echo 0)
-            fi
+            # Gate on a marker written by the last daily copy. The feed header
+            # timestamp moves on every daemon push, so it never reached the
+            # 20-hour threshold (2026-12-14 audit); git log is unusable here
+            # because the checkout is shallow.
+            LAST=$(cat rootlist/.daily_copy 2>/dev/null || true)
+            [ -n "$LAST" ] || LAST=0
             DAILY_COPY=false
             if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ $(( $(date -u +%s) - LAST )) -ge 72000 ]; then
               DAILY_COPY=true
@@ -81,6 +81,7 @@ jobs:
                    rootlist/formats/community_active/"
             if [ "$DAILY_COPY" = true ]; then
               echo "Daily copy of all feeds to main"
+              date -u +%s > rootlist/.daily_copy
               ADD_PATHS="$ADD_PATHS rootlist/ community/blocklist.txt community/content_live.txt"
             fi
 

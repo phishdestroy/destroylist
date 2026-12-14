@@ -8,6 +8,7 @@ on:
       - main
     paths:
       - "scripts/**"
+      - ".github/pages/**"
   workflow_dispatch:
 
 permissions:

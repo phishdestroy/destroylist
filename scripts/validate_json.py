@@ -17,6 +17,16 @@ FILES_TO_CHECK = [
 ]
 # Missing allowlist would republish every appealed domain: never skip it.
 REQUIRED_FILES = {PROJECT_ROOT / "allow" / "allowlist.json"}
+# An emptied or truncated feed must fail here instead of silently preserving
+# the previous badges downstream. Floors are far below normal volume.
+MIN_ENTRIES = {
+    PROJECT_ROOT / "list.json": 10000,
+    PROJECT_ROOT / "community" / "blocklist.json": 10000,
+    PROJECT_ROOT / "community" / "live_blocklist.json": 1000,
+    PROJECT_ROOT / "community" / "content_live.json": 1000,
+    PROJECT_ROOT / "dns" / "active_domains.json": 1000,
+    PROJECT_ROOT / "dns" / "content_active.json": 1000,
+}
 
 
 def validate_file(filepath: Path) -> bool:
@@ -68,6 +78,14 @@ def validate_file(filepath: Path) -> bool:
         bare_infra = [d for d in str_entries if d.strip().lower() in INFRA_ROOTS]
         if bare_infra:
             log(f"{rel} — {len(bare_infra)} bare infra roots (should not be blocked): {bare_infra[:5]}", "warn")
+
+    minimum = MIN_ENTRIES.get(filepath)
+    if minimum is not None and len(data) < minimum:
+        log(
+            f"{rel} — {len(data):,} entries is below the safety floor {minimum:,}",
+            "error",
+        )
+        return False
 
     log(f"{rel} — {len(data):,} entries", "ok")
     return True

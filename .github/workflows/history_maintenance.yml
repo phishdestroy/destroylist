@@ -94,10 +94,12 @@ jobs:
           GH_TOKEN: ${{ secrets.MAINT_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           cd repo.git
-          git remote set-url origin \
-            "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # filter-repo removes remotes by design; set-url alone fails here.
+          git remote add origin "$URL" 2>/dev/null || git remote set-url origin "$URL"
           git fetch origin main
           [ "$(git rev-parse FETCH_HEAD)" = "$(cat /tmp/head_before.sha)" ] \
             || { echo "::error::main advanced during maintenance — rerun"; exit 1; }
-          git push origin +refs/heads/main:refs/heads/main
+          git push --force-with-lease=refs/heads/main:$(cat /tmp/head_before.sha) \
+            origin +refs/heads/main:refs/heads/main
           echo "✅ Done. GitHub server-side GC may take a few minutes to reflect new size."

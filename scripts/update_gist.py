@@ -70,4 +70,5 @@ if __name__ == "__main__":
         main()
     except Exception as e:
         log(f"Gist update failed: {e}", "warn")
-        sys.exit(0)  # non-fatal, matches continue-on-error in workflow
+        print(f"::warning::Gist update failed: {e}")
+        sys.exit(1)  # step fails loudly; the workflow keeps continue-on-error

@@ -9,7 +9,7 @@ on:
 
 concurrency:
   group: dist-publish
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
