@@ -127,7 +127,7 @@ class WorkflowSafetyTests(unittest.TestCase):
         text = self.read("dist.yml")
         pushes = re.findall(r"git push[^\n]*", text)
         self.assertEqual(pushes, ['git push --force origin "$COMMIT:refs/heads/dist"'])
-        self.assertIn("cancel-in-progress: true", text)
+        self.assertIn("cancel-in-progress: false", text)
         self.assertIn("python scripts/build_dist.py", text)
 
     def test_routine_rebuild_keeps_dist_only_feeds_out_of_main(self):
