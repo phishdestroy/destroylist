@@ -76,21 +76,13 @@ def get_domains_added_since(file_path: str, since_date: str) -> Optional[int]:
     if not current:
         return None
 
-    commits = run_git(["git", "log", f"--since={since_date}", "--reverse", "--format=%H", "--", file_path]).strip().split("\n")
-    if not commits or not commits[0]:
-        return 0
-
-    parent = run_git(["git", "rev-parse", f"{commits[0]}^"]).strip()
-    if not parent:
-        log(f"No parent commit accessible for {file_path} since {since_date}", "warn")
+    # Compare against the actual calendar boundary, including additions still
+    # in the working tree. A scheduled aggregation has not been committed yet
+    # and may be the first change of the day.
+    old = domains_before(file_path, datetime.fromisoformat(since_date))
+    if old is None:
+        log(f"No baseline accessible for {file_path} since {since_date}", "warn")
         return None
-
-    old_content = run_git(["git", "show", f"{parent}:{file_path}"])
-    if not old_content:
-        log(f"Could not read parent content for {file_path}", "warn")
-        return None
-
-    old = get_domains_from_json(old_content)
     if not plausible_baseline(old, current):
         log(f"Baseline for {file_path} since {since_date} looks stripped/ancient "
             f"({len(old):,} vs {len(current):,} current)", "warn")

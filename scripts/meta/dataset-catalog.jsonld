@@ -29,7 +29,7 @@
       "name": "DestroyList — Community Phishing & Scam Blocklists",
       "description": "Free community phishing and scam blocklists for AdGuard, uBlock Origin, Pi-hole and DNS. Transparent sources, public threat intelligence API and free appeals.",
       "inLanguage": "en",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-15",
       "isPartOf": {
         "@id": "https://phishdestroy.github.io/destroylist/scripts/#website"
       },
@@ -479,9 +479,10 @@
         "https://raw.githubusercontent.com/chartingshow/crypto-firewall/master/src/blacklists/domains-only.txt",
         "https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/scam-urls.txt",
         "https://raw.githubusercontent.com/nikolaischunk/discord-phishing-links/main/domain-list.json",
-        "https://raw.githubusercontent.com/enkryptcom/phishing-detect/refs/heads/main/dist/lists/blacklist.json",
         "https://raw.githubusercontent.com/MetaMask/eth-phishing-detect/refs/heads/main/src/config.json",
+        "https://mainnet.mewwallet.dev/web/denylist",
         "https://raw.githubusercontent.com/openphish/public_feed/main/feed.txt",
+        "https://raw.githubusercontent.com/phishfort/phishfort-lists/master/blacklists/domains.json",
         "https://phishunt.io/feed.txt",
         "https://raw.githubusercontent.com/polkadot-js/phishing/master/all.json",
         "https://raw.githubusercontent.com/scamsniffer/scam-database/main/blacklist/domains.json",

@@ -10,7 +10,7 @@ The generated sitemap retains the existing docs and archive pages. Only the home
 
 ## Public data and attribution
 
-Thirty credited source projects, twelve configured upstream feeds, thirteen described datasets and twenty-eight formatted subscriptions. All original destinations are retained except the corrected MetaMask branch and Inversion DNSBL repository link. Unavailable historical release links remain labeled and current archive buttons use the existing repository directory.
+Thirty-two credited source projects, thirteen configured upstream feeds, thirteen described datasets and twenty-eight formatted subscriptions. All original destinations are retained except the corrected MetaMask branch and Inversion DNSBL repository link. Unavailable historical release links remain labeled and current archive buttons use the existing repository directory.
 
 Logos/public maintainer avatars are embedded with provenance in assets/logo-manifest.json. A dated metrics snapshot is visible before network requests; failures retain an explicit snapshot label. Feed-entry counts are distinguished from API normalized-domain counts and takedowns.
 

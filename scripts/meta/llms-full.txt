@@ -2,7 +2,7 @@
 
 Canonical page: https://phishdestroy.github.io/destroylist/scripts/
 Maintainer: PhishDestroy — https://phishdestroy.io/
-Reference reviewed: 2026-12-11
+Reference reviewed: 2026-12-15
 
 DestroyList is an independent, non-commercial public resource for sharing phishing and scam domain indicators. It combines project research with configured upstream feeds and credits the wider community. Public data, API access and appeals are free. Listings and corrections follow evidence; there are no paid delistings.
 
@@ -54,8 +54,8 @@ No API key is required. Handle errors, timeouts and rate limits. Missing risk fi
 
 ## Source attribution and reuse
 
-Configured upstream feeds: 12.
-Credited source and community projects: 30.
+Configured upstream feeds: 13.
+Credited source and community projects: 32.
 Current configuration: https://github.com/phishdestroy/destroylist/blob/main/scripts/smart_aggregator.py
 Complete source directory: https://phishdestroy.github.io/destroylist/sources.json
 
@@ -172,7 +172,7 @@ Individual hosting-platform subdomains from the community dataset. These should 
 - Crypto Firewall (configured_upstream): https://github.com/chartingshow/crypto-firewall | Feed: https://raw.githubusercontent.com/chartingshow/crypto-firewall/master/src/blacklists/domains-only.txt
 - Discord Phishing · Dogino (configured_upstream): https://github.com/Dogino/Discord-Phishing-URLs | Feed: https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/scam-urls.txt
 - Discord Phishing · Nikolai (configured_upstream): https://github.com/nikolaischunk/discord-phishing-links | Feed: https://raw.githubusercontent.com/nikolaischunk/discord-phishing-links/main/domain-list.json
-- Enkrypt (configured_upstream): https://github.com/enkryptcom/phishing-detect | Feed: https://raw.githubusercontent.com/enkryptcom/phishing-detect/refs/heads/main/dist/lists/blacklist.json
+- Enkrypt (community_credit): https://github.com/enkryptcom/phishing-detect
 - HaGeZi (community_credit): https://github.com/hagezi/dns-blocklists
 - hosts.extras (community_credit): https://github.com/FadeMind/hosts.extras
 - hostsVN (community_credit): https://github.com/bigdargon/hostsVN
@@ -180,7 +180,9 @@ Individual hosting-platform subdomains from the community dataset. These should 
 - KAD · PolishFilters (community_credit): https://github.com/PolishFiltersTeam/KADhosts
 - KADhosts · FiltersHeroes (community_credit): https://github.com/FiltersHeroes/KADhosts
 - MetaMask (configured_upstream): https://github.com/MetaMask/eth-phishing-detect | Feed: https://raw.githubusercontent.com/MetaMask/eth-phishing-detect/refs/heads/main/src/config.json
+- MEW (configured_upstream): https://github.com/enkryptcom/phishing-detect/blob/main/src/list-handlers/mew.ts | Feed: https://mainnet.mewwallet.dev/web/denylist
 - OpenPhish (configured_upstream): https://openphish.com/ | Feed: https://raw.githubusercontent.com/openphish/public_feed/main/feed.txt
+- PhishFort (configured_upstream): https://github.com/phishfort/phishfort-lists | Feed: https://raw.githubusercontent.com/phishfort/phishfort-lists/master/blacklists/domains.json
 - Phishing.Database (community_credit): https://github.com/Ultimate-Hosts-Blacklist/Phishing.Database | Feed: https://raw.githubusercontent.com/Ultimate-Hosts-Blacklist/Phishing.Database/refs/heads/master/domains.list
 - PhishTank (community_credit): https://phishtank.org/
 - Phishunt (configured_upstream): https://phishunt.io/ | Feed: https://phishunt.io/feed.txt
