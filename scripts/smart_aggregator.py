@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import time
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlparse
@@ -30,7 +31,10 @@ SOURCES_CONFIG = {
 
     "SEAL": {"url": "https://raw.githubusercontent.com/security-alliance/blocklists/refs/heads/main/domain.txt", "parser": "text_lines"},
     "SPMedia_DetectedURLs": {"url": "https://raw.githubusercontent.com/spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed/refs/heads/main/detected_urls.txt", "parser": "urls_list"},
-    "Enkrypt_Blacklist": {"url": "https://raw.githubusercontent.com/enkryptcom/phishing-detect/refs/heads/main/dist/lists/blacklist.json", "parser": "json_list"},
+    # Enkrypt no longer publishes dist/lists/blacklist.json. Read its upstream
+    # feeds directly; MetaMask and Polkadot are already included above.
+    "MEW": {"url": "https://mainnet.mewwallet.dev/web/denylist", "parser": "json_list"},
+    "PhishFort": {"url": "https://raw.githubusercontent.com/phishfort/phishfort-lists/master/blacklists/domains.json", "parser": "json_list"},
     "DiscordPhishing_Nikolai": {"url": "https://raw.githubusercontent.com/nikolaischunk/discord-phishing-links/main/domain-list.json", "parser": "json_key_domains"},
     "DiscordPhishing_Dogino": {"url": "https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/scam-urls.txt", "parser": "text_lines"},
     "Phishunt": {"url": "https://phishunt.io/feed.txt", "parser": "urls_list"},
@@ -319,6 +323,8 @@ def main():
     last_state = load_state()
     new_state: dict = {}
     changes: list = []
+    successful_sources = []
+    failed_sources = []
 
     # Load existing blocklist as base
     all_domains: set = set()
@@ -357,10 +363,12 @@ def main():
             name, domains, content_hash, success = future.result()
             before = len(all_domains)
             if success:
+                successful_sources.append(name)
                 all_domains.update(domains)
                 added = len(all_domains) - before
                 log(f"{name}: {len(domains):,} parsed, +{added:,} new")
             else:
+                failed_sources.append(name)
                 content_hash = last_state.get(name, {}).get("hash")
                 log(f"{name}: unavailable, kept existing", "warn")
 
@@ -383,6 +391,15 @@ def main():
                 }
                 if failures >= 3:
                     log(f"HEALTH: {name} has failed {failures} consecutive times", "warn")
+
+    if SOURCES_CONFIG and not successful_sources:
+        raise RuntimeError("All community sources failed; preserving published outputs and refresh time")
+
+    new_state["_meta"] = {
+        "last_aggregation_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "successful_sources": sorted(successful_sources),
+        "failed_sources": sorted(failed_sources),
+    }
 
     # Apply decisions even when upstream counts/hashes have not changed.
     all_domains, removed = filter_by_allowlist(all_domains)

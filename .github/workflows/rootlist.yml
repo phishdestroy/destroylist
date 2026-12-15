@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "53 */2 * * *"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["On List Update"]
+    types: [completed]
+    branches: [main]
 
 concurrency:
   group: scheduled-update
@@ -10,6 +14,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -18,19 +23,37 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 64
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Check community refresh age
+        id: refresh
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = workflow_dispatch ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=$(python3 scripts/community_refresh_due.py)" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Setup Python
+        if: steps.refresh.outputs.due == 'true'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
 
       - name: Install dependencies
+        if: steps.refresh.outputs.due == 'true'
         run: pip install -r scripts/requirements.txt
 
       - name: Rebuild latest main and push with compare-and-swap retries
+        if: steps.refresh.outputs.due == 'true'
+        env:
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -44,10 +67,15 @@ jobs:
             fi
             git reset --hard origin/main
 
+            # Another queued run may already have refreshed Community.
+            if [ "$EVENT_NAME" != workflow_dispatch ] && [ "$(python scripts/community_refresh_due.py)" = false ]; then
+              echo "Community was refreshed less than two hours ago"
+              exit 0
+            fi
+
             # Gate on a marker written by the last daily copy. The feed header
             # timestamp moves on every daemon push, so it never reached the
-            # 20-hour threshold (2026-12-14 audit); git log is unusable here
-            # because the checkout is shallow.
+            # 20-hour threshold (2026-12-14 audit).
             LAST=$(cat rootlist/.daily_copy 2>/dev/null || true)
             [ -n "$LAST" ] || LAST=0
             DAILY_COPY=false
@@ -56,6 +84,8 @@ jobs:
             fi
 
             python -m unittest discover -s scripts/tests -p test_url_scope.py
+            python -m unittest discover -s scripts/tests -p test_community_refresh.py
+            python -m unittest discover -s scripts/tests -p test_calculate_stats.py
 
             # Recompute every generated file from the current branch head.
             # Reapplying a tarball from a stale attempt can silently overwrite
@@ -68,6 +98,7 @@ jobs:
             python scripts/json_to_txt.py
             python scripts/build_rootlist.py
             python scripts/build_shards.py
+            python scripts/calculate_stats.py --live
 
             ADD_PATHS="list.json list.txt count.json \
                    community/blocklist.json \
@@ -77,7 +108,7 @@ jobs:
                    community/count.json community/live_count.json \
                    community/content_active_count.json \
                    community/state.json community/commit_message.txt \
-                   dns/*.json dns/*.txt rootlist/formats/primary_active/ \
+                   dns/*.json dns/*.txt archives/changes/ rootlist/formats/primary_active/ \
                    rootlist/formats/community_active/"
             if [ "$DAILY_COPY" = true ]; then
               echo "Daily copy of all feeds to main"
@@ -92,20 +123,22 @@ jobs:
               exit 0
             fi
 
-            # diff --stat counts every domain once per generated format;
-            # report the real list.json delta instead.
+            # Report both source-list deltas, not duplicated generated formats.
             SUMMARY=$(python - <<'PY'
           import json
           import subprocess
 
-          before = set(json.loads(subprocess.check_output(["git", "show", "HEAD:list.json"])))
-          with open("list.json", encoding="utf-8") as source:
-              after = set(json.load(source))
-          print(f"+{len(after - before):,} added, -{len(before - after):,} purged, {len(after):,} total")
+          parts = []
+          for name, path in (("Primary", "list.json"), ("Community", "community/blocklist.json")):
+              before = set(json.loads(subprocess.check_output(["git", "show", "HEAD:" + path])))
+              with open(path, encoding="utf-8") as source:
+                  after = set(json.load(source))
+              parts.append(f"{name} +{len(after - before):,} -{len(before - after):,} ({len(after):,})")
+          print("; ".join(parts))
           PY
             )
-            git commit -m "Daily update: ${SUMMARY} [skip ci]"
-            git push && exit 0
+            git commit -m "Feed update: ${SUMMARY} [skip ci]"
+            git push origin HEAD:main && exit 0
 
             echo "Push attempt $i failed, retrying in $((i * 2))s..."
             sleep $((i * 2))

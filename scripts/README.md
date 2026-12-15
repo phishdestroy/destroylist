@@ -45,6 +45,20 @@ Aggregates external blocklist sources.
 - Multi-source ingestion (13+ feeds)
 - Normalization and deduplication
 - Allowlist filtering
+- Historical entries are retained when a source rotates or is unavailable;
+  reviewed removals in `allow/removals.json` apply on every rebuild.
+- Source health and the last completed aggregation time are published in
+  `community/state.json`. A complete upstream outage fails the run.
+
+Enkrypt's generated GitHub file is no longer available. Its MEW and PhishFort
+inputs are fetched directly, alongside the existing MetaMask and Polkadot inputs.
+
+`Scheduled Update` runs every two hours and also checks freshness after a
+successful `On List Update` run. `community_refresh_due.py` skips refreshes less
+than two hours apart; manual dispatch forces a refresh. This activity trigger
+catches delayed or dropped GitHub cron events while Primary is being updated.
+Each aggregation publishes list counts and UTC day/week/month statistics in the
+same commit. Commit summaries report Primary and Community separately.
 
 **Output:** `community/blocklist.json` + `community/state.json`
 

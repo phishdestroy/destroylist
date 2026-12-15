@@ -52,6 +52,19 @@ class StatisticsTests(unittest.TestCase):
         self.commit(["a.invalid", "b.invalid"], "2026-11-06T01:00:00Z")
         self.assertIsNone(stats.get_domains_added_since("list.json", "2026-11-06T00:00:00Z"))
 
+    def test_first_community_refresh_today_counts_uncommitted_additions(self):
+        self.commit(["a.invalid", "b.invalid", "c.invalid"], "2026-11-05T23:59:59Z")
+        (self.root / "community/blocklist.json").write_text(json.dumps(
+            ["b.invalid", "c.invalid", "new.invalid"]))
+        self.assertEqual(stats.get_domains_added_since(
+            "community/blocklist.json", "2026-11-06T00:00:00Z"), 1)
+
+    def test_boundary_commit_belongs_to_new_day(self):
+        self.commit(["a.invalid", "b.invalid"], "2026-11-05T23:59:59Z")
+        self.commit(["a.invalid", "b.invalid", "new.invalid"], "2026-11-06T00:00:00Z")
+        self.assertEqual(stats.get_domains_added_since(
+            "community/blocklist.json", "2026-11-06T00:00:00Z"), 1)
+
     def test_zero_does_not_fall_back_to_old_snapshot(self):
         self.assertEqual(stats.pick_count(0, 42), 0)
         self.assertEqual(stats.pick_count(None, 42), 42)
@@ -68,9 +81,7 @@ class StatisticsTests(unittest.TestCase):
     def test_late_reconcile_counts_in_scan_day(self):
         with patch.object(stats, "first_scan_days", return_value={"old.invalid": "2026-11-03", "new.invalid": "2026-11-06"}), \
              patch.object(stats, "load_current_domains", return_value={"base.invalid", "old.invalid", "new.invalid", "manual.invalid"}), \
-             patch.object(stats, "run_git", side_effect=lambda cmd: {
-                 "log": "c1\n", "rev-parse": "p1\n",
-                 "show": json.dumps(["base.invalid"] + [f"k{i}.invalid" for i in range(5)])}[cmd[1]]):
+             patch.object(stats, "domains_before", return_value={"base.invalid", *[f"k{i}.invalid" for i in range(5)]}):
             self.assertEqual(stats.get_domains_added_since(stats.LIST_FILE, "2026-11-06T00:00:00+00:00"), 2)
             self.assertEqual(stats.get_domains_added_since(stats.LIST_FILE, "2026-11-01T00:00:00+00:00"), 3)
 

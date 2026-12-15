@@ -1,6 +1,6 @@
 {
   "name": "DestroyList source directory",
-  "reviewed_at": "2026-12-11",
+  "reviewed_at": "2026-12-15",
   "canonical_url": "https://phishdestroy.github.io/destroylist/scripts/#sources",
   "configuration_url": "https://github.com/phishdestroy/destroylist/blob/main/scripts/smart_aggregator.py",
   "notes": [
@@ -84,10 +84,10 @@
     {
       "name": "Enkrypt",
       "category": "Web3",
-      "description": "Multi-chain wallet phishing detection.",
+      "description": "Multi-chain wallet phishing detection. Its former generated feed is unavailable; the underlying MEW and PhishFort feeds are read directly.",
       "project_url": "https://github.com/enkryptcom/phishing-detect",
-      "feed_url": "https://raw.githubusercontent.com/enkryptcom/phishing-detect/refs/heads/main/dist/lists/blacklist.json",
-      "relationship": "configured_upstream"
+      "feed_url": null,
+      "relationship": "community_credit"
     },
     {
       "name": "HaGeZi",
@@ -146,11 +146,27 @@
       "relationship": "configured_upstream"
     },
     {
+      "name": "MEW",
+      "category": "Web3",
+      "description": "MyEtherWallet public phishing denylist.",
+      "project_url": "https://github.com/enkryptcom/phishing-detect/blob/main/src/list-handlers/mew.ts",
+      "feed_url": "https://mainnet.mewwallet.dev/web/denylist",
+      "relationship": "configured_upstream"
+    },
+    {
       "name": "OpenPhish",
       "category": "Phishing & malware",
       "description": "Public phishing intelligence feed.",
       "project_url": "https://openphish.com/",
       "feed_url": "https://raw.githubusercontent.com/openphish/public_feed/main/feed.txt",
+      "relationship": "configured_upstream"
+    },
+    {
+      "name": "PhishFort",
+      "category": "Web3",
+      "description": "Public phishing domain list.",
+      "project_url": "https://github.com/phishfort/phishfort-lists",
+      "feed_url": "https://raw.githubusercontent.com/phishfort/phishfort-lists/master/blacklists/domains.json",
       "relationship": "configured_upstream"
     },
     {
