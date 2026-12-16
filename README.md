@@ -1,12 +1,12 @@
-<h1 align="center">Destroylist: Phishing &amp; Scam Domain Blacklist</h1>
+<h1 align="center">Destroylist: Phishing &amp; Scam Domain Blocklist</h1>
 
 <p align="center">
-  <img src="scripts/destroylist_image.png" alt="Destroylist" width="600"/>
+  <img src="scripts/destroylist_image.png" alt="Destroylist phishing and scam domain blocklist banner" width="600"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/phishdestroy/destroylist">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=c52237&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=50&lines=Continuously+Updated+Threat+Feeds;Real-time+Threat+Intelligence;Protecting+Users+Worldwide" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=c52237&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=50&lines=Continuously+Updated+Threat+Feeds;Real-time+Threat+Intelligence;Protecting+Users+Worldwide" alt="Continuously updated threat feeds, real-time threat intelligence, protecting users worldwide"/>
   </a>
 </p>
 
@@ -35,8 +35,8 @@
 https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@main/rootlist/formats/primary_active/hosts.txt
 ```
 
-> **CDN link above is recommended** — served via jsDelivr global CDN, no rate limits.
-> Raw GitHub mirror (may return 429 on heavy traffic): `https://raw.githubusercontent.com/phishdestroy/destroylist/main/rootlist/formats/primary_active/hosts.txt`
+> **The CDN link above is recommended** — served via jsDelivr global CDN, no rate limits.
+> Raw GitHub mirror (may return 429 under heavy traffic): `https://raw.githubusercontent.com/phishdestroy/destroylist/main/rootlist/formats/primary_active/hosts.txt`
 
 > More formats: [Hosts](#data-feeds) · [AdBlock](#data-feeds) · [Dnsmasq](#data-feeds) · [Unbound](#data-feeds) · [RPZ](#data-feeds) · [API](#threat-intelligence-api)
 
@@ -203,7 +203,7 @@ Badge values are exact **feed-entry counts**. The API reports normalized unique 
 ## Threat Intelligence API
 
 <p>
-  <img src="scripts/api.png" alt="API" width="680"/>
+  <img src="scripts/api.png" alt="Destroylist threat intelligence API overview" width="680"/>
 </p>
 
 <p>
@@ -213,7 +213,7 @@ Badge values are exact **feed-entry counts**. The API reports normalized unique 
 
 ### Free, open, no API key.
 
-Real-time **domain risk scoring (0-100)** across the Primary and Community datasets · scheduled sync
+Real-time **domain risk scoring (0–100)** across the Primary and Community datasets · scheduled sync
 
 **Single & bulk check (500/req)** · Keyword search · Full feeds
 
@@ -224,7 +224,7 @@ Real-time **domain risk scoring (0-100)** across the Primary and Community datas
 %%{init: {"themeVariables":{"background":"transparent","primaryBorderColor":"#c52237","lineColor":"#c52237","clusterBkg":"transparent","clusterBorder":"#898999","edgeLabelBackground":"transparent","fontFamily":"system-ui, sans-serif"},"flowchart":{"curve":"basis","htmlLabels":true}}}%%
 flowchart LR
   Request["Client Request<br/>(Single / Bulk)"] e1@--> API["Live API<br/>api.destroy.tools"]
-  API e2@--> Engine["Threat Engine<br/>(Risk Score 0-100)"]
+  API e2@--> Engine["Threat Engine<br/>(Risk Score 0–100)"]
   Engine e3@--> DB[("Destroylist DB<br/>1M+ Threats")]
   DB e4@--> Engine
   Engine e5@--> Response["JSON Response<br/>(Severity & Status)"]
@@ -432,7 +432,7 @@ curl -s https://raw.githubusercontent.com/phishdestroy/destroylist/main/list.txt
 
 
 <p>
-  <img src="scripts/about.png" alt="Workflow" width="680"/>
+  <img src="scripts/about.png" alt="Phishing domain discovery, reporting and remediation workflow" width="680"/>
 </p>
 
 <br>
@@ -458,15 +458,15 @@ flowchart LR
 |:---:|:---:|:---:|:---:|
 | 30+ parsers | 50+ vendors | ICANN compliance | Real-time |
 | CT logs, DNS | Google, Microsoft | Abuse notifications | GitHub, Telegram |
-| Social media | VirusTotal, Cloudflare | Evidence packages | Twitter, Mastodon |
+| Social media | VirusTotal, Cloudflare | Evidence packages | X (Twitter), Mastodon |
 
 </div>
 
 ### Phase 1: Pre-emptive Discovery & Ingestion
 
-We utilize a distributed network of **30+ proprietary parsers** to identify malicious domains at their earliest stage:
+We use a distributed network of **30+ proprietary parsers** to identify malicious domains at their earliest stage:
 
-- **Advanced Heuristics:** Continuous monitoring of Google Ads (Malvertising), SEO-manipulated search results, and trending social media campaigns on Twitter (X), YouTube, and Telegram
+- **Advanced Heuristics:** Continuous monitoring of Google Ads (malvertising), SEO-manipulated search results, and trending social media campaigns on X (Twitter), YouTube, and Telegram
 - **Infrastructure Analysis:** Leveraging *dnstwist* and typosquatting detection to catch look-alike domains targeting established brands
 - **Community Intelligence:** Real-time ingestion of community-reported threats via our Telegram Bot and partner intelligence feeds
 
@@ -480,7 +480,7 @@ Once a threat is confirmed, we submit data to over **50 industry-leading vendors
 Cloudflare        Google Safe Browsing      Microsoft Security      VirusTotal
 Netcraft          ESET                      Bitdefender             Norton Safe Web
 Avira             PhishTank                 Dr.Web                  Yandex Safe Browsing
-URLScan.io        PolySwarm                 SiteReview              Urlquery
+urlscan.io        PolySwarm                 SiteReview              Urlquery
 PhishStats        PhishReport               IsItPhish               ThreatCenter
 ```
 
@@ -499,7 +499,7 @@ PhishStats        PhishReport               IsItPhish               ThreatCenter
 
 - **Open Database:** Real-time commits to this GitHub repository
 - **Live Monitoring:** Visual intelligence at [phishdestroy.io/live](https://phishdestroy.io/live/)
-- **Social Broadcasting:** Automated alerts on Twitter, Telegram, and Mastodon
+- **Social Broadcasting:** Automated alerts on X (Twitter), Telegram, and Mastodon
 
 
 </details>
@@ -511,17 +511,17 @@ PhishStats        PhishReport               IsItPhish               ThreatCenter
 
 
 <p>
-  <img src="scripts/abuse.png" alt="Abuse Process" width="680"/>
+  <img src="scripts/abuse.png" alt="Abuse reporting process for registrars and hosting providers" width="680"/>
 </p>
 
 <br>
 
-DestroyList aims to disable malicious domains: scams, phishing, and other illicit sites to enhance internet safety.
+Destroylist aims to get malicious domains (scams, phishing and other illicit sites) taken down to improve internet safety.
 
 ### Before a domain is added, we:
 
 1. **Scan it across cybersecurity platforms** for threat intelligence.
-2. **Send an official complaint to the registrar and the hosting provider** (via WHOIS), including scan results, screenshots, and a request for client investigation. The complaint also notifies them about inclusion in our public database.
+2. **Send an official complaint to the registrar and the hosting provider** (via WHOIS), including scan results, screenshots, and a request to investigate the client. The complaint also notifies them that the domain will be listed in our public database.
 
 ICANN's [2013 RAA §3.18.1](https://www.icann.org/resources/pages/approved-with-specs-2013-09-17-en#3.18.1) requires registrars to take **reasonable and prompt steps to investigate and respond appropriately to abuse reports**. The **24-hour review requirement** in [§3.18.2](https://www.icann.org/resources/pages/approved-with-specs-2013-09-17-en#3.18.2) applies to well-founded reports of illegal activity from law enforcement, consumer-protection and other qualifying authorities, sent to the registrar's dedicated contact.
 
@@ -533,19 +533,19 @@ However, when a domain receives **10–30+ abuse reports** and a registrar still
 
 It effectively provides infrastructure for illegal activity.
 
-Some registrars behave as if their internal policies somehow override ICANN requirements and national laws — as if phishing and fraud are "allowed" as long as they personally decide not to act.
+Some registrars behave as if their internal policies somehow override ICANN requirements and national laws — as if phishing and fraud were "allowed" as long as they personally decide not to act.
 
 > **We document this publicly so that anyone can see:** threats persist not because they were unnoticed, but because the responsible providers simply chose to do nothing.
 
 ### Requests from private individuals:
 
-DestroyList is an open-source, non-commercial volunteer project.
+Destroylist is an open-source, non-commercial volunteer project.
 
 Private individuals may request the number of abuse reports we have sent for a specific domain, but only through public channels:
 - via GitHub issues
 - via commit history: https://github.com/phishdestroy/destroylist/commits/main/
 
-**We do not respond to private e-mail requests** from individuals about report counts.
+**We do not respond to private email requests** from individuals about report counts.
 
 This is a legal requirement for transparency and equal access to information.
 
@@ -555,7 +555,7 @@ Official government or law-enforcement requests may be answered privately.
 
 **If you were defrauded by a domain already listed here,** check its addition date using the commit history or via our Telegram/Mastodon channels.
 
-If the fraud happened after the domain was already listed, the registrar's or host's delay may indicate they share responsibility for the loss. Future potential victims can also see this negligence documented publicly.
+If the fraud happened after the domain was already listed, the registrar's or host's delay may indicate they share responsibility for the loss. Potential future victims can also see this negligence documented publicly.
 
 Registrars and hosts that tolerate scam operations may reasonably be expected to assist victims or their legal representatives.
 
@@ -605,7 +605,7 @@ For either route, send the domain and a short explanation. No evidence or proof 
 <summary><b>Appeals overview</b></summary>
 
 <p>
-  <img src="scripts/appeal.png" alt="Appeals" width="680"/>
+  <img src="scripts/appeal.png" alt="Destroylist appeals process overview" width="680"/>
 </p>
 
 </details>
@@ -644,7 +644,7 @@ For either route, send the domain and a short explanation. No evidence or proof 
 - **Telegram Report Bot:** [@PhishDestroy_bot](https://t.me/PhishDestroy_bot)
 - **Telegram Channel:** [@destroy_phish](https://t.me/destroy_phish)
 - **Mastodon:** [@phishdestroy](https://mastodon.social/@phishdestroy)
-- **Twitter/X:** [@Phish_Destroy](https://x.com/Phish_Destroy)
+- **X (Twitter):** [@Phish_Destroy](https://x.com/Phish_Destroy)
 - **Medium Blog:** [phishdestroy.medium.com](https://phishdestroy.medium.com)
 - **Email Contact:** [contact@phishdestroy.io](mailto:contact@phishdestroy.io)
 - **API Portal:** [api.destroy.tools](https://api.destroy.tools)
@@ -659,7 +659,7 @@ For either route, send the domain and a short explanation. No evidence or proof 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/phishdestroy/destroylist/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/phishdestroy/destroylist/output/pacman-contribution-graph.svg" />
-  <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/phishdestroy/destroylist/output/pacman-contribution-graph.svg" width="100%" />
+  <img alt="Pac-Man animation eating the Destroylist GitHub contribution graph" src="https://raw.githubusercontent.com/phishdestroy/destroylist/output/pacman-contribution-graph.svg" width="100%" />
 </picture>
 
 <a name="related-investigations--repositories"></a>
@@ -729,5 +729,5 @@ We welcome contributions:
 
 </details>
 
-### Drop an Issue or PR — let's crush phishing together!
+### Drop an issue or PR — let's crush phishing together!
 
