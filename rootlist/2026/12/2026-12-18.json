@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "total_scans": 6,
+  "total_scans": 8,
   "scans": [
     {
       "id": 483104,
@@ -97,6 +97,38 @@
       "expiration_date": "2027-11-16T10:14:17",
       "updated_date": null,
       "processed_at": "2026-12-18T00:18:36"
+    },
+    {
+      "id": 483152,
+      "domain": "server-forwarder-host.com",
+      "source_url": "http://server-forwarder-host.com/",
+      "urlscan_report_url": "https://urlscan.io/result/01a28662-f91a-733b-a8b3-c5ceb302aa7a/",
+      "urlscan_screenshot_url": "https://i.ibb.co/1fhh6zjr/ecaad588e0d0.png",
+      "urlscan_uuid": "01a28662-f91a-733b-a8b3-c5ceb302aa7a",
+      "ip_address": "108.186.221.55",
+      "registrar": "Internet Domain Service BS Corp",
+      "nameservers": "dns.mynymdns.me dns.mynymdns.st",
+      "whois_emails": "report@abuseradar.com, abuse@internet.bs",
+      "creation_date": "2026-10-23T17:33:18",
+      "expiration_date": "2027-10-23T17:33:18",
+      "updated_date": null,
+      "processed_at": "2026-12-18T00:43:30"
+    },
+    {
+      "id": 483153,
+      "domain": "google-host-server.com",
+      "source_url": "http://google-host-server.com/",
+      "urlscan_report_url": "https://urlscan.io/result/01a28662-f987-711b-9be5-a9b1906ec497/",
+      "urlscan_screenshot_url": "https://i.ibb.co/YBwK4DP4/3d4d32587fdd.png",
+      "urlscan_uuid": "01a28662-f987-711b-9be5-a9b1906ec497",
+      "ip_address": "199.104.59.16",
+      "registrar": "Eranet International Limited",
+      "nameservers": "ns1.eranet-dns.com ns2.eranet-dns.com",
+      "whois_emails": "contact@abuse-manager.com, cs@eranet.com",
+      "creation_date": "2026-12-06T23:33:56",
+      "expiration_date": "2027-12-06T23:33:56",
+      "updated_date": null,
+      "processed_at": "2026-12-18T00:43:34"
     }
   ]
 }
