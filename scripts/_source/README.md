@@ -1,4 +1,28 @@
+<div align="center">
+
+<img src="banner.svg" alt="DestroyList community site" width="900"/>
+
 # DestroyList community site
+
+**Source of the community landing page and its machine-readable references**
+
+
+<p align="center">
+<img src="https://img.shields.io/badge/build-python_stdlib_only-c52237?style=for-the-badge" alt="build"/>
+<img src="https://img.shields.io/badge/output-scripts%2Findex.html-252532?style=for-the-badge" alt="output"/>
+</p>
+
+
+<p align="center">
+<a href="https://github.com/phishdestroy/destroylist"><img src="https://img.shields.io/badge/destroylist-source-c52237?style=flat-square&logo=github" alt="Destroylist"/></a>
+<a href="https://phishdestroy.github.io/destroylist/scripts/"><img src="https://img.shields.io/badge/community_site-252532?style=flat-square" alt="Site"/></a>
+</p>
+
+</div>
+
+---
+
+## Overview
 
 Static, self-contained landing page plus machine-readable reference files for the GitHub Pages site (https://phishdestroy.github.io/destroylist/scripts/). Run `python build.py` (Python standard library only). Build sources: build.py, style.css, app.js, seo.py, mission.py, mission.css, mission.js, community_tools.py, community-tools.css, usability.py, usability.css, directory.js and the attributed local assets directory.
 

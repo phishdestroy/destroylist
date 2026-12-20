@@ -1,7 +1,31 @@
+<div align="center">
+
+<img src="banner.svg" alt="Site metadata" width="900"/>
+
 # Site metadata
 
-Machine-readable files for the website. The Pages workflow copies everything in this folder to the
-**site root**, so the public URLs stay short (for example `https://phishdestroy.github.io/destroylist/llms.txt`).
+**Machine-readable files served at the root of the project site**
+
+
+<p align="center">
+<img src="https://img.shields.io/badge/served_at-site_root-c52237?style=for-the-badge" alt="served"/>
+<img src="https://img.shields.io/badge/generated_by-scripts%2F_source-252532?style=for-the-badge" alt="generated"/>
+</p>
+
+
+<p align="center">
+<a href="https://github.com/phishdestroy/destroylist"><img src="https://img.shields.io/badge/destroylist-source-c52237?style=flat-square&logo=github" alt="Destroylist"/></a>
+<a href="https://phishdestroy.github.io/destroylist/scripts/"><img src="https://img.shields.io/badge/community_site-252532?style=flat-square" alt="Site"/></a>
+</p>
+
+</div>
+
+---
+
+## Overview
+
+Machine-readable files for the website. The Pages workflow copies everything in this folder, except this README and
+`banner.svg`, to the **site root**, so the public URLs stay short (for example `https://phishdestroy.github.io/destroylist/llms.txt`).
 
 | File | Purpose |
 |:-----|:--------|

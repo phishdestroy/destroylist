@@ -1,4 +1,28 @@
+<div align="center">
+
+<img src="banner.svg" alt="Monthly reports page" width="900"/>
+
 # Monthly reports page
+
+**Interactive archive of the monthly threat reports**
+
+
+<p align="center">
+<img src="https://img.shields.io/badge/data-rootlist%2FYYYY%2FMM-c52237?style=for-the-badge" alt="data"/>
+<img src="https://img.shields.io/badge/rebuilt-every_3_hours-252532?style=for-the-badge" alt="rebuilt"/>
+</p>
+
+
+<p align="center">
+<a href="https://github.com/phishdestroy/destroylist"><img src="https://img.shields.io/badge/destroylist-source-c52237?style=flat-square&logo=github" alt="Destroylist"/></a>
+<a href="https://phishdestroy.github.io/destroylist/scripts/"><img src="https://img.shields.io/badge/community_site-252532?style=flat-square" alt="Site"/></a>
+</p>
+
+</div>
+
+---
+
+## Overview
 
 Interactive archive of the monthly threat reports in [`rootlist/`](../../rootlist/):
 monthly and cumulative charts, daily activity, top registrars and domain zones,
