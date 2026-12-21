@@ -4,14 +4,14 @@
     "count": 300,
     "consecutive_failures": 0
   },
-  "Codeesura": {
-    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
-    "count": 53970,
-    "consecutive_failures": 0
-  },
   "Polkadot": {
     "hash": "e6dab0ecf95948282d710ead422876cf27a5b4bb46e3e2656ee20eb8cfe4c739",
     "count": 53971,
+    "consecutive_failures": 0
+  },
+  "Codeesura": {
+    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
+    "count": 53970,
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
@@ -24,19 +24,19 @@
     "count": 2,
     "consecutive_failures": 0
   },
-  "CryptoFirewall": {
-    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
-    "count": 108132,
-    "consecutive_failures": 0
-  },
   "MEW": {
     "hash": "803f0e1c8f197109be2877698ff23b9c350fca9c55b1136680bef1e791afafe1",
     "count": 22,
-    "consecutive_failures": 0
+    "consecutive_failures": 1
   },
   "DiscordPhishing_Nikolai": {
     "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
     "count": 21901,
+    "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "455459643546644f471c546d3c0ac7b2fa1d3df00528b4cc378892cc9cf8a328",
+    "count": 125860,
     "consecutive_failures": 0
   },
   "Phishunt": {
@@ -50,13 +50,13 @@
     "consecutive_failures": 0
   },
   "SEAL": {
-    "hash": "11f867695af91f51b1e442ce63c15de27689a0cd8b032adc357ee5fc82922cc1",
-    "count": 118972,
+    "hash": "0dc14b3a3bfd38627f3e66c260260f62d37e588e9066dff0aad9af589b68e00f",
+    "count": 118976,
     "consecutive_failures": 0
   },
-  "MetaMask": {
-    "hash": "c8587335fa46801dee61d2630ae33404f5bd23a02652cca6458014e9674cbc47",
-    "count": 125857,
+  "CryptoFirewall": {
+    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
+    "count": 108132,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
@@ -65,13 +65,12 @@
     "consecutive_failures": 0
   },
   "_meta": {
-    "last_aggregation_at": "2026-12-21T18:30:12.839318Z",
+    "last_aggregation_at": "2026-12-21T20:34:21.290211Z",
     "successful_sources": [
       "Codeesura",
       "CryptoFirewall",
       "DiscordPhishing_Dogino",
       "DiscordPhishing_Nikolai",
-      "MEW",
       "MetaMask",
       "OpenPhish",
       "PhishFort",
@@ -81,7 +80,9 @@
       "SPMedia_DetectedURLs",
       "ScamSniffer"
     ],
-    "failed_sources": []
+    "failed_sources": [
+      "MEW"
+    ]
   },
-  "total_count": 1234601
+  "total_count": 1234663
 }
