@@ -22,21 +22,11 @@
   "MEW": {
     "hash": "803f0e1c8f197109be2877698ff23b9c350fca9c55b1136680bef1e791afafe1",
     "count": 22,
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "PhishFort": {
     "hash": "c291bcfaad367b6629ce1df6731e144c53d7cdc28e3e321829c8a496b6a9c887",
     "count": 2,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "710c3fe1e939ec177fccd2da59f0564a76a1f3ceee196100226dbf58c8ca586c",
-    "count": 125479,
-    "consecutive_failures": 0
-  },
-  "Phishunt": {
-    "hash": "26c1ff93511169eaaee257bc73840d3be29b6357cfed5d20d4e0007a311175cf",
-    "count": 747,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Nikolai": {
@@ -44,9 +34,14 @@
     "count": 21901,
     "consecutive_failures": 0
   },
-  "CryptoFirewall": {
-    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
-    "count": 108132,
+  "Phishunt": {
+    "hash": "26c1ff93511169eaaee257bc73840d3be29b6357cfed5d20d4e0007a311175cf",
+    "count": 747,
+    "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "255ef4d2f2f392900538042d4ca6f7e487c8ec95ada8c442ee7040cb8ca7f8d5",
+    "count": 125484,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -54,9 +49,14 @@
     "count": 37073,
     "consecutive_failures": 0
   },
+  "CryptoFirewall": {
+    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
+    "count": 108132,
+    "consecutive_failures": 0
+  },
   "SEAL": {
-    "hash": "05e3a0db84d59b2313addbb0861e96e627311314fd3a4df714953471fe46d357",
-    "count": 117450,
+    "hash": "9ed38998ed176eb40ad69559fd02fa36bde455462a3e0a4b7f3957102aeae7fd",
+    "count": 117455,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
@@ -65,7 +65,7 @@
     "consecutive_failures": 0
   },
   "_meta": {
-    "last_aggregation_at": "2026-12-27T06:06:19.561181Z",
+    "last_aggregation_at": "2026-12-27T08:20:48.415542Z",
     "successful_sources": [
       "Codeesura",
       "CryptoFirewall",
@@ -84,5 +84,5 @@
       "MEW"
     ]
   },
-  "total_count": 1240591
+  "total_count": 1240611
 }
