@@ -9,14 +9,14 @@
     "count": 53971,
     "consecutive_failures": 0
   },
+  "MetaMask": {
+    "hash": "57ec729f11b787b2f0b180a9ecd30d975b36079c992f1a3b3f550e6939a34c2e",
+    "count": 125031,
+    "consecutive_failures": 0
+  },
   "SPMedia_DetectedURLs": {
     "hash": "e27be08c34b8055b8a343b3f9180ae435159046966e395852a8a4e3c820eb45a",
     "count": 1573,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "5e0e2cc0fe7d851630b99bb33e168e60131433f40559a64e27186996e3c9ea1f",
-    "count": 125083,
     "consecutive_failures": 0
   },
   "PhishFort": {
@@ -40,13 +40,8 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "62976fd8301c3271feb5dfd585cf171140cb951e342ccfe82028435df5fa9176",
-    "count": 761,
-    "consecutive_failures": 0
-  },
-  "CryptoFirewall": {
-    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
-    "count": 108132,
+    "hash": "e27c7efbb756e87d6a302e959b9c0ca7dfb6e4f60c77e1cd5fd3e7f738a00f82",
+    "count": 768,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -54,18 +49,23 @@
     "count": 37073,
     "consecutive_failures": 0
   },
+  "CryptoFirewall": {
+    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
+    "count": 108132,
+    "consecutive_failures": 0
+  },
   "SEAL": {
-    "hash": "fa53c923387583527a2ad9d406cbbfb203eb32837b523192a603e1b3437b1962",
-    "count": 117099,
+    "hash": "ba1eb765c183b6c35d8402ee371d11c05dafd63e6c4f8eab8b8b2ca1ebe32706",
+    "count": 117038,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
-    "hash": "b91407b76b89dc2c5e1baa8d8ba4a96b1b6dd15530b86016fee242f1cd8e2c73",
-    "count": 367725,
+    "hash": "7bb16fe9d528adfbac2efc28b84e5d6db780e01fa8beea99ee52ffacfd490d12",
+    "count": 367778,
     "consecutive_failures": 0
   },
   "_meta": {
-    "last_aggregation_at": "2026-12-28T05:18:31.730100Z",
+    "last_aggregation_at": "2026-12-28T07:20:10.812608Z",
     "successful_sources": [
       "Codeesura",
       "CryptoFirewall",
@@ -83,5 +83,5 @@
     ],
     "failed_sources": []
   },
-  "total_count": 1241102
+  "total_count": 1241158
 }
