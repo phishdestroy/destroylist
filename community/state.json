@@ -1,6 +1,6 @@
 {
   "OpenPhish": {
-    "hash": "cb02ebbb6a5d79f1cb7f259753ec3a324adb30aaeaad72bc024bcf77bf65b3a8",
+    "hash": "b6b8db7e15e57f165a458a3fa21e0d75584911ff85a21e318ef4e891b27454fd",
     "count": 300,
     "consecutive_failures": 0
   },
@@ -40,8 +40,13 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "f71f93a8526eeedf11e72fa7786bc35d48bc7e7a1f4c26c993a5b779867a942a",
-    "count": 744,
+    "hash": "0dd96863caf6e14b27512ef458a7edea25fad8f967283a88496969bc08e81f30",
+    "count": 731,
+    "consecutive_failures": 0
+  },
+  "SEAL": {
+    "hash": "7a3a7c698998848ae00a558859e7849b6e24d70edf70d8cbe3cfdcef78b73f39",
+    "count": 115712,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -54,18 +59,13 @@
     "count": 108132,
     "consecutive_failures": 0
   },
-  "SEAL": {
-    "hash": "976646b04a6a6bf7e01483791e8a0d1795451eb565f93baa03895f219908bfb1",
-    "count": 115795,
-    "consecutive_failures": 0
-  },
   "ScamSniffer": {
     "hash": "a7bac108965e6cbf223444ee70c40cb0a1c70883b2dc9b71a6102a92109d0ffc",
     "count": 367953,
     "consecutive_failures": 0
   },
   "_meta": {
-    "last_aggregation_at": "2026-12-31T09:55:38.446859Z",
+    "last_aggregation_at": "2026-12-31T12:17:47.405889Z",
     "successful_sources": [
       "Codeesura",
       "CryptoFirewall",
@@ -83,5 +83,5 @@
     ],
     "failed_sources": []
   },
-  "total_count": 1244186
+  "total_count": 1244343
 }
