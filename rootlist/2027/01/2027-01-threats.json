@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "month": "2027-01",
+    "name": "January 2027",
+    "generated": "2027-01-01T05:29:57.636139+00:00",
+    "total": 7,
+    "report": "README.md",
+    "prev_report": "../../2026/12/",
+    "next_report": null,
+    "ongoing": true
+  },
+  "stats": {
+    "live": 0,
+    "dead": 2,
+    "unknown": 5,
+    "enriched": 6,
+    "kill_rate": 100.0,
+    "vt_flagged": 3,
+    "vt_rate": 42.9,
+    "gsb_flagged": 0,
+    "avg_response_h": null,
+    "median_response_h": null
+  },
+  "top": {
+    "registrars": [
+      {
+        "name": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+        "count": 2
+      },
+      {
+        "name": "Hosting Concepts B.V. d/b/a Registrar.eu",
+        "count": 1
+      },
+      {
+        "name": "Spaceship, Inc.",
+        "count": 1
+      },
+      {
+        "name": "StanCo and Istanco",
+        "count": 1
+      }
+    ],
+    "tlds": [
+      {
+        "tld": "com",
+        "count": 2
+      },
+      {
+        "tld": "dev",
+        "count": 1
+      },
+      {
+        "tld": "bond",
+        "count": 1
+      },
+      {
+        "tld": "store",
+        "count": 1
+      },
+      {
+        "tld": "online",
+        "count": 1
+      },
+      {
+        "tld": "st",
+        "count": 1
+      }
+    ],
+    "countries": [
+      {
+        "country": "",
+        "count": 7
+      }
+    ],
+    "brands": [
+      {
+        "brand": "Cash app",
+        "count": 1
+      },
+      {
+        "brand": "Govcolombia",
+        "count": 1
+      }
+    ],
+    "drainers": [],
+    "vt_vendors": [
+      {
+        "vendor": "Fortinet",
+        "detections": 2
+      },
+      {
+        "vendor": "Gridinsoft",
+        "detections": 2
+      },
+      {
+        "vendor": "alphaMountain.ai",
+        "detections": 2
+      },
+      {
+        "vendor": "SOCRadar",
+        "detections": 1
+      },
+      {
+        "vendor": "Webroot",
+        "detections": 1
+      },
+      {
+        "vendor": "Bkav",
+        "detections": 1
+      },
+      {
+        "vendor": "Sophos",
+        "detections": 1
+      },
+      {
+        "vendor": "G-Data",
+        "detections": 1
+      },
+      {
+        "vendor": "ESET",
+        "detections": 1
+      },
+      {
+        "vendor": "PhishFort",
+        "detections": 1
+      },
+      {
+        "vendor": "VIPRE",
+        "detections": 1
+      },
+      {
+        "vendor": "Kaspersky",
+        "detections": 1
+      },
+      {
+        "vendor": "Lionic",
+        "detections": 1
+      },
+      {
+        "vendor": "BitDefender",
+        "detections": 1
+      }
+    ]
+  },
+  "daily": {
+    "2027-01-01": 7
+  },
+  "threats": [
+    {
+      "domain": "talk-cash-app.pages.dev",
+      "detected_at": "2027-01-01 00:18:23",
+      "registrar": "",
+      "registrar_country": "",
+      "tld": "dev",
+      "ip_address": "188.114.96.3",
+      "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
+      "status": "enriched",
+      "target_brand": "cash app",
+      "drainer_type": "",
+      "vt_detections": 0,
+      "vt_vendors": [],
+      "gsb_flagged": false,
+      "creation_date": "2024-06-21 00:00:00"
+    },
+    {
+      "domain": "mrking100772.com",
+      "detected_at": "2027-01-01 03:32:16",
+      "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+      "registrar_country": "",
+      "tld": "com",
+      "ip_address": "188.114.96.3",
+      "nameservers": "melnicoff.ns.cloudflare.com sofia.ns.cloudflare.com",
+      "status": "enriched",
+      "target_brand": "",
+      "drainer_type": "",
+      "vt_detections": 1,
+      "vt_vendors": [
+        "Fortinet"
+      ],
+      "gsb_flagged": false,
+      "creation_date": "2026-12-31 18:44:52"
+    },
+    {
+      "domain": "kulyrus.bond",
+      "detected_at": "2027-01-01 04:22:20",
+      "registrar": "Hosting Concepts B.V. d/b/a Registrar.eu",
+      "registrar_country": "",
+      "tld": "bond",
+      "ip_address": "13.143.133.42",
+      "nameservers": "cora.ns.cloudflare.com gerald.ns.cloudflare.com",
+      "status": "enriched",
+      "target_brand": "",
+      "drainer_type": "",
+      "vt_detections": 0,
+      "vt_vendors": [],
+      "gsb_flagged": false,
+      "creation_date": "2026-12-29 09:43:51"
+    },
+    {
+      "domain": "applocked.store",
+      "detected_at": "2027-01-01 04:24:43",
+      "registrar": "REGISTRAR_NOT_FOUND",
+      "registrar_country": "",
+      "tld": "store",
+      "ip_address": "23.22.126.183",
+      "nameservers": "ns-1138.awsdns-14.org ns-158.awsdns-19.com ns-1731.awsdns-24.co.uk ns-990.awsdns-59.net",
+      "status": "checking",
+      "target_brand": "",
+      "drainer_type": "",
+      "vt_detections": 2,
+      "vt_vendors": [
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
+      "gsb_flagged": false,
+      "creation_date": "2025-12-15 00:00:00"
+    },
+    {
+      "domain": "redinternetcentrov.online",
+      "detected_at": "2027-01-01 04:40:22",
+      "registrar": "Spaceship, Inc.",
+      "registrar_country": "",
+      "tld": "online",
+      "ip_address": "66.29.148.217",
+      "nameservers": "launch1.spaceship.net launch2.spaceship.net",
+      "status": "enriched",
+      "target_brand": "",
+      "drainer_type": "",
+      "vt_detections": 0,
+      "vt_vendors": [],
+      "gsb_flagged": false,
+      "creation_date": "2026-12-17 15:15:02"
+    },
+    {
+      "domain": "pagaracueductobogota.st",
+      "detected_at": "2027-01-01 04:49:53",
+      "registrar": "StanCo and Istanco",
+      "registrar_country": "",
+      "tld": "st",
+      "ip_address": "190.115.18.69",
+      "nameservers": "ns1.ddos-guard.net ns2.ddos-guard.net ns3.ddos-guard.net ns4.ddos-guard.net ns5.ddos-guard.net",
+      "status": "enriched",
+      "target_brand": "Govcolombia",
+      "drainer_type": "",
+      "vt_detections": 14,
+      "vt_vendors": [
+        "BitDefender",
+        "Bkav",
+        "ESET",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
+        "Lionic",
+        "PhishFort",
+        "SOCRadar",
+        "Sophos",
+        "VIPRE",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
+      "gsb_flagged": false,
+      "creation_date": "2026-05-07 00:00:00"
+    },
+    {
+      "domain": "1121kingjoker.com",
+      "detected_at": "2027-01-01 05:01:12",
+      "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+      "registrar_country": "",
+      "tld": "com",
+      "ip_address": "188.114.97.3",
+      "nameservers": "opal.ns.cloudflare.com ricardo.ns.cloudflare.com",
+      "status": "enriched",
+      "target_brand": "",
+      "drainer_type": "",
+      "vt_detections": 0,
+      "vt_vendors": [],
+      "gsb_flagged": false,
+      "creation_date": "2027-01-01 02:09:55"
+    }
+  ]
+}
