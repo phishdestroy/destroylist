@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T05:21:16.668015Z",
+  "generatedAt": "2027-01-01T05:25:30.155875Z",
   "countType": "feed_entries",
   "note": "Counts are exact entries in each published feed. The API may report smaller normalized-unique domain counts after URL, www and duplicate normalization.",
   "counts": {
@@ -15,7 +15,7 @@
       "definition": "Entries published in dns/active_domains.json after DNS validation."
     },
     "community": {
-      "value": 1245395,
+      "value": 1245403,
       "source": "community/blocklist.json",
       "definition": "Entries published in community/blocklist.json."
     },
