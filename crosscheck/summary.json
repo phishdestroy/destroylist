@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "vantage": "independent hosts, direct DNS and HTTP, browser user agent",
-  "scanned": 563219,
+  "scanned": 563171,
   "coverage": 1.0,
   "primary": {
-    "listed": 246752,
-    "live_here": 49100
+    "listed": 246828,
+    "live_here": 48683
   },
   "community": {
-    "listed": 458904,
-    "live_here": 123664
+    "listed": 458604,
+    "live_here": 122940
   },
   "states": {
-    "BLOCKED": 149915,
-    "LIVE": 124092,
-    "NXDOMAIN": 109424,
-    "EMPTY": 93390,
-    "HTTP_ERROR": 51894,
-    "NO_DNS": 11460,
-    "SERVER_ERROR": 10642,
-    "ORIGIN_DOWN": 5641,
-    "PARKED": 5244,
-    "SUSPENDED": 1505,
+    "BLOCKED": 149905,
+    "LIVE": 123489,
+    "NXDOMAIN": 110044,
+    "EMPTY": 93697,
+    "HTTP_ERROR": 51719,
+    "NO_DNS": 11478,
+    "SERVER_ERROR": 10679,
+    "ORIGIN_DOWN": 5554,
+    "PARKED": 5097,
+    "SUSPENDED": 1497,
     "CF_WARNING": 12
   },
   "agreement": {
-    "live_both": 56821,
-    "live_only_here": 67271,
-    "live_only_there": 1042,
-    "dead_both": 188019
+    "live_both": 56883,
+    "live_only_here": 66606,
+    "live_only_there": 1158,
+    "dead_both": 188316
   },
   "takedowns": {
     "CF_WARNING": 12,
-    "PARKED": 5244,
-    "SUSPENDED": 1505
+    "PARKED": 5097,
+    "SUSPENDED": 1497
   },
-  "died": 3787,
-  "revived": 1407
+  "died": 2306,
+  "revived": 1655
 }
