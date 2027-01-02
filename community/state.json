@@ -1,7 +1,7 @@
 {
   "OpenPhish": {
-    "hash": "53eb99622dad56d5f3a512786114bc706f91a17e48cd5bf79151c1f0e1157fd4",
-    "count": 251,
+    "hash": "3b65f0a14616dd56ff8145ab56e314ba27253fbbbb344c3323834768c49cfa80",
+    "count": 236,
     "consecutive_failures": 0
   },
   "Polkadot": {
@@ -10,13 +10,13 @@
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
-    "hash": "ce813fab701d8dc3303e8b232fc5fc1c8c2d2f4bb9038017e6b7c834bca90c0b",
-    "count": 1575,
+    "hash": "2cc130b2cf983cf37c8a51e6a01897c82b062a8174467d361893f0bfe1b6ae3f",
+    "count": 1576,
     "consecutive_failures": 0
   },
-  "Codeesura": {
-    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
-    "count": 53970,
+  "MetaMask": {
+    "hash": "fb61d73e00a6d4557f11d01c165d1c2ac75b560a3eb586bcbb51a02ec80f5f93",
+    "count": 124134,
     "consecutive_failures": 0
   },
   "PhishFort": {
@@ -24,10 +24,15 @@
     "count": 2,
     "consecutive_failures": 0
   },
+  "Codeesura": {
+    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
+    "count": 53970,
+    "consecutive_failures": 0
+  },
   "MEW": {
     "hash": "803f0e1c8f197109be2877698ff23b9c350fca9c55b1136680bef1e791afafe1",
     "count": 22,
-    "consecutive_failures": 3
+    "consecutive_failures": 4
   },
   "DiscordPhishing_Nikolai": {
     "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
@@ -35,18 +40,8 @@
     "consecutive_failures": 0
   },
   "Phishunt": {
-    "hash": "49beb597ab35e69b888aa47c822d3db2d1aef464b3fe583fb6e6d112b38360ac",
-    "count": 724,
-    "consecutive_failures": 0
-  },
-  "CryptoFirewall": {
-    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
-    "count": 108132,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "1fd687e7569a36d3d499b441a843042455f455ebf6fbf3b5ea56f9506e68e8ef",
-    "count": 124106,
+    "hash": "c9fa9e2082701c1392bf1b132465f7aaaf1c6bc3f6d4d22c9b8f9794d77c6ea6",
+    "count": 719,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -54,9 +49,14 @@
     "count": 37073,
     "consecutive_failures": 0
   },
+  "CryptoFirewall": {
+    "hash": "8a1040bf10b6807b81f10c3314966379446f384a96e1e7e287e37cdb0f838205",
+    "count": 108132,
+    "consecutive_failures": 0
+  },
   "SEAL": {
-    "hash": "9ace2e8ea30d76e52184864e084537bdc9d5c593a821291ef44695cc46b41572",
-    "count": 115946,
+    "hash": "c8ff240649f818174e84af2de8a87d56b4676543cb180aec7f16f7eaa95cb495",
+    "count": 115949,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
@@ -65,7 +65,7 @@
     "consecutive_failures": 0
   },
   "_meta": {
-    "last_aggregation_at": "2027-01-02T10:00:30.791259Z",
+    "last_aggregation_at": "2027-01-02T12:06:57.781345Z",
     "successful_sources": [
       "Codeesura",
       "CryptoFirewall",
@@ -84,5 +84,5 @@
       "MEW"
     ]
   },
-  "total_count": 1246293
+  "total_count": 1246432
 }
