@@ -1,6 +1,6 @@
 <!--
   PhishDestroy Threat Intelligence Report — December 2026
-  11,146 phishing & scam domains detected · Kill rate: 76.0%
+  11,146 phishing & scam domains detected · Kill rate: 78.7%
   Keywords: phishing report, threat intelligence, 2026-12, destroylist, scam domains, crypto drainer,
   phishing detection, domain blocklist, threat feed, VirusTotal, registrar abuse, brand impersonation,
   cryptocurrency phishing, wallet drainer, monthly security report, cybersecurity analytics
@@ -19,15 +19,15 @@
 <br>
 
 <a href="https://github.com/phishdestroy/destroylist">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%2011%2C146%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2076.0%25%20Kill%20Rate%3B%F0%9F%93%8A%20December%202026%20Report" alt="December 2026 Threat Intelligence Report" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=140&lines=%F0%9F%94%A5%2011%2C146%20Phishing%20Domains%20Detected%3B%F0%9F%9B%A1%EF%B8%8F%2078.7%25%20Kill%20Rate%3B%F0%9F%93%8A%20December%202026%20Report" alt="December 2026 Threat Intelligence Report" />
 </a>
 
 <br><br>
 
 ![domains](https://img.shields.io/badge/domains-11%2C146-FF0000?style=for-the-badge)
 ![vs prev month](https://img.shields.io/badge/vs%20prev%20month---6%25-FF0000?style=for-the-badge)
-![kill rate](https://img.shields.io/badge/kill%20rate-76.0%25-000000?style=for-the-badge)
-![VT coverage](https://img.shields.io/badge/VT%20coverage-95.9%25-FF0000?style=for-the-badge)
+![kill rate](https://img.shields.io/badge/kill%20rate-78.7%25-000000?style=for-the-badge)
+![VT coverage](https://img.shields.io/badge/VT%20coverage-96.3%25-FF0000?style=for-the-badge)
 
 <br><br>
 
@@ -48,11 +48,11 @@
 
 | ![detected](https://img.shields.io/badge/detected--FF0000?style=flat-square) | ![live](https://img.shields.io/badge/live--CC0000?style=flat-square) | ![dead](https://img.shields.io/badge/dead--000000?style=flat-square) | ![enriched](https://img.shields.io/badge/enriched--333333?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **11,146** | **2,412** | **7,648** | **8,962** |
+| **11,146** | **2,122** | **7,849** | **9,019** |
 
 | ![VirusTotal](https://img.shields.io/badge/VirusTotal--FF0000?style=flat-square) | ![Google SB](https://img.shields.io/badge/Google%20SB--000000?style=flat-square) | ![Avg Response](https://img.shields.io/badge/Avg%20Response--FF0000?style=flat-square) | ![Median](https://img.shields.io/badge/Median--000000?style=flat-square) |
 |:---:|:---:|:---:|:---:|
-| **10,686** (95.9%) | **702** | **142.5h** | **89h** |
+| **10,729** (96.3%) | **709** | **148.4h** | **93h** |
 
 </div>
 
@@ -108,12 +108,12 @@
 
 ### Executive Summary
 
-December 2026 detected **11,146** phishing and scam domains across 31 active days , a **-6%** change from November 2026's 11,808. The kill rate stands at **76.0%**, with 7,648 domains no longer serving content and 2,412 still live. VirusTotal flagged **95.9%** of the month's domains and Google Safe Browsing flagged 702. The leading registrar was Dynadot Inc with 1,315 domains (11.8%). X.com was the most impersonated brand (161 domains).
+December 2026 detected **11,146** phishing and scam domains across 31 active days , a **-6%** change from November 2026's 11,808. The kill rate stands at **78.7%**, with 7,849 domains no longer serving content and 2,122 still live. VirusTotal flagged **96.3%** of the month's domains and Google Safe Browsing flagged 709. The leading registrar was Dynadot Inc with 1,315 domains (11.8%). X.com was the most impersonated brand (161 domains).
 
 ### Key Trends
 
 - **Volume** — 11,146 domains vs 11,808 in November 2026 (-6%).
-- **VirusTotal coverage** — 95.9% vs 96.5% the previous month.
+- **VirusTotal coverage** — 96.3% vs 96.5% the previous month.
 - **Registrars** — Dynadot Inc ranked #1 with 1,315 domains. New in the top 10: GMO Internet Group, Inc. d/b/a Onamae.com, Hosting Concepts B.V. d/b/a Registrar.eu, NETIM SAS.
 - **Domain zones** — `.com` led with 4,153 domains (37.3%), followed by `.app`, `.shop`, `.digital`.
 - **Brands** — top targets were X.com, Ledger, Google. New in the top 10: X.com, OKX, Bitcoin.
@@ -130,11 +130,11 @@ Top 3 registrars account for **3,493 domains** (31.3% of threats).
 
 ### Detection Landscape
 
-alphaMountain.ai (8,549, 76.7%), Forcepoint ThreatSeeker (7,998, 71.8%), Gridinsoft (7,334, 65.8%), Fortinet (6,635, 59.5%) were the most active VirusTotal engines. Overall, 10,686 of 11,146 domains (95.9%) had at least one VirusTotal detection.
+alphaMountain.ai (8,628, 77.4%), Forcepoint ThreatSeeker (8,097, 72.6%), Gridinsoft (7,430, 66.7%), Fortinet (6,659, 59.7%) were the most active VirusTotal engines. Overall, 10,729 of 11,146 domains (96.3%) had at least one VirusTotal detection.
 
 ### Recommendations
 
-- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 95.9% of this month's domains are already flagged.
+- **For Security Teams** — Subscribe to the destroylist feeds and block on VirusTotal consensus; 96.3% of this month's domains are already flagged.
 - **For SOC Analysts** — Prioritise domains registered with Dynadot Inc in the `.com` zone, the highest-volume combination this month.
 - **For Registrars** — Dynadot Inc and NICENIC INTERNATIONAL GROUP CO., LIMITED hold the largest share of reported domains; faster abuse handling would have the biggest impact.
 - **For Brand Owners** — X.com, Ledger, Google should monitor for look-alike registrations.
@@ -182,8 +182,8 @@ alphaMountain.ai (8,549, 76.7%), Forcepoint ThreatSeeker (7,998, 71.8%), Gridins
 
 | # | Country | Domains | Share |
 |:--:|:---|------:|------:|
-| **1** | Unknown | **8,405** | 75.4% |
-| **2** | US | **1,253** | 11.2% |
+| **1** | Unknown | **8,404** | 75.4% |
+| **2** | US | **1,254** | 11.3% |
 | **3** | NL | **222** | 2.0% |
 | **4** | RS | **163** | 1.5% |
 | **5** | CN | **114** | 1.0% |
@@ -200,7 +200,7 @@ alphaMountain.ai (8,549, 76.7%), Forcepoint ThreatSeeker (7,998, 71.8%), Gridins
 | # | Brand | Domains | Share |
 |:--:|:---|------:|------:|
 | **1** | X.com | **161** | 1.4% |
-| **2** | Ledger | **135** | 1.2% |
+| **2** | Ledger | **138** | 1.2% |
 | **3** | Google | **95** | 0.9% |
 | **4** | OKX | **76** | 0.7% |
 | **5** | Bitcoin | **73** | 0.7% |
@@ -222,23 +222,23 @@ No drainer kits were identified this month.
 
 | # | Engine | Detections | Coverage |
 |:--:|:---|------:|------:|
-| **1** | alphaMountain.ai | **8,549** | 76.7% |
-| **2** | Forcepoint ThreatSeeker | **7,998** | 71.8% |
-| **3** | Gridinsoft | **7,334** | 65.8% |
-| **4** | Fortinet | **6,635** | 59.5% |
-| **5** | SOCRadar | **6,347** | 56.9% |
-| **6** | G-Data | **5,546** | 49.8% |
-| **7** | VIPRE | **5,310** | 47.6% |
-| **8** | CRDF | **5,157** | 46.3% |
-| **9** | Sophos | **5,087** | 45.6% |
-| **10** | BitDefender | **5,044** | 45.3% |
-| **11** | ESET | **4,400** | 39.5% |
-| **12** | Lionic | **4,314** | 38.7% |
-| **13** | Kaspersky | **4,312** | 38.7% |
-| **14** | Seclookup | **3,878** | 34.8% |
-| **15** | DNS8 | **3,513** | 31.5% |
+| **1** | alphaMountain.ai | **8,628** | 77.4% |
+| **2** | Forcepoint ThreatSeeker | **8,097** | 72.6% |
+| **3** | Gridinsoft | **7,430** | 66.7% |
+| **4** | Fortinet | **6,659** | 59.7% |
+| **5** | SOCRadar | **6,380** | 57.2% |
+| **6** | G-Data | **5,576** | 50.0% |
+| **7** | VIPRE | **5,323** | 47.8% |
+| **8** | CRDF | **5,244** | 47.0% |
+| **9** | Sophos | **5,116** | 45.9% |
+| **10** | BitDefender | **5,072** | 45.5% |
+| **11** | ESET | **4,413** | 39.6% |
+| **12** | Lionic | **4,337** | 38.9% |
+| **13** | Kaspersky | **4,324** | 38.8% |
+| **14** | Seclookup | **3,883** | 34.8% |
+| **15** | DNS8 | **3,514** | 31.5% |
 
-> ![VT flagged](https://img.shields.io/badge/VT%20flagged-10%2C686%20%2F%2011%2C146-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-702-000000?style=flat-square)
+> ![VT flagged](https://img.shields.io/badge/VT%20flagged-10%2C729%20%2F%2011%2C146-FF0000?style=flat-square) &nbsp; ![GSB flagged](https://img.shields.io/badge/GSB%20flagged-709-000000?style=flat-square)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
@@ -282,7 +282,7 @@ No drainer kits were identified this month.
 | [October 2026](../../2026/10/) | **19,567** |
 | [November 2026](../../2026/11/) | **11,808** |
 | 📍 **December 2026** | **11,146** |
-| [January 2027](../../2027/01/) | **7** |
+| [January 2027](../../2027/01/) | **163** |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 

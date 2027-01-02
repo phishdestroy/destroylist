@@ -2,7 +2,7 @@
   "meta": {
     "month": "2026-12",
     "name": "December 2026",
-    "generated": "2027-01-01T05:29:56.328604+00:00",
+    "generated": "2027-01-02T05:22:46.555603+00:00",
     "total": 11146,
     "report": "README.md",
     "prev_report": "../../2026/11/",
@@ -10,16 +10,16 @@
     "ongoing": false
   },
   "stats": {
-    "live": 2412,
-    "dead": 7648,
-    "unknown": 1086,
-    "enriched": 8962,
-    "kill_rate": 76.0,
-    "vt_flagged": 10686,
-    "vt_rate": 95.9,
-    "gsb_flagged": 702,
-    "avg_response_h": 142.5,
-    "median_response_h": 89
+    "live": 2122,
+    "dead": 7849,
+    "unknown": 1175,
+    "enriched": 9019,
+    "kill_rate": 78.7,
+    "vt_flagged": 10729,
+    "vt_rate": 96.3,
+    "gsb_flagged": 709,
+    "avg_response_h": 148.4,
+    "median_response_h": 93
   },
   "top": {
     "registrars": [
@@ -109,11 +109,11 @@
     "countries": [
       {
         "country": "",
-        "count": 8405
+        "count": 8404
       },
       {
         "country": "US",
-        "count": 1253
+        "count": 1254
       },
       {
         "country": "NL",
@@ -155,7 +155,7 @@
       },
       {
         "brand": "Ledger",
-        "count": 135
+        "count": 138
       },
       {
         "brand": "Google",
@@ -194,63 +194,63 @@
     "vt_vendors": [
       {
         "vendor": "alphaMountain.ai",
-        "detections": 8549
+        "detections": 8628
       },
       {
         "vendor": "Forcepoint ThreatSeeker",
-        "detections": 7998
+        "detections": 8097
       },
       {
         "vendor": "Gridinsoft",
-        "detections": 7334
+        "detections": 7430
       },
       {
         "vendor": "Fortinet",
-        "detections": 6635
+        "detections": 6659
       },
       {
         "vendor": "SOCRadar",
-        "detections": 6347
+        "detections": 6380
       },
       {
         "vendor": "G-Data",
-        "detections": 5546
+        "detections": 5576
       },
       {
         "vendor": "VIPRE",
-        "detections": 5310
+        "detections": 5323
       },
       {
         "vendor": "CRDF",
-        "detections": 5157
+        "detections": 5244
       },
       {
         "vendor": "Sophos",
-        "detections": 5087
+        "detections": 5116
       },
       {
         "vendor": "BitDefender",
-        "detections": 5044
+        "detections": 5072
       },
       {
         "vendor": "ESET",
-        "detections": 4400
+        "detections": 4413
       },
       {
         "vendor": "Lionic",
-        "detections": 4314
+        "detections": 4337
       },
       {
         "vendor": "Kaspersky",
-        "detections": 4312
+        "detections": 4324
       },
       {
         "vendor": "Seclookup",
-        "detections": 3878
+        "detections": 3883
       },
       {
         "vendor": "DNS8",
-        "detections": 3513
+        "detections": 3514
       }
     ]
   },
@@ -5364,7 +5364,7 @@
       "tld": "digital",
       "ip_address": "104.21.10.221",
       "nameservers": "arch.ns.cloudflare.com kristina.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 17,
@@ -33909,7 +33909,7 @@
       "tld": "top",
       "ip_address": "104.21.11.209",
       "nameservers": "ajay.ns.cloudflare.com colette.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -35779,7 +35779,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "fattouche.ns.cloudflare.com kia.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -35904,7 +35904,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "mariah.ns.cloudflare.com todd.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -35999,7 +35999,7 @@
       "tld": "com",
       "ip_address": "104.21.95.26",
       "nameservers": "fattouche.ns.cloudflare.com kia.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -36022,7 +36022,7 @@
       "tld": "com",
       "ip_address": "188.114.96.3",
       "nameservers": "adrian.ns.cloudflare.com moura.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -38194,7 +38194,7 @@
       "tld": "com",
       "ip_address": "104.21.72.208",
       "nameservers": "abby.ns.cloudflare.com keenan.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 7,
@@ -38365,7 +38365,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "elisabeth.ns.cloudflare.com javon.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 8,
@@ -50408,7 +50408,7 @@
       "tld": "com",
       "ip_address": "172.67.171.108",
       "nameservers": "vicente.ns.cloudflare.com zelda.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -50583,7 +50583,7 @@
       "tld": "com",
       "ip_address": "172.67.144.192",
       "nameservers": "carla.ns.cloudflare.com oswald.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -62186,7 +62186,7 @@
       "tld": "com",
       "ip_address": "188.114.96.3",
       "nameservers": "dina.ns.cloudflare.com guy.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -62854,7 +62854,7 @@
       "tld": "com",
       "ip_address": "172.67.194.200",
       "nameservers": "lakas.ns.cloudflare.com lia.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 11,
@@ -65888,7 +65888,7 @@
       "tld": "com",
       "ip_address": "188.114.96.3",
       "nameservers": "celine.ns.cloudflare.com quincy.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -65982,7 +65982,7 @@
       "tld": "com",
       "ip_address": "104.21.10.142",
       "nameservers": "blakely.ns.cloudflare.com quinton.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -66584,7 +66584,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "irma.ns.cloudflare.com nash.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -71862,7 +71862,7 @@
       "tld": "shop",
       "ip_address": "172.67.147.138",
       "nameservers": "brett.ns.cloudflare.com sureena.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 14,
@@ -74116,7 +74116,7 @@
       "tld": "com",
       "ip_address": "104.234.134.76",
       "nameservers": "ns1.bestoffer69.com ns2.bestoffer69.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 17,
@@ -85633,7 +85633,7 @@
       "tld": "digital",
       "ip_address": "172.67.159.105",
       "nameservers": "liv.ns.cloudflare.com viddy.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 18,
@@ -87627,7 +87627,7 @@
       "tld": "com",
       "ip_address": "43.174.196.87",
       "nameservers": "ns1.cdnetdns.net ns2.cdnetdns.net",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -88694,7 +88694,7 @@
       "tld": "pro",
       "ip_address": "185.62.58.129",
       "nameservers": "beau.ns.cloudflare.com eleanor.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 16,
@@ -105331,7 +105331,7 @@
       "tld": "com",
       "ip_address": "188.114.97.3",
       "nameservers": "alec.ns.cloudflare.com audrey.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 14,
@@ -109856,7 +109856,7 @@
       "tld": "com",
       "ip_address": "172.67.179.178",
       "nameservers": "fattouche.ns.cloudflare.com kia.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -121032,7 +121032,7 @@
       "tld": "com",
       "ip_address": "198.251.89.30",
       "nameservers": "ns23.my-control-panel.com ns24.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 14,
@@ -124801,7 +124801,7 @@
       "tld": "app",
       "ip_address": "185.41.148.1",
       "nameservers": "ivan.ns.cloudflare.com rafe.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "ShopeePay",
       "drainer_type": "",
       "vt_detections": 12,
@@ -140304,7 +140304,7 @@
       "tld": "pro",
       "ip_address": "185.62.57.28",
       "nameservers": "damian.ns.cloudflare.com jill.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 15,
@@ -151559,7 +151559,7 @@
       "tld": "org",
       "ip_address": "185.151.30.147",
       "nameservers": "ns1.stackdns.com ns2.stackdns.com ns3.stackdns.com ns4.stackdns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -154756,7 +154756,7 @@
       "tld": "boats",
       "ip_address": "142.0.136.34",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -159036,7 +159036,7 @@
       "tld": "yachts",
       "ip_address": "198.200.59.43",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -159185,7 +159185,7 @@
       "tld": "boats",
       "ip_address": "142.0.136.36",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -159678,7 +159678,7 @@
       "tld": "yachts",
       "ip_address": "107.149.138.151",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -160420,7 +160420,7 @@
       "tld": "app",
       "ip_address": "216.150.1.193",
       "nameservers": "ns1.vercel-dns.com ns2.vercel-dns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -175521,7 +175521,7 @@
       "tld": "yachts",
       "ip_address": "137.175.81.27",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -176532,7 +176532,7 @@
       "tld": "yachts",
       "ip_address": "142.0.136.37",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -177022,7 +177022,7 @@
       "tld": "boats",
       "ip_address": "142.0.136.37",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -178527,7 +178527,7 @@
       "tld": "yachts",
       "ip_address": "137.175.81.27",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -180172,7 +180172,7 @@
       "tld": "boats",
       "ip_address": "142.0.136.34",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -180972,7 +180972,7 @@
       "tld": "boats",
       "ip_address": "142.0.136.35",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -198335,7 +198335,7 @@
       "tld": "digital",
       "ip_address": "188.114.97.3",
       "nameservers": "mia.ns.cloudflare.com steven.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 8,
@@ -211474,7 +211474,7 @@
         "Webroot",
         "alphaMountain.ai"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -214244,7 +214244,7 @@
       "tld": "com",
       "ip_address": "198.251.89.30",
       "nameservers": "ns23.my-control-panel.com ns24.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 7,
@@ -215091,7 +215091,7 @@
       "tld": "cloud",
       "ip_address": "188.114.96.3",
       "nameservers": "leif.ns.cloudflare.com sara.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 13,
@@ -218288,7 +218288,7 @@
       "tld": "motorcycles",
       "ip_address": "198.2.218.173",
       "nameservers": "ns7.alidns.com ns8.alidns.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -219350,7 +219350,7 @@
       "tld": "shop",
       "ip_address": "43.173.73.135",
       "nameservers": "ns1.dnsip.com ns2.dnsip.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 18,
@@ -222737,7 +222737,7 @@
         "ZeroFox",
         "alphaMountain.ai"
       ],
-      "gsb_flagged": true,
+      "gsb_flagged": false,
       "creation_date": ""
     },
     {
@@ -224498,8 +224498,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "SOCRadar",
@@ -224565,9 +224566,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "SOCRadar",
@@ -224608,9 +224610,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -224629,8 +224632,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "SOCRadar",
@@ -224650,8 +224655,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "SOCRadar",
@@ -224752,9 +224758,10 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "Lionic",
@@ -224774,8 +224781,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -224794,10 +224802,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 4,
       "vt_vendors": [
         "CRDF",
-        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -224869,8 +224876,10 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "Webroot",
@@ -224940,8 +224949,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
@@ -225003,9 +225013,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -225024,8 +225035,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -225044,9 +225056,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -225065,8 +225078,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -225421,8 +225436,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -225862,8 +225879,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -226093,9 +226111,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -226183,8 +226202,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -226890,9 +226911,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
         "ChainPatrol",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "alphaMountain.ai"
       ],
@@ -227027,9 +227049,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -227048,8 +227071,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -227089,8 +227114,9 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
         "Gridinsoft",
@@ -227205,11 +227231,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Netcraft",
         "alphaMountain.ai"
       ],
@@ -227502,10 +227529,12 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Hunt.io Intelligence",
         "alphaMountain.ai"
       ],
@@ -227549,11 +227578,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
         "Google Safe Browsing",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": true,
@@ -227570,11 +227601,12 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -227682,8 +227714,9 @@
       "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
@@ -227768,12 +227801,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -227806,10 +227840,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Netcraft",
         "alphaMountain.ai"
       ],
@@ -227859,11 +227895,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Netcraft",
         "alphaMountain.ai"
       ],
@@ -227907,11 +227944,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -227944,11 +227982,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 7,
       "vt_vendors": [
         "Bfore.Ai PreCrime",
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Netcraft",
         "alphaMountain.ai"
       ],
@@ -228019,11 +228059,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -228096,10 +228137,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Netcraft",
         "alphaMountain.ai"
       ],
@@ -228138,7 +228181,7 @@
       "tld": "com",
       "ip_address": "5.182.208.138",
       "nameservers": "ns1.zencorehost.com ns2.zencorehost.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 8,
@@ -228191,10 +228234,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -228211,11 +228256,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "Webroot",
         "alphaMountain.ai"
       ],
@@ -228350,11 +228396,12 @@
       "status": "enriched",
       "target_brand": "Bitcoin",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "SOCRadar",
         "alphaMountain.ai"
       ],
@@ -228395,10 +228442,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 8,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Ermes",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "SOCRadar",
         "alphaMountain.ai"
       ],
@@ -228416,10 +228467,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "SOCRadar",
         "alphaMountain.ai"
       ],
@@ -228484,9 +228536,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "SOCRadar",
         "desenmascara.me"
       ],
@@ -229906,9 +229961,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -230056,9 +230112,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "Netcraft"
       ],
       "gsb_flagged": false,
@@ -230091,10 +230150,11 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 3,
       "vt_vendors": [
         "CRDF",
-        "Forcepoint ThreatSeeker"
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft"
       ],
       "gsb_flagged": false,
       "creation_date": "2021-04-18 11:09:16"
@@ -230110,10 +230170,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 4,
       "vt_vendors": [
         "CRDF",
-        "Forcepoint ThreatSeeker"
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-24 14:16:24"
@@ -230157,10 +230219,12 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "SOCRadar"
       ],
       "gsb_flagged": false,
@@ -230646,11 +230710,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
         "CRDF",
         "Chong Lua Dao",
-        "Forcepoint ThreatSeeker"
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft"
       ],
       "gsb_flagged": false,
       "creation_date": "2011-05-01 02:32:02"
@@ -230666,9 +230731,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 7,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Ermes",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "Netcraft",
@@ -230774,12 +230841,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Gridinsoft"
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-17 10:11:38"
@@ -231803,12 +231872,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 3,
       "vt_vendors": [
-        "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
-        "Gridinsoft",
-        "SOCRadar"
+        "Gridinsoft"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-28 21:38:33"
@@ -234041,11 +234109,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "VIPRE",
         "alphaMountain.ai"
       ],
@@ -234288,9 +234357,10 @@
       "status": "enriched",
       "target_brand": "Instagram",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "VIPRE"
@@ -234406,11 +234476,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "VIPRE",
+        "alphaMountain.ai",
         "desenmascara.me"
       ],
       "gsb_flagged": false,
@@ -235444,8 +235516,9 @@
       "status": "enriched",
       "target_brand": "x.com",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
         "Gridinsoft",
@@ -235508,13 +235581,14 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Fortinet",
-        "VIPRE"
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-08-16 23:42:03"
@@ -235870,10 +235944,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "VIPRE",
         "alphaMountain.ai"
       ],
@@ -237082,9 +237157,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -237456,7 +237532,7 @@
         "Webroot",
         "alphaMountain.ai"
       ],
-      "gsb_flagged": true,
+      "gsb_flagged": false,
       "creation_date": "2025-11-20 06:50:33"
     },
     {
@@ -239215,7 +239291,7 @@
       "tld": "com",
       "ip_address": "142.250.154.132",
       "nameservers": "ns1.google.com ns2.google.com ns3.google.com ns4.google.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 4,
@@ -239837,7 +239913,7 @@
       "tld": "com",
       "ip_address": "185.62.56.121",
       "nameservers": "bowen.ns.cloudflare.com lovisa.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 18,
@@ -246446,7 +246522,7 @@
       "tld": "com",
       "ip_address": "192.178.183.132",
       "nameservers": "ns1.google.com ns2.google.com ns3.google.com ns4.google.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 7,
@@ -253429,7 +253505,7 @@
       "tld": "com",
       "ip_address": "198.251.89.30",
       "nameservers": "ns23.my-control-panel.com ns24.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 7,
@@ -253674,7 +253750,7 @@
       "tld": "com",
       "ip_address": "198.251.89.82",
       "nameservers": "ns115.my-control-panel.com ns116.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 6,
@@ -257453,10 +257529,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 7,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "SOCRadar",
         "VIPRE",
         "alphaMountain.ai"
@@ -257534,11 +257612,12 @@
       "status": "checking",
       "target_brand": "SafePal",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
         "CRDF",
         "Chong Lua Dao",
-        "Forcepoint ThreatSeeker"
+        "Forcepoint ThreatSeeker",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-21 05:33:12"
@@ -257576,11 +257655,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "VIPRE",
         "alphaMountain.ai"
       ],
@@ -257662,7 +257742,7 @@
       "tld": "org",
       "ip_address": "104.21.24.114",
       "nameservers": "ram.ns.cloudflare.com tara.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "TRON",
       "drainer_type": "",
       "vt_detections": 16,
@@ -257946,7 +258026,7 @@
       "tld": "dev",
       "ip_address": "188.114.96.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Cctv",
       "drainer_type": "",
       "vt_detections": 7,
@@ -258124,7 +258204,7 @@
       "tld": "dev",
       "ip_address": "188.114.96.3",
       "nameservers": "adi.ns.cloudflare.com karl.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Cctv",
       "drainer_type": "",
       "vt_detections": 7,
@@ -258151,9 +258231,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "Bfore.Ai PreCrime",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -258259,10 +258340,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "VIPRE",
         "alphaMountain.ai"
       ],
@@ -258675,11 +258757,13 @@
       "status": "checking",
       "target_brand": "Google",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
-        "Gridinsoft"
+        "Fortinet",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-22 09:47:15"
@@ -259491,10 +259575,12 @@
       "status": "enriched",
       "target_brand": "csgo",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -260337,9 +260423,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 4,
       "vt_vendors": [
+        "CRDF",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -267453,10 +267541,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "VIPRE"
       ],
       "gsb_flagged": false,
@@ -267566,13 +267656,16 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 8,
       "vt_vendors": [
+        "CRDF",
         "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Fortinet",
         "SOCRadar",
         "VIPRE",
-        "Webroot"
+        "Webroot",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-02-09 14:41:23"
@@ -268212,7 +268305,7 @@
       "tld": "com",
       "ip_address": "142.251.127.132",
       "nameservers": "ns1.google.com ns2.google.com ns3.google.com ns4.google.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Exodus",
       "drainer_type": "",
       "vt_detections": 12,
@@ -268504,7 +268597,7 @@
       "tld": "com",
       "ip_address": "198.251.89.30",
       "nameservers": "ns23.my-control-panel.com ns24.my-control-panel.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 9,
@@ -270134,11 +270227,13 @@
       "status": "enriched",
       "target_brand": "Cardano",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
         "ChainPatrol",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
-        "VIPRE"
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-04-15 18:24:46"
@@ -273789,8 +273884,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-11-17 15:07:03"
     },
@@ -273805,9 +273905,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -273957,11 +274061,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 7,
       "vt_vendors": [
         "BitDefender",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "G-Data"
+        "G-Data",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2015-09-05 12:41:46"
@@ -273977,8 +274085,18 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "Kaspersky",
+        "LevelBlue",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-11-30 03:10:23"
     },
@@ -273993,8 +274111,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-11-12 12:00:34"
     },
@@ -274009,12 +274132,18 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 11,
       "vt_vendors": [
         "BitDefender",
         "CRDF",
+        "Forcepoint ThreatSeeker",
         "G-Data",
+        "Gridinsoft",
         "Kaspersky",
+        "LevelBlue",
+        "Lionic",
+        "SOCRadar",
+        "Sophos",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274047,8 +274176,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274063,8 +274199,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-05 21:48:16"
     },
@@ -274079,8 +274222,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-09-21 09:38:23"
     },
@@ -274095,9 +274245,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
         "Webroot",
         "alphaMountain.ai"
       ],
@@ -274115,9 +274268,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 6,
       "vt_vendors": [
-        "Kaspersky"
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Kaspersky",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2024-03-11 06:11:38"
@@ -274149,8 +274307,19 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 10,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "Kaspersky",
+        "LevelBlue",
+        "Lionic",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274181,8 +274350,19 @@
       "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 10,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "CyRadar",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "LevelBlue",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274197,8 +274377,18 @@
       "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "LevelBlue",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274213,8 +274403,18 @@
       "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "LevelBlue",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274229,8 +274429,18 @@
       "status": "enriched",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "LevelBlue",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274277,8 +274487,20 @@
       "status": "enriched",
       "target_brand": "Trezor",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 11,
+      "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "CyRadar",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "LevelBlue",
+        "Lionic",
+        "SOCRadar",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274293,8 +274515,16 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 7,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-07 14:27:19"
     },
@@ -274325,8 +274555,16 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 7,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-07 14:27:06"
     },
@@ -274341,8 +274579,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274357,8 +274602,16 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 7,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-07 14:26:35"
     },
@@ -274402,8 +274655,16 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 7,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274418,10 +274679,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 7,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
+        "Gridinsoft",
+        "SOCRadar",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274438,9 +274703,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 8,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "Gridinsoft",
+        "SOCRadar",
+        "Webroot",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274457,8 +274728,14 @@
       "status": "pending",
       "target_brand": "wordpress",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "Chong Lua Dao",
+        "Emsisoft",
+        "Fortinet",
+        "Netcraft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -274473,10 +274750,21 @@
       "status": "enriched",
       "target_brand": "TronLink",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 13,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Chong Lua Dao",
+        "Emsisoft",
         "Ermes",
-        "Gridinsoft"
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-10-20 19:18:44"
@@ -274492,10 +274780,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
         "Gridinsoft",
+        "Seclookup",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274544,9 +274835,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 7,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "SOCRadar",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274563,10 +274859,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
-        "Fortinet",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
         "Webroot",
         "alphaMountain.ai"
       ],
@@ -274604,8 +274902,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
         "Gridinsoft",
         "alphaMountain.ai"
       ],
@@ -274623,8 +274925,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-10-31 05:57:29"
     },
@@ -274639,8 +274947,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-09-13 19:00:08"
     },
@@ -274655,12 +274969,20 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 13,
       "vt_vendors": [
         "BitDefender",
+        "CRDF",
+        "ESET",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
         "G-Data",
         "Gridinsoft",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "Webroot",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274732,8 +275054,15 @@
       "status": "enriched",
       "target_brand": "Roblox",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-25 20:52:24"
     },
@@ -274748,10 +275077,19 @@
       "status": "checking",
       "target_brand": "Curve",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 12,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
         "ChainPatrol",
+        "Chong Lua Dao",
+        "CyRadar",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
+        "Lionic",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -274791,9 +275129,15 @@
       "status": "enriched",
       "target_brand": "Pump.fun",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 7,
       "vt_vendors": [
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "Ermes",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-28 09:31:26"
@@ -274868,13 +275212,21 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 13,
       "vt_vendors": [
+        "BitDefender",
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
         "Kaspersky",
-        "OpenPhish",
+        "Lionic",
         "SOCRadar",
-        "Webroot"
+        "Seclookup",
+        "Sophos",
+        "VIPRE",
+        "Webroot",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-26 19:34:58"
@@ -274913,11 +275265,14 @@
       "status": "enriched",
       "target_brand": "Pump.fun",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
+        "CRDF",
         "ChainPatrol",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
-        "SOCRadar"
+        "SOCRadar",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-29 05:57:59"
@@ -274968,10 +275323,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 3,
       "vt_vendors": [
         "ChainPatrol",
-        "LevelBlue"
+        "Forcepoint ThreatSeeker",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -274987,9 +275343,11 @@
       "status": "enriched",
       "target_brand": "Sui",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 3,
       "vt_vendors": [
-        "ChainPatrol"
+        "ChainPatrol",
+        "Forcepoint ThreatSeeker",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -275053,10 +275411,27 @@
       "status": "enriched",
       "target_brand": "Coinbase",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 19,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
         "ChainPatrol",
-        "LevelBlue"
+        "Chong Lua Dao",
+        "CyRadar",
+        "ESET",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Google Safe Browsing",
+        "Gridinsoft",
+        "Kaspersky",
+        "LevelBlue",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": true,
       "creation_date": "2026-12-26 15:19:22"
@@ -275195,11 +275570,14 @@
       "status": "enriched",
       "target_brand": "Sui",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
         "ChainPatrol",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "LevelBlue"
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-11-10 09:51:22"
@@ -275215,12 +275593,18 @@
       "status": "enriched",
       "target_brand": "Sui",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 10,
       "vt_vendors": [
+        "BitDefender",
         "ChainPatrol",
         "ESET",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "LevelBlue"
+        "G-Data",
+        "LevelBlue",
+        "Lionic",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-11-10 05:15:39"
@@ -275260,11 +275644,18 @@
       "status": "enriched",
       "target_brand": "Att",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 10,
       "vt_vendors": [
+        "BitDefender",
         "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
         "Gridinsoft",
-        "SOCRadar"
+        "Lionic",
+        "SOCRadar",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-05-16 04:19:35"
@@ -275296,8 +275687,21 @@
       "status": "enriched",
       "target_brand": "Worldliberty",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 14,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
+        "LevelBlue",
+        "Lionic",
+        "Sophos",
+        "VIPRE",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -275333,9 +275737,19 @@
       "status": "enriched",
       "target_brand": "Tiquetesbaratos",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 11,
       "vt_vendors": [
-        "Fortinet"
+        "BitDefender",
+        "CRDF",
+        "ChainPatrol",
+        "ESET",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-15 23:09:06"
@@ -275351,8 +275765,14 @@
       "status": "enriched",
       "target_brand": "Raydium",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "CRDF",
+        "ChainPatrol",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-29 11:16:04"
     },
@@ -275446,12 +275866,17 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 9,
       "vt_vendors": [
+        "CRDF",
         "ChainPatrol",
+        "CyRadar",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
         "G-Data",
-        "Sophos"
+        "Gridinsoft",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-26 20:26:52"
@@ -275467,8 +275892,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Netcraft",
+        "alphaMountain.ai",
+        "desenmascara.me"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-24 15:38:52"
     },
@@ -275483,10 +275915,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 7,
       "vt_vendors": [
         "Bfore.Ai PreCrime",
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-09-01 14:36:46"
@@ -275502,9 +275939,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 6,
       "vt_vendors": [
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-07-08 09:58:34"
@@ -275520,14 +275962,25 @@
       "status": "enriched",
       "target_brand": "Roblox",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 15,
       "vt_vendors": [
+        "BitDefender",
         "ESET",
         "Emsisoft",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Netcraft"
+        "G-Data",
+        "Google Safe Browsing",
+        "Gridinsoft",
+        "LevelBlue",
+        "Lionic",
+        "Netcraft",
+        "SOCRadar",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -275541,9 +275994,20 @@
       "status": "enriched",
       "target_brand": "x.com",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 12,
       "vt_vendors": [
-        "Kaspersky"
+        "BitDefender",
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-11-13 20:34:09"
@@ -275559,10 +276023,19 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 12,
       "vt_vendors": [
+        "BitDefender",
+        "Chong Lua Dao",
+        "CyRadar",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
         "Gridinsoft",
+        "Kaspersky",
         "LevelBlue",
+        "Lionic",
+        "Sophos",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -275608,11 +276081,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
-        "Bfore.Ai PreCrime",
+        "CRDF",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
-        "URLQuery"
+        "Netcraft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2024-11-15 20:16:11"
@@ -275628,9 +276103,11 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "Seclookup",
         "alphaMountain.ai"
@@ -275649,10 +276126,20 @@
       "status": "enriched",
       "target_brand": "Ticketmaster",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 13,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Chong Lua Dao",
+        "ESET",
+        "Emsisoft",
         "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
         "Gridinsoft",
+        "LevelBlue",
+        "Netcraft",
+        "Sophos",
         "alphaMountain.ai"
       ],
       "gsb_flagged": false,
@@ -275669,12 +276156,18 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 10,
       "vt_vendors": [
         "CRDF",
-        "DNS8",
+        "Chong Lua Dao",
+        "CyRadar",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
         "Gridinsoft",
-        "VIPRE"
+        "Kaspersky",
+        "Lionic",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-10 14:53:18"
@@ -275690,10 +276183,19 @@
       "status": "enriched",
       "target_brand": "Bitfinex",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 11,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
         "LevelBlue",
-        "PhishFort"
+        "Lionic",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-29 02:02:21"
@@ -275709,9 +276211,19 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 11,
       "vt_vendors": [
-        "PhishFort"
+        "CRDF",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "Kaspersky",
+        "Lionic",
+        "Netcraft",
+        "PhishFort",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-27 10:16:45"
@@ -275746,8 +276258,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-09-29 06:11:52"
     },
@@ -275762,9 +276279,11 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 6,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -275783,9 +276302,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 4,
       "vt_vendors": [
-        "Gridinsoft"
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-02-10 12:41:39"
@@ -275801,9 +276323,10 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 3,
       "vt_vendors": [
         "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft"
       ],
       "gsb_flagged": false,
@@ -275820,9 +276343,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 4,
       "vt_vendors": [
-        "Gridinsoft"
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-10-13 11:46:26"
@@ -275838,8 +276364,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "Antiy-AVL",
+        "Bfore.Ai PreCrime",
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-07-12 10:53:37"
     },
@@ -275854,8 +276386,18 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Netcraft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-11-05 09:26:44"
     },
@@ -275870,10 +276412,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 7,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
         "Gridinsoft",
-        "Netcraft"
+        "Netcraft",
+        "SOCRadar",
+        "desenmascara.me"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-07-10 16:43:10"
@@ -275889,8 +276436,14 @@
       "status": "enriched",
       "target_brand": "x.com",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "SOCRadar"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-28 12:10:52"
     },
@@ -275905,10 +276458,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 7,
       "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
         "Webroot",
-        "alphaMountain.ai"
+        "alphaMountain.ai",
+        "desenmascara.me"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-10-22 10:59:28"
@@ -275924,12 +276482,21 @@
       "status": "enriched",
       "target_brand": "Binance",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 13,
       "vt_vendors": [
-        "Emsisoft",
+        "BitDefender",
+        "CRDF",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
+        "G-Data",
+        "Gridinsoft",
         "Kaspersky",
-        "Netcraft"
+        "LevelBlue",
+        "Lionic",
+        "Seclookup",
+        "Sophos",
+        "alphaMountain.ai",
+        "desenmascara.me"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-09-17 20:24:18"
@@ -275965,10 +276532,12 @@
       "status": "enriched",
       "target_brand": "Hyperliquid",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
+        "Fortinet",
         "Gridinsoft"
       ],
       "gsb_flagged": false,
@@ -275985,10 +276554,11 @@
       "status": "enriched",
       "target_brand": "Sui",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 4,
       "vt_vendors": [
         "CRDF",
         "Forcepoint ThreatSeeker",
+        "Fortinet",
         "Gridinsoft"
       ],
       "gsb_flagged": false,
@@ -276005,9 +276575,10 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 5,
       "vt_vendors": [
         "CRDF",
+        "Chong Lua Dao",
         "Forcepoint ThreatSeeker",
         "Gridinsoft",
         "alphaMountain.ai"
@@ -276026,8 +276597,15 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Netcraft",
+        "alphaMountain.ai",
+        "desenmascara.me"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-26 11:03:39"
     },
@@ -276042,9 +276620,18 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 11,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Lionic",
         "Netcraft",
+        "VIPRE",
+        "alphaMountain.ai",
         "desenmascara.me"
       ],
       "gsb_flagged": false,
@@ -276061,9 +276648,15 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 8,
       "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
         "Netcraft",
+        "VIPRE",
+        "alphaMountain.ai",
         "desenmascara.me"
       ],
       "gsb_flagged": false,
@@ -276080,8 +276673,12 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 5,
       "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai",
         "desenmascara.me"
       ],
       "gsb_flagged": false,
@@ -276127,8 +276724,15 @@
       "status": "checking",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Netcraft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-28 22:48:29"
     },
@@ -276143,10 +276747,17 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 9,
       "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Netcraft"
+        "Gridinsoft",
+        "Netcraft",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai",
+        "desenmascara.me"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-29 08:32:32"
@@ -276178,8 +276789,18 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 9,
+      "vt_vendors": [
+        "BitDefender",
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai",
+        "desenmascara.me"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-28 18:40:33"
     },
@@ -276194,10 +276815,15 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 7,
       "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Netcraft"
+        "Gridinsoft",
+        "Netcraft",
+        "SOCRadar",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-23 15:05:57"
@@ -276213,8 +276839,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-09 17:18:30"
     },
@@ -276336,8 +276967,10 @@
       "status": "pending",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 1,
+      "vt_vendors": [
+        "Forcepoint ThreatSeeker"
+      ],
       "gsb_flagged": false,
       "creation_date": "2015-07-06 14:01:05"
     },
@@ -276352,8 +276985,15 @@
       "status": "pending",
       "target_brand": "Trezor",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "G-Data",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2015-07-06 14:01:05"
     },
@@ -276368,8 +277008,11 @@
       "status": "pending",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 2,
+      "vt_vendors": [
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker"
+      ],
       "gsb_flagged": false,
       "creation_date": "2015-07-06 14:01:05"
     },
@@ -276384,8 +277027,11 @@
       "status": "pending",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 2,
+      "vt_vendors": [
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker"
+      ],
       "gsb_flagged": false,
       "creation_date": "2015-07-06 14:01:05"
     },
@@ -276453,11 +277099,13 @@
       "status": "enriched",
       "target_brand": "Spotify",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 5,
       "vt_vendors": [
         "Emsisoft",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Netcraft"
+        "Netcraft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-03-13 08:46:58"
@@ -276473,8 +277121,13 @@
       "status": "enriched",
       "target_brand": "Kraken",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Gridinsoft",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -276489,9 +277142,12 @@
       "status": "enriched",
       "target_brand": "Polymarket",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
         "ChainPatrol",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
         "Gridinsoft",
         "alphaMountain.ai"
       ],
@@ -276539,8 +277195,15 @@
       "status": "pending",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 6,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Ermes",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "Kaspersky"
+      ],
       "gsb_flagged": false,
       "creation_date": "2022-09-21 22:46:16"
     },
@@ -276604,8 +277267,17 @@
       "status": "pending",
       "target_brand": "Ledger",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 8,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Emsisoft",
+        "Ermes",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "Netcraft"
+      ],
       "gsb_flagged": false,
       "creation_date": "2022-09-21 22:46:16"
     },
@@ -276620,13 +277292,26 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 5,
+      "vt_detections": 18,
       "vt_vendors": [
+        "BitDefender",
+        "CRDF",
         "ChainPatrol",
+        "DNS8",
         "Emsisoft",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
         "LevelBlue",
-        "Netcraft"
+        "Lionic",
+        "Netcraft",
+        "SOCRadar",
+        "Seclookup",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-19 07:10:53"
@@ -276642,10 +277327,18 @@
       "status": "enriched",
       "target_brand": "Axosbank",
       "drainer_type": "",
-      "vt_detections": 2,
+      "vt_detections": 10,
       "vt_vendors": [
+        "BitDefender",
         "ChainPatrol",
-        "LevelBlue"
+        "ESET",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Netcraft",
+        "Sophos",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -276661,9 +277354,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 6,
       "vt_vendors": [
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2025-03-07 00:08:01"
@@ -276714,9 +277412,13 @@
       "status": "enriched",
       "target_brand": "Ethereum",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 5,
       "vt_vendors": [
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-12-29 05:35:46"
@@ -276732,9 +277434,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 5,
       "vt_vendors": [
-        "ChainPatrol"
+        "CRDF",
+        "ChainPatrol",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2023-12-08 10:17:20"
@@ -276750,11 +277456,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 3,
+      "vt_detections": 6,
       "vt_vendors": [
         "Bfore.Ai PreCrime",
         "ChainPatrol",
-        "Fortinet"
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2026-05-01 00:00:00"
@@ -276770,12 +277479,29 @@
       "status": "enriched",
       "target_brand": "Etherscan",
       "drainer_type": "",
-      "vt_detections": 4,
+      "vt_detections": 21,
       "vt_vendors": [
+        "BitDefender",
         "ChainPatrol",
+        "Chong Lua Dao",
+        "CyRadar",
+        "DNS8",
+        "ESET",
         "Emsisoft",
+        "Forcepoint ThreatSeeker",
         "Fortinet",
-        "Netcraft"
+        "G-Data",
+        "Gridinsoft",
+        "LevelBlue",
+        "Lionic",
+        "Netcraft",
+        "Phishtank",
+        "SOCRadar",
+        "Seclookup",
+        "Sophos",
+        "VIPRE",
+        "Webroot",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": ""
@@ -276791,8 +277517,22 @@
       "status": "enriched",
       "target_brand": "Axosbank",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 13,
+      "vt_vendors": [
+        "BitDefender",
+        "ChainPatrol",
+        "ESET",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Kaspersky",
+        "LevelBlue",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -276831,9 +277571,24 @@
       "status": "enriched",
       "target_brand": "Trust Wallet",
       "drainer_type": "",
-      "vt_detections": 1,
+      "vt_detections": 16,
       "vt_vendors": [
-        "ESET"
+        "BitDefender",
+        "CRDF",
+        "ChainPatrol",
+        "Chong Lua Dao",
+        "ESET",
+        "Emsisoft",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "G-Data",
+        "Gridinsoft",
+        "Kaspersky",
+        "Lionic",
+        "Netcraft",
+        "Sophos",
+        "VIPRE",
+        "alphaMountain.ai"
       ],
       "gsb_flagged": false,
       "creation_date": "2007-02-06 06:03:03"
@@ -276886,8 +277641,14 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 5,
+      "vt_vendors": [
+        "CRDF",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft",
+        "SOCRadar",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-08-31 06:05:12"
     },
@@ -276936,8 +277697,16 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 7,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Fortinet",
+        "Gridinsoft",
+        "Webroot",
+        "alphaMountain.ai"
+      ],
       "gsb_flagged": false,
       "creation_date": "2026-12-15 12:50:53"
     },
@@ -276952,8 +277721,13 @@
       "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 4,
+      "vt_vendors": [
+        "CRDF",
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "Gridinsoft"
+      ],
       "gsb_flagged": false,
       "creation_date": ""
     },
@@ -277102,8 +277876,12 @@
       "status": "pending",
       "target_brand": "Trezor",
       "drainer_type": "",
-      "vt_detections": 0,
-      "vt_vendors": [],
+      "vt_detections": 3,
+      "vt_vendors": [
+        "Chong Lua Dao",
+        "Forcepoint ThreatSeeker",
+        "SOCRadar"
+      ],
       "gsb_flagged": false,
       "creation_date": "2015-07-06 14:01:05"
     },
@@ -282817,7 +283595,7 @@
       "tld": "com",
       "ip_address": "188.114.96.3",
       "nameservers": "henry.ns.cloudflare.com june.ns.cloudflare.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -283664,7 +284442,7 @@
       "tld": "co",
       "ip_address": "104.21.54.114",
       "nameservers": "[\"carlane.ns.cloudflare.com\", \"marvin.ns.cloudflare.com\"]",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 5,
@@ -283686,7 +284464,7 @@
       "tld": "com",
       "ip_address": "168.119.37.114",
       "nameservers": "dns1.lytehosting.com dns2.lytehosting.com dns3.lytehosting.com dns4.lytehosting.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "",
       "drainer_type": "",
       "vt_detections": 3,
@@ -283737,7 +284515,7 @@
         "Gridinsoft",
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-12-28 09:22:33"
     },
     {
@@ -284112,7 +284890,7 @@
       "tld": "app",
       "ip_address": "216.198.79.3",
       "nameservers": "ns1.vercel-dns-3.com ns2.vercel-dns-3.com ns3.vercel-dns-3.com ns4.vercel-dns-3.com",
-      "status": "checking",
+      "status": "enriched",
       "target_brand": "Booking",
       "drainer_type": "",
       "vt_detections": 12,
@@ -284964,7 +285742,7 @@
       "ip_address": "108.138.26.52",
       "nameservers": "ns-109.awsdns-13.com ns-1518.awsdns-61.org ns-1681.awsdns-18.co.uk ns-609.awsdns-12.net",
       "status": "pending",
-      "target_brand": "",
+      "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
@@ -284980,7 +285758,7 @@
       "ip_address": "108.138.26.55",
       "nameservers": "ns-109.awsdns-13.com ns-1518.awsdns-61.org ns-1681.awsdns-18.co.uk ns-609.awsdns-12.net",
       "status": "pending",
-      "target_brand": "",
+      "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
@@ -285065,7 +285843,7 @@
       "ip_address": "108.138.26.80",
       "nameservers": "ns-109.awsdns-13.com ns-1518.awsdns-61.org ns-1681.awsdns-18.co.uk ns-609.awsdns-12.net",
       "status": "pending",
-      "target_brand": "",
+      "target_brand": "Trezor",
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
@@ -285478,7 +286256,7 @@
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
@@ -286092,7 +286870,7 @@
       "ip_address": "108.138.26.36",
       "nameservers": "ns-109.awsdns-13.com ns-1518.awsdns-61.org ns-1681.awsdns-18.co.uk ns-609.awsdns-12.net",
       "status": "pending",
-      "target_brand": "",
+      "target_brand": "Ledger",
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
@@ -286603,7 +287381,7 @@
         "G-Data",
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-12-29 08:08:52"
     },
     {
@@ -286701,7 +287479,7 @@
       "domain": "chainrate.rest",
       "detected_at": "2026-12-31 19:08:00",
       "registrar": "NameSilo, LLC",
-      "registrar_country": "",
+      "registrar_country": "US",
       "tld": "rest",
       "ip_address": "188.114.96.3",
       "nameservers": "agustin.ns.cloudflare.com nola.ns.cloudflare.com",
@@ -286923,7 +287701,7 @@
       "vt_vendors": [
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-12-29 08:08:52"
     },
     {
@@ -287172,7 +287950,7 @@
       "vt_vendors": [
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-12-29 08:08:52"
     },
     {
@@ -287190,7 +287968,7 @@
       "vt_vendors": [
         "SOCRadar"
       ],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": "2026-12-29 08:08:52"
     },
     {
@@ -287923,7 +288701,7 @@
       "drainer_type": "",
       "vt_detections": 0,
       "vt_vendors": [],
-      "gsb_flagged": false,
+      "gsb_flagged": true,
       "creation_date": ""
     },
     {
